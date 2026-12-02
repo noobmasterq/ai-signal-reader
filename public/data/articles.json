@@ -1,11 +1,267 @@
 {
-  "generatedAt": "2026-12-01T16:04:10.178Z",
+  "generatedAt": "2026-12-02T21:37:05.820Z",
   "timezone": "Asia/Hong_Kong",
-  "totalArticles": 933,
+  "totalArticles": 928,
   "sourcesConfigured": 39,
-  "sourcesOk": 32,
-  "sourceErrors": 7,
+  "sourcesOk": 31,
+  "sourceErrors": 8,
   "articles": [
+    {
+      "id": "46ce93f7b32d21a45d92",
+      "sourceId": "openai",
+      "sourceName": "OpenAI Blog",
+      "category": "公司研究",
+      "sourceColor": "#10A37F",
+      "sourceColorAlt": "#6EE7C4",
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "author": "",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/6OmckQSE6VeSswlbPSOkbg/755013556a6364910570cbdf1f3ea5fd/the-demand-for-frontier-intelligence-cover.png?w=1600&h=900&fit=fill",
+      "publishedAt": "2026-12-02T20:00:00.000Z",
+      "dateUnknown": false,
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
+    },
+    {
+      "id": "24d98514f6b632392158",
+      "sourceId": "pytorch",
+      "sourceName": "PyTorch Blog",
+      "category": "框架与工具",
+      "sourceColor": "#EE4C2C",
+      "sourceColorAlt": "#FF8A65",
+      "title": "TorchCodec 1.0: The Media Layer of PyTorch",
+      "url": "https://pytorch.org/blog/torchcodec-1-0-the-media-layer-of-pytorch",
+      "author": "Nicolas Hug, Scott Schneider, Daniel Flores, Molly Xu, Ahmad Sharif",
+      "summary": "TorchCodec 1.0 is here! TorchCodec started out as a video decoding library with a simple goal: efficiently turning encoded videos into RGB video frame tensors. Since then, it has grown... The post TorchCodec 1.0: The Media Layer of PyTorch appeared first on PyTorch.",
+      "imageUrl": "https://pytorch.org/wp-content/uploads/2026/12/TorchCodec.png",
+      "publishedAt": "2026-12-02T19:17:45.000Z",
+      "dateUnknown": false,
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
+    },
+    {
+      "id": "b8fce2c3fd3f54cc0791",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face",
+      "category": "框架与工具",
+      "sourceColor": "#FFBD2E",
+      "sourceColorAlt": "#FF8A00",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "author": "",
+      "summary": "暂无摘要，点击查看原文。",
+      "imageUrl": null,
+      "publishedAt": "2026-12-02T15:59:23.000Z",
+      "dateUnknown": false,
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
+    },
+    {
+      "id": "e8b06012599708010d7c",
+      "sourceId": "huggingface",
+      "sourceName": "Hugging Face",
+      "category": "框架与工具",
+      "sourceColor": "#FFBD2E",
+      "sourceColorAlt": "#FF8A00",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "author": "",
+      "summary": "暂无摘要，点击查看原文。",
+      "imageUrl": null,
+      "publishedAt": "2026-12-02T15:06:47.000Z",
+      "dateUnknown": false,
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
+    },
+    {
+      "id": "e0fc54f29635666b3fea",
+      "sourceId": "bair",
+      "sourceName": "BAIR Blog",
+      "category": "学术研究",
+      "sourceColor": "#003262",
+      "sourceColorAlt": "#FDB515",
+      "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+      "url": "http://bair.berkeley.edu/blog/2026/12/02/fcs2",
+      "author": "",
+      "summary": "We took 48 published CS papers, deleted each one's key contribution from its own repository, and asked frontier agents to write it back better than the authors did. The best agent pulls it off on 28 of them. The top three are within a point of each other. Paper · Leaderboard · Code · Runs on Hugging Face · Blog correspondence: lihanc@berkeley.edu FrontierCS 2: 48 tasks in 13 domains, each built from a published pape…",
+      "imageUrl": "https://bair.berkeley.edu/static/blog/fcs2/fcs2-card.png",
+      "publishedAt": "2026-12-02T09:00:00.000Z",
+      "dateUnknown": false,
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
+    },
+    {
+      "id": "6ec96f77745ccdd93316",
+      "sourceId": "nvidia",
+      "sourceName": "NVIDIA Blog",
+      "category": "公司研究",
+      "sourceColor": "#76B900",
+      "sourceColorAlt": "#B7E34A",
+      "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian",
+      "author": "NVIDIA Writers",
+      "summary": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually […]",
+      "imageUrl": "https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC-DC-Lebaredian-1-1-scaled.jpg",
+      "publishedAt": "2026-12-02T01:19:00.000Z",
+      "dateUnknown": false,
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
+    },
+    {
+      "id": "9d2182292c183f7897e4",
+      "sourceId": "openai",
+      "sourceName": "OpenAI Blog",
+      "category": "公司研究",
+      "sourceColor": "#10A37F",
+      "sourceColorAlt": "#6EE7C4",
+      "title": "Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "author": "",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/5Nf5FAzYqmj5rzIShrUEd0/2f12133e0414e412e9894da98bc095bb/SEO_card.png?w=1600&h=900&fit=fill",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "dateUnknown": false,
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
+    },
+    {
+      "id": "5e17f163599cca9cce32",
+      "sourceId": "nvidia",
+      "sourceName": "NVIDIA Blog",
+      "category": "公司研究",
+      "sourceColor": "#76B900",
+      "sourceColorAlt": "#B7E34A",
+      "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models",
+      "author": "Angie Lee",
+      "summary": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almost 30 years now, “developers were programming logic and instructions into computers,” she said, “and now we have software that reasons and […]",
+      "imageUrl": "https://blogs.nvidia.com/wp-content/uploads/2026/12/kari-briski-spotlight-1920x1080-1.jpg",
+      "publishedAt": "2026-12-01T23:13:57.000Z",
+      "dateUnknown": false,
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
+    },
+    {
+      "id": "8f53946b4d7516ac024e",
+      "sourceId": "nvidia",
+      "sourceName": "NVIDIA Blog",
+      "category": "公司研究",
+      "sourceColor": "#76B900",
+      "sourceColorAlt": "#B7E34A",
+      "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security",
+      "author": "Isha Salian",
+      "summary": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. “Agents are the new applications putting tokens to work. Trust requires infrastructure controls built specifically for agents,” […]",
+      "imageUrl": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61123-rrb-Building-Trust-in-the-Age-of-Agents-DEB36404-scaled.jpg",
+      "publishedAt": "2026-12-01T22:23:50.000Z",
+      "dateUnknown": false,
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
+    },
+    {
+      "id": "fd20efd412a0eebc1798",
+      "sourceId": "nvidia",
+      "sourceName": "NVIDIA Blog",
+      "category": "公司研究",
+      "sourceColor": "#76B900",
+      "sourceColorAlt": "#B7E34A",
+      "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+      "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26",
+      "author": "Brian Caulfield",
+      "summary": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027. Buck, vice president of hyperscale and high-performance computing, spoke at a livestreamed spotlight session in […]",
+      "imageUrl": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61119-rrb-nvidias-full-stack-platform-accelerating-us-DEB36307-scaled.jpg",
+      "publishedAt": "2026-12-01T22:12:59.000Z",
+      "dateUnknown": false,
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
+    },
+    {
+      "id": "ac3527d8935391120f1f",
+      "sourceId": "microsoft-ai",
+      "sourceName": "微软AI",
+      "category": "公司研究",
+      "sourceColor": "#0A84FF",
+      "sourceColorAlt": "#5AC8FA",
+      "title": "Designing tomorrow’s airport journeys with the help of Microsoft Copilot",
+      "url": "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot",
+      "author": "Samantha Kubota",
+      "summary": "The post Designing tomorrow’s airport journeys with the help of Microsoft Copilot appeared first on Source.",
+      "imageUrl": "https://news.microsoft.com/source/emea/wp-content/uploads/2026/12/DSCF9843-1.jpg",
+      "publishedAt": "2026-12-01T20:48:14.000Z",
+      "dateUnknown": false,
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
+    },
+    {
+      "id": "f51452b09790e6ac8847",
+      "sourceId": "nvidia",
+      "sourceName": "NVIDIA Blog",
+      "category": "公司研究",
+      "sourceColor": "#76B900",
+      "sourceColorAlt": "#B7E34A",
+      "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai",
+      "author": "Ian Buck",
+      "summary": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give customers access to NVIDIA’s latest infrastructure through the AWS services and […]",
+      "imageUrl": "https://blogs.nvidia.com/wp-content/uploads/2026/11/logo-lockup-press-aws-1920x1080-1.jpg",
+      "publishedAt": "2026-12-01T18:00:22.000Z",
+      "dateUnknown": false,
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
+    },
+    {
+      "id": "0ae93f2a1eb5aa35eb3f",
+      "sourceId": "deepmind",
+      "sourceName": "DeepMind Blog",
+      "category": "公司研究",
+      "sourceColor": "#6C5CE7",
+      "sourceColorAlt": "#00C2FF",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+      "author": "",
+      "summary": "暂无摘要，点击查看原文。",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
+      "publishedAt": "2026-12-01T17:01:46.000Z",
+      "dateUnknown": false,
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
+    },
+    {
+      "id": "3fecc3adb40bd726b5b2",
+      "sourceId": "deepmind",
+      "sourceName": "DeepMind Blog",
+      "category": "公司研究",
+      "sourceColor": "#6C5CE7",
+      "sourceColorAlt": "#00C2FF",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+      "author": "",
+      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "imageUrl": "https://lh3.googleusercontent.com/ekkQ6Btl85pQ3igeIjWSa4QxXw_zZDmP_UCzT1wPNQvevAb7eyrgl2BEeUK31HvN0ElX1H8kiDADcz26CslS_kvoa3t30JLB9fGhxL3eOk5wQ7pV3g=w528-h297-n-nu-rw-lo",
+      "publishedAt": "2026-12-01T16:58:29.000Z",
+      "dateUnknown": false,
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
+    },
+    {
+      "id": "915d2a58b628ad8e58ff",
+      "sourceId": "pytorch",
+      "sourceName": "PyTorch Blog",
+      "category": "框架与工具",
+      "sourceColor": "#EE4C2C",
+      "sourceColorAlt": "#FF8A65",
+      "title": "TorchTLX",
+      "url": "https://pytorch.org/blog/torchtlx",
+      "author": "Meta Contributors: Daohang Shi, Hongtao Yu, Doris Xiang, Lei Wang, Peng Chen, Marvin Fan, Jason Lu,…",
+      "summary": "TL;DR TorchTLX brings architecture-specific TLX kernels and richer fusion capabilities into TorchInductor across NVIDIA (Hopper/Blackwell) and AMD (Instinct MI300X/MI350X/MI450X) GPUs. Integration: TorchTLX extends TorchInductor’s kernel selection and fusion capabilities, providing... The post TorchTLX appeared first on PyTorch.",
+      "imageUrl": "https://pytorch.org/wp-content/uploads/2026/11/fig01_why_torchtlx.svg",
+      "publishedAt": "2026-12-01T16:45:17.000Z",
+      "dateUnknown": false,
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
+    },
+    {
+      "id": "9879cf6977c99fb1e3c6",
+      "sourceId": "openai",
+      "sourceName": "OpenAI Blog",
+      "category": "公司研究",
+      "sourceColor": "#10A37F",
+      "sourceColorAlt": "#6EE7C4",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "author": "",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/3LqS85T7rW62goNRkfPevN/f46756085ee4c5f743e775af131f55de/openai-and-aws-expand-partnership-at-re-invent-social.png?w=1600&h=900&fit=fill",
+      "publishedAt": "2026-12-01T16:30:00.000Z",
+      "dateUnknown": false,
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
+    },
     {
       "id": "8fdf9294d521c38352b0",
       "sourceId": "huggingface",
@@ -36,7 +292,7 @@
       "imageUrl": null,
       "publishedAt": "2026-12-01T15:50:26.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "fe816780cb0f24d53677",
@@ -52,7 +308,7 @@
       "imageUrl": "https://pytorch.org/wp-content/uploads/2026/11/fig01_blackwell_gemm_overview.svg",
       "publishedAt": "2026-12-01T13:45:53.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "1d8b922ae0284557c13b",
@@ -65,10 +321,10 @@
       "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai",
       "author": "Soma Velayutham",
       "summary": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware. Aerial Sense includes software, developer tools, datasets […]",
-      "imageUrl": "https://blogs.nvidia.com/wp-content/uploads/2026/12/telco-6g-announcement-pr-gtc-dc-2026-social-1920x1080-5956307.jpg",
+      "imageUrl": "https://blogs.nvidia.com/wp-content/uploads/2026/12/NVIDIA-Wireless-Networks-Physical-AI.jpg",
       "publishedAt": "2026-12-01T10:00:52.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "4296ed68c5ed92baad71",
@@ -84,7 +340,7 @@
       "imageUrl": "https://blogs.nvidia.com/wp-content/uploads/2026/11/gtc-dc-geonemo.jpeg",
       "publishedAt": "2026-12-01T10:00:47.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "a35af0dd70cd72258575",
@@ -100,7 +356,7 @@
       "imageUrl": "https://blogs.nvidia.com/wp-content/uploads/2026/11/ai-for-science-blog-fusion-corp-blog-1920x1080-6002173.jpg",
       "publishedAt": "2026-12-01T10:00:31.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "2c27a226c3bcdeb71a1b",
@@ -116,7 +372,7 @@
       "imageUrl": "https://blogs.nvidia.com/wp-content/uploads/2026/11/jarmoluk-laboratory-2815641-1.jpg",
       "publishedAt": "2026-12-01T10:00:26.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "aaba355d0a9e7226a2a5",
@@ -132,7 +388,7 @@
       "imageUrl": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtcdc-robotics-corp-blog-1920x1080-1.jpg",
       "publishedAt": "2026-12-01T10:00:08.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "f13be36e660319c5690d",
@@ -148,7 +404,7 @@
       "imageUrl": "https://blogs.nvidia.com/wp-content/uploads/2026/12/reindustrializing-america-blog.jpg",
       "publishedAt": "2026-12-01T10:00:05.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "59ec966cab3d56d2c881",
@@ -164,7 +420,7 @@
       "imageUrl": "https://blogs.nvidia.com/wp-content/uploads/2026/11/agentic-ai-visual-model-safety-pr-dc2026-5984655-v4.png",
       "publishedAt": "2026-12-01T10:00:04.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "e2ffb31979dec0234e9d",
@@ -180,7 +436,7 @@
       "imageUrl": "https://blogs.nvidia.com/wp-content/uploads/2026/11/quantum-computing-groq-3-lpx.jpg",
       "publishedAt": "2026-12-01T10:00:02.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "8ba02924e61e43ef69dc",
@@ -196,7 +452,7 @@
       "imageUrl": "https://blogs.nvidia.com/wp-content/uploads/2026/12/nvidia-dgx-spark-station-nv-blog-1280x680-1.jpg",
       "publishedAt": "2026-12-01T10:00:02.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "325380d4a726f521ed08",
@@ -212,7 +468,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-30T22:15:02.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "b7d1c98bf217b9943122",
@@ -228,7 +484,7 @@
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp",
       "publishedAt": "2026-11-30T17:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "830b40b522cb0c1665f8",
@@ -244,7 +500,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-30T15:10:01.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "d408afe54b06f417664f",
@@ -260,7 +516,7 @@
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp",
       "publishedAt": "2026-11-30T15:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "8f402705cb9b6199f623",
@@ -276,7 +532,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-30T13:56:10.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "fec2273810627d7682ba",
@@ -292,7 +548,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-30T11:16:32.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "02fe0870ff53c45a02f0",
@@ -308,7 +564,7 @@
       "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/1cciROJdXYO19P5WOvGQYF/4eec6a1c63d6a8dd0b38b93ab7a583c7/netomi-texture-b-seo.png?w=1600&h=900&fit=fill",
       "publishedAt": "2026-11-30T08:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "f689e0515ceb444489eb",
@@ -324,7 +580,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-30T08:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "6abb08792a93b68ef78a",
@@ -340,7 +596,7 @@
       "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/5n2KVQ4CyOWOTzT21PYhHW/dc7a8045acfed908f9ba8079288a3494/people-must-remain-in-control-of-the-future-seo.png?w=1600&h=900&fit=fill",
       "publishedAt": "2026-11-30T00:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "5a1ea43fcffb5dc7fdd3",
@@ -356,7 +612,7 @@
       "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/3wpZ4EhQxXBbBI7CUXgvAD/b7e797bbef2740be65994083bbd7b984/smart-biz-it-dots-social.png?w=1600&h=900&fit=fill",
       "publishedAt": "2026-11-30T00:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "77879caed7124743f6e0",
@@ -372,7 +628,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-28T08:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "49b997574ee1b950865e",
@@ -388,7 +644,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-27T08:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "2fcbd832070f9fb6a927",
@@ -404,7 +660,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-27T00:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "99182a3ca8b7de294b43",
@@ -420,7 +676,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-27T00:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "80802e867c6675ab4dcd",
@@ -436,7 +692,7 @@
       "imageUrl": "https://blogs.nvidia.com/wp-content/uploads/2026/11/GFN_Thursday-November_26.jpg",
       "publishedAt": "2026-11-26T14:00:22.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "08f63ee45e871c5e5604",
@@ -452,7 +708,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-26T11:37:17.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "b6690555006bf6e2224e",
@@ -484,7 +740,7 @@
       "imageUrl": "https://pytorch.org/wp-content/uploads/2026/11/PyTorch-Day-China-Schedule-1024x536.jpeg",
       "publishedAt": "2026-11-26T02:44:16.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "4004fd05c6686e553631",
@@ -500,7 +756,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-26T00:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "acbbc34d2256704e79df",
@@ -532,7 +788,7 @@
       "imageUrl": "https://pytorch.org/wp-content/uploads/2026/11/image5.jpg",
       "publishedAt": "2026-11-25T18:03:15.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "b385fb02078e112b75f4",
@@ -564,7 +820,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-25T00:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "66aa527ccbaec83a61a7",
@@ -580,7 +836,7 @@
       "imageUrl": "https://pytorch.org/wp-content/uploads/2026/11/et-trt.mp4",
       "publishedAt": "2026-11-24T20:31:02.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "9d36daeba1c8b64aa49c",
@@ -596,7 +852,7 @@
       "imageUrl": "https://media.licdn.com/dms/image/v2/D4E10AQGhOD5Xz2q3ZA/image-shrink_800/B4EaIJhD3YKAAk-/0/1795455991590?e=2147483647&v=beta&t=0VGG_g9Chj6is1-k6g6bqL_MNpVPHgcZoM_XzBn0l8M",
       "publishedAt": "2026-11-24T16:41:15.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "710409932572e9c30791",
@@ -628,7 +884,7 @@
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Gemini_1.max-600x600.format-webp.webp",
       "publishedAt": "2026-11-24T16:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "3b3c83cd3326c1cbe2d3",
@@ -644,7 +900,7 @@
       "imageUrl": "https://lh3.googleusercontent.com/CtAfS_JWygw2R9cuDNty3xd0S4WFRzVew1vtNDiPaN1ZOGa88hCwTiCLxtgCtpSFER2t3jFO-moRkPnQYPjXziNgMvKHVc0wkOkzBTdGRoOYL3Ld=w528-h297-n-nu-rw-lo",
       "publishedAt": "2026-11-24T13:07:53.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "f95f5bc5f0b43ee8c185",
@@ -660,7 +916,7 @@
       "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/Eg5mCwwaA3KqnznOVCh0n/8e6deaef25fd508d9853ff86a95187c1/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities-social.png?w=1600&h=900&fit=fill",
       "publishedAt": "2026-11-24T13:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "f0115d651f9782773b63",
@@ -676,7 +932,7 @@
       "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/318YLaAKlMKQFzOdMutjeX/8b6e4e516fd1a7894c97318838f43a0f/searching-for-distant-planets-with-astra-social.png?w=1600&h=900&fit=fill",
       "publishedAt": "2026-11-24T11:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "140c349d07eae6fcc804",
@@ -708,23 +964,7 @@
       "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/2DH2aby1xmlzvADCraI7Xi/bbe8b8956578492f2c3fd7326ecbd9e1/intentful-dots-social-c.png?w=1600&h=900&fit=fill",
       "publishedAt": "2026-11-24T00:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
-    },
-    {
-      "id": "196519cd4f326dbd4228",
-      "sourceId": "openai",
-      "sourceName": "OpenAI Blog",
-      "category": "公司研究",
-      "sourceColor": "#10A37F",
-      "sourceColorAlt": "#6EE7C4",
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "author": "",
-      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/24rUSNlLR8iXQysKA6dq12/38954f25812d30bf772691824f747b84/clay-seo-1920.png?w=1600&h=900&fit=fill",
-      "publishedAt": "2026-11-24T00:00:00.000Z",
-      "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "4be95fd53548ed5b9b85",
@@ -740,7 +980,23 @@
       "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/4Ts7RsLLSU4iEOxQwBkGgg/cbf56c075004a9ae2c41af4d5f7b428b/ifood-customer-story-social.png?w=1600&h=900&fit=fill",
       "publishedAt": "2026-11-24T00:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
+    },
+    {
+      "id": "196519cd4f326dbd4228",
+      "sourceId": "openai",
+      "sourceName": "OpenAI Blog",
+      "category": "公司研究",
+      "sourceColor": "#10A37F",
+      "sourceColorAlt": "#6EE7C4",
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "author": "",
+      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/24rUSNlLR8iXQysKA6dq12/38954f25812d30bf772691824f747b84/clay-seo-1920.png?w=1600&h=900&fit=fill",
+      "publishedAt": "2026-11-24T00:00:00.000Z",
+      "dateUnknown": false,
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "57073fcdf511d1e68a0b",
@@ -756,7 +1012,7 @@
       "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/5K7gFDr3r8vgjdIcsW6RVY/aba5325ce7902e5d1499b907f8e78f0b/shirudo-partner-logos-landscape-2x.png?w=1600&h=900&fit=fill",
       "publishedAt": "2026-11-23T21:20:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "fd8a82feecc93cf2c834",
@@ -772,7 +1028,7 @@
       "imageUrl": "https://www.microsoft.com/en-us/education/blog/wp-content/uploads/2026/11/Unlock-Intelligence-Higher-Education-4.jpg",
       "publishedAt": "2026-11-23T19:37:01.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "19ec6a22828c224cf689",
@@ -788,7 +1044,7 @@
       "imageUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTc0OTcwLUdMYmMweA?revision=7",
       "publishedAt": "2026-11-23T19:32:13.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "14ff45e7ec944dcb3322",
@@ -820,7 +1076,7 @@
       "imageUrl": "https://blogs.nvidia.com/wp-content/uploads/2026/11/nvidia-holiday26-gfn-nv-blog-preview-1280x680-1.jpg",
       "publishedAt": "2026-11-23T17:00:08.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "0baf35ddea46d5a0c462",
@@ -836,7 +1092,7 @@
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_pContext_Drive_1118.max-600x600.format-webp.webp",
       "publishedAt": "2026-11-23T17:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "69ece10af34e4ef6b239",
@@ -852,7 +1108,7 @@
       "imageUrl": "https://lh3.googleusercontent.com/jIoM2lo98EDqLMQjIaXBlXPmXgPbUPpM2GgtXcDsGekZBOPUY41IjBsnuZIhLac7MSOuRkklNBsp20a5M25oDz-xTIY0BIqoBxUqmmXvEHwlM3MJJw=w528-h297-n-nu-rw-lo",
       "publishedAt": "2026-11-23T16:59:40.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "aa7e709b0aae832b2fd3",
@@ -884,7 +1140,7 @@
       "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/40q0vnGDp1zwWuJrVjXtu6/79ebb13b84e11ce1711a27adfd6ffafe/connected-intelligence-for-in-house-legal-cover.png?w=1600&h=900&fit=fill",
       "publishedAt": "2026-11-23T08:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "83db3ec57a6d0870f77f",
@@ -900,7 +1156,7 @@
       "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/4aVhQ1EicxWg7i6lIkBrLQ/cdabc180f7e5f780dbb43c302e7163d8/richpanel-social.png?w=1600&h=900&fit=fill",
       "publishedAt": "2026-11-23T08:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "a0d3bb0b5e6fcf6f0ca2",
@@ -916,7 +1172,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-23T08:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "5cc060e87347d3b949ba",
@@ -932,7 +1188,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-23T00:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "805a96ceb776f3214d6d",
@@ -964,7 +1220,7 @@
       "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/6rIIhCRSKrhIfe385Onmcz/aca2d190553c62fd5d49efb5d5ce1eb6/perplexity-and-intelligence-social.png?w=1600&h=900&fit=fill",
       "publishedAt": "2026-11-22T00:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "80e5f59ee0a8a27d914f",
@@ -980,7 +1236,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-21T08:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "9c0d4506a488674c9bdd",
@@ -996,7 +1252,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-21T08:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "336b69c82e748b953f1e",
@@ -1012,7 +1268,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-21T08:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "072bf1112021e93e70de",
@@ -1028,7 +1284,7 @@
       "imageUrl": "https://blogs.microsoft.com/wp-content/uploads/sites/5/2026/11/Banner-TTG-SecuringTheFundamentals-1024x576.png",
       "publishedAt": "2026-11-20T23:57:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "0308cd6ee686aa9c3b7c",
@@ -1060,7 +1316,7 @@
       "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/5SUtPGdssrttC7LfP1yoJ1/b6b000846ab3576c1735c29534ab20b0/combatting-adversarial-distillation-social.png?w=1600&h=900&fit=fill",
       "publishedAt": "2026-11-20T10:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "aa30915c4f99cc346492",
@@ -1076,7 +1332,7 @@
       "imageUrl": "https://blogs.windows.com/wp-content/uploads/sites/2/2026/11/Microsoft-Ignite-2026_Building-Windows-for-the-next-era-of-work.jpg",
       "publishedAt": "2026-11-20T00:44:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "3b973fc935fcaba8d01a",
@@ -1092,7 +1348,7 @@
       "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/70gWqYyqb096it9EoD7OqI/5df8cad1c7fdf2a4e942c3183a10f405/hebbia-smoked-depth-social.png?w=1600&h=900&fit=fill",
       "publishedAt": "2026-11-20T00:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "aa0b2dfa45278c302f39",
@@ -1108,7 +1364,7 @@
       "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/37ZvKdwVigsgJ7G3FMr4Nb/12854063a79d19d63278704bf54e3010/introducing-medchembench-social.png?w=1600&h=900&fit=fill",
       "publishedAt": "2026-11-20T00:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "0747ce32d3adbefa3994",
@@ -1124,7 +1380,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-20T00:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "70ca8055f7403b087515",
@@ -1140,7 +1396,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-20T00:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "8a3593173e4be47a7095",
@@ -1156,7 +1412,7 @@
       "imageUrl": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/Episode3-Amini-Horvitz-Topol_TheShapeofThings_TW_LI_FB_1920x1080-1.png",
       "publishedAt": "2026-11-19T22:14:18.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "977d136e457cf40310c8",
@@ -1172,7 +1428,7 @@
       "imageUrl": "https://blogs.nvidia.com/wp-content/uploads/2026/11/nvidia-microsoft.png",
       "publishedAt": "2026-11-19T20:00:15.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "838fe24ebd16fe857e85",
@@ -1188,7 +1444,7 @@
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Tool_retrieval_hero.max-600x600.format-webp.webp",
       "publishedAt": "2026-11-19T18:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "bdd7bed76161307b9068",
@@ -1204,7 +1460,7 @@
       "imageUrl": "https://blogs.nvidia.com/wp-content/uploads/2026/10/Humanoid-Warehouse.mp4",
       "publishedAt": "2026-11-19T17:00:35.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "364945247903fbc7bd1e",
@@ -1220,7 +1476,7 @@
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Dialogues.max-600x600.format-webp.webp",
       "publishedAt": "2026-11-19T17:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "de130e7867751fbd2a2f",
@@ -1233,10 +1489,10 @@
       "url": "https://www.linkedin.com/feed/update/urn:li:activity:7528885100705402880",
       "author": "sbaynes",
       "summary": "The post Bringing Salesforce to Copilot as we build Copilot as the OS for work! appeared first on Source.",
-      "imageUrl": "https://static.licdn.com/aero-v1/sc/h/c45fy346jw096z9pbphyyhdz7",
+      "imageUrl": "https://media.licdn.com/dms/image/v2/D4E10AQHoJsW4szeiSQ/videocover-high/B4EaHrVjZKHEAo-/0/1794949661692?e=2147483647&v=beta&t=nACeO6kLA2IYi1DJjPF348QpGKcAaxCZwpX7AJ7F8sg",
       "publishedAt": "2026-11-19T16:38:35.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "175af956e53dcbe58dad",
@@ -1300,55 +1556,7 @@
       "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/1GmNPxrS3qwhYU0t43dsaa/0df53811b9acf8f9699ace630362f112/performance-factory-social.png?w=1600&h=900&fit=fill",
       "publishedAt": "2026-11-19T08:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
-    },
-    {
-      "id": "8a0744479012cd672d81",
-      "sourceId": "openai",
-      "sourceName": "OpenAI Blog",
-      "category": "公司研究",
-      "sourceColor": "#10A37F",
-      "sourceColorAlt": "#6EE7C4",
-      "title": "Deploying Daybreak Red",
-      "url": "https://openai.com/business/learn/deploying-daybreak-red",
-      "author": "",
-      "summary": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
-      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/3oYqbsFOI2UIoDU3S2uqWu/0611437db2ca3c09777cb5ef36c2a812/deploying-daybreak-red-social.png?w=1600&h=900&fit=fill",
-      "publishedAt": "2026-11-19T00:00:00.000Z",
-      "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
-    },
-    {
-      "id": "6a7b18b951626b484da5",
-      "sourceId": "openai",
-      "sourceName": "OpenAI Blog",
-      "category": "公司研究",
-      "sourceColor": "#10A37F",
-      "sourceColorAlt": "#6EE7C4",
-      "title": "See PR scans in action",
-      "url": "https://openai.com/business/learn/pr-scans-demo",
-      "author": "",
-      "summary": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
-      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/6pUIP8aRHn6eGeRGBWd0B0/c447f22952fcb14b3c43104989c1e739/pr-scans-social.png?w=1600&h=900&fit=fill",
-      "publishedAt": "2026-11-19T00:00:00.000Z",
-      "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
-    },
-    {
-      "id": "d8ff31a5c491ce35b32e",
-      "sourceId": "openai",
-      "sourceName": "OpenAI Blog",
-      "category": "公司研究",
-      "sourceColor": "#10A37F",
-      "sourceColorAlt": "#6EE7C4",
-      "title": "Get started with Daybreak Blue",
-      "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-      "author": "",
-      "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
-      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/3oycdkFjJTGZs3kPmqJXJx/e793dee688314652562a63782e000e77/daybreak-blue-social.png?w=1600&h=900&fit=fill",
-      "publishedAt": "2026-11-19T00:00:00.000Z",
-      "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "a5d45406bc54e4cefd78",
@@ -1364,7 +1572,55 @@
       "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/5v8vfxgtSsA7NgJTT3kzqU/5c217881e8568e2b342dc59a8e69d7e1/codex-security-social.png?w=1600&h=900&fit=fill",
       "publishedAt": "2026-11-19T00:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
+    },
+    {
+      "id": "6a7b18b951626b484da5",
+      "sourceId": "openai",
+      "sourceName": "OpenAI Blog",
+      "category": "公司研究",
+      "sourceColor": "#10A37F",
+      "sourceColorAlt": "#6EE7C4",
+      "title": "See PR scans in action",
+      "url": "https://openai.com/business/learn/pr-scans-demo",
+      "author": "",
+      "summary": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/6pUIP8aRHn6eGeRGBWd0B0/c447f22952fcb14b3c43104989c1e739/pr-scans-social.png?w=1600&h=900&fit=fill",
+      "publishedAt": "2026-11-19T00:00:00.000Z",
+      "dateUnknown": false,
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
+    },
+    {
+      "id": "8a0744479012cd672d81",
+      "sourceId": "openai",
+      "sourceName": "OpenAI Blog",
+      "category": "公司研究",
+      "sourceColor": "#10A37F",
+      "sourceColorAlt": "#6EE7C4",
+      "title": "Deploying Daybreak Red",
+      "url": "https://openai.com/business/learn/deploying-daybreak-red",
+      "author": "",
+      "summary": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/3oYqbsFOI2UIoDU3S2uqWu/0611437db2ca3c09777cb5ef36c2a812/deploying-daybreak-red-social.png?w=1600&h=900&fit=fill",
+      "publishedAt": "2026-11-19T00:00:00.000Z",
+      "dateUnknown": false,
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
+    },
+    {
+      "id": "d8ff31a5c491ce35b32e",
+      "sourceId": "openai",
+      "sourceName": "OpenAI Blog",
+      "category": "公司研究",
+      "sourceColor": "#10A37F",
+      "sourceColorAlt": "#6EE7C4",
+      "title": "Get started with Daybreak Blue",
+      "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+      "author": "",
+      "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/3oycdkFjJTGZs3kPmqJXJx/e793dee688314652562a63782e000e77/daybreak-blue-social.png?w=1600&h=900&fit=fill",
+      "publishedAt": "2026-11-19T00:00:00.000Z",
+      "dateUnknown": false,
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "41519a1871b2949cf363",
@@ -1380,7 +1636,23 @@
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-4-neon__blog-header__sm.width-1300.png",
       "publishedAt": "2026-11-18T21:35:43.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
+    },
+    {
+      "id": "0764bd028f78da5b14de",
+      "sourceId": "deepmind",
+      "sourceName": "DeepMind Blog",
+      "category": "公司研究",
+      "sourceColor": "#6C5CE7",
+      "sourceColorAlt": "#00C2FF",
+      "title": "Introducing Gemini 4 Live &amp; Gemini 4 Live Translate",
+      "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate",
+      "author": "",
+      "summary": "暂无摘要，点击查看原文。",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__light__static_.width-1300.png",
+      "publishedAt": "2026-11-18T21:35:43.000Z",
+      "dateUnknown": false,
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "e20986be58c26f2a2e2b",
@@ -1393,10 +1665,10 @@
       "url": "https://blogs.microsoft.com/on-the-issues/2026/11/17/how-investment-in-rare-earth-recycling-is-helping-advance-circular-supply-chains-and-creating-opportunities-for-local-communities",
       "author": "sbaynes",
       "summary": "The post Why Microsoft is investing in recycling the rare earth metals behind modern tech appeared first on Source.",
-      "imageUrl": "https://blogs.microsoft.com/wp-content/uploads/sites/5/2026/11/FY27_OML-Q2-PA-ECS-CIF_Blog_Series_1-Critical_Minerals-Blog_04-1024x576.png",
+      "imageUrl": null,
       "publishedAt": "2026-11-18T21:13:20.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "e02d060b4940682ac491",
@@ -1412,7 +1684,7 @@
       "imageUrl": "https://microsoft.ai/wp-content/uploads/2026/11/All-Up-Blog.jpg",
       "publishedAt": "2026-11-18T20:47:44.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "f9c1a6c638279bfa7391",
@@ -1444,7 +1716,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-18T19:54:56.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "07e56c1d6b715a6de90c",
@@ -1460,7 +1732,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-18T18:53:43.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "2f54fa057f98c3ab3d18",
@@ -1476,7 +1748,7 @@
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/resized_ProjectGenie_Thumbnail_v02.width-1300.png",
       "publishedAt": "2026-11-18T18:13:42.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "4ce0945f26b470f93974",
@@ -1492,7 +1764,7 @@
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_app_Android_social_share.max-600x600.format-webp.webp",
       "publishedAt": "2026-11-18T17:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "fa064c017deea8111556",
@@ -1556,7 +1828,7 @@
       "imageUrl": "https://machinelearningmastery.com/wp-content/uploads/2026/11/mlm-graph-rag-for-enterprise-documents-building-a-knowledge-graph-from-pdfs-wikis-and-databases-illustration-feature.png",
       "publishedAt": "2026-11-18T11:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-11-30T08:21:37.279Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "f63fde15633e212fa469",
@@ -1572,7 +1844,7 @@
       "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/3hoPgi2r6EgMRVWO3fPVDh/47ed0d21fdd9f0aca529917ba3ece558/the-silent-consensus-seo-soft-focus-v3.png?w=1600&h=900&fit=fill",
       "publishedAt": "2026-11-18T10:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "bbd40c8c3e4852b03ec9",
@@ -1588,7 +1860,7 @@
       "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/4hobAtsV8r9aiWOWQkUYu6/aec1eae52f5c7241756a43c764ef43f5/sumitomo-life-seo-white-canvas-final.png?w=1600&h=900&fit=fill",
       "publishedAt": "2026-11-18T08:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "635561767e1456c9fea7",
@@ -1604,7 +1876,7 @@
       "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/2YS8yWiGpKflhlEnAkcLU/f51ead4391706f6c3198f0d61a0f147a/research-acceleration-the-jagged-frontier-social.png",
       "publishedAt": "2026-11-18T08:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "3521d91f9fb1605cdbc5",
@@ -1620,7 +1892,7 @@
       "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/1PnylD7lJwgUw7jYNP8wLh/7fa5553001136f3982e8d4db44146de3/inside-the-codex-sandbox-social.png?w=1600&h=900&fit=fill",
       "publishedAt": "2026-11-18T08:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "dae278331e34f4d94213",
@@ -1636,7 +1908,7 @@
       "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/62zvkDv3unaiLBblzJHY4f/d61ad5ec9ebc02f033d0efac3807be3e/managing-frontier-ai-risk-social.png?w=1600&h=900&fit=fill",
       "publishedAt": "2026-11-18T06:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "7e37f306183281620a76",
@@ -1684,7 +1956,7 @@
       "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/6oojxLpPBP1EqJiCFQof6r/868dca9f2befad4a1cfa21aeaa7d1cdb/le-groupe-figaro-and-openai-announce-partnership-seo.png?w=1600&h=900&fit=fill",
       "publishedAt": "2026-11-18T00:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "60a6c2d2a4c41246a7f7",
@@ -1700,7 +1972,7 @@
       "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/658zg0FHAg7zuL73DTFCfC/fff21fd18c260ce64a10a14ee8d4e851/advancing-chip-design-social.png?w=1600&h=900&fit=fill",
       "publishedAt": "2026-11-18T00:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "0af2b912bb591ea23d1b",
@@ -1716,7 +1988,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-18T00:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "f1dea48a3185fbb3c92f",
@@ -1732,7 +2004,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-18T00:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "cb1149a6ca79d5800aa1",
@@ -1748,7 +2020,7 @@
       "imageUrl": "https://machinelearningmastery.com/wp-content/uploads/2026/11/bruno-martins-DrhYt-kAe9s-unsplash-scaled.jpg",
       "publishedAt": "2026-11-17T19:06:49.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-11-30T08:21:37.279Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "1241f75cdc8fe48e9eb2",
@@ -1812,7 +2084,7 @@
       "imageUrl": "https://cdn.openai.com/mdx-assets/e193aefe-5e58-431c-8cd2-adadac0c1496/44573edd-9653-49b3-ba07-7b3643545ef9.d3072be3.png",
       "publishedAt": "2026-11-17T17:45:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "d5aa3e4d8b9cc52abd79",
@@ -1828,7 +2100,7 @@
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Hero_2784_x_1566.max-600x600.format-webp.webp",
       "publishedAt": "2026-11-17T17:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "383c3f2b4564cb6e3bbf",
@@ -1876,7 +2148,7 @@
       "imageUrl": "https://machinelearningmastery.com/wp-content/uploads/2026/11/mlm_gradient-boosting_random_forest_neural_networks_feature_2026_benchmark.png",
       "publishedAt": "2026-11-17T11:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-11-30T08:21:37.279Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "714046ea06d5b575edc1",
@@ -1892,7 +2164,7 @@
       "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/5RAGjSlTriroeiI3udypQ4/ae6ec1acddc323df91930bd63f30ddd4/introducing-chatgpt-for-sales-social.png?w=1600&h=900&fit=fill",
       "publishedAt": "2026-11-17T08:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "9eb808243ba26a56f49b",
@@ -1908,23 +2180,7 @@
       "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/4AvTdfi4XgE0hchiQH8UhY/6c9c5278cafc000de19c0892beecbf8c/strengthening-nato-and-allied-cyber-defences-with-ai-seo.png?w=1600&h=900&fit=fill",
       "publishedAt": "2026-11-17T00:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
-    },
-    {
-      "id": "e7234588c6662ce581d5",
-      "sourceId": "openai",
-      "sourceName": "OpenAI Blog",
-      "category": "公司研究",
-      "sourceColor": "#10A37F",
-      "sourceColorAlt": "#6EE7C4",
-      "title": "Introducing OpenAI for Chile",
-      "url": "https://openai.com/index/introducing-openai-for-chile",
-      "author": "",
-      "summary": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
-      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/1rTLbF8FhSFEoyiGB0lTYU/418dfbea2c146e27e301a9f85869eb12/introducing-openai-for-chile-social.png?w=1600&h=900&fit=fill",
-      "publishedAt": "2026-11-17T00:00:00.000Z",
-      "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "3889d139c8d5c4685e64",
@@ -1940,7 +2196,23 @@
       "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/3MwSwa1GcJHdJGeOy7u0LZ/7ecfaba7da6555bc46c1e85f50c13bdb/astra-law-legal-intelligence-social-smooth.png?w=1600&h=900&fit=fill",
       "publishedAt": "2026-11-17T00:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
+    },
+    {
+      "id": "e7234588c6662ce581d5",
+      "sourceId": "openai",
+      "sourceName": "OpenAI Blog",
+      "category": "公司研究",
+      "sourceColor": "#10A37F",
+      "sourceColorAlt": "#6EE7C4",
+      "title": "Introducing OpenAI for Chile",
+      "url": "https://openai.com/index/introducing-openai-for-chile",
+      "author": "",
+      "summary": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/1rTLbF8FhSFEoyiGB0lTYU/418dfbea2c146e27e301a9f85869eb12/introducing-openai-for-chile-social.png?w=1600&h=900&fit=fill",
+      "publishedAt": "2026-11-17T00:00:00.000Z",
+      "dateUnknown": false,
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "a769f8d4a1fd580ec85c",
@@ -2004,7 +2276,7 @@
       "imageUrl": "https://pytorch.org/wp-content/uploads/2026/11/contributor-award-featured-image.png",
       "publishedAt": "2026-11-16T20:16:55.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "c4a5be422f0d68cbf6d7",
@@ -2100,7 +2372,7 @@
       "imageUrl": "https://pytorch.org/wp-content/uploads/2026/11/IMG_4243-300x225.jpg",
       "publishedAt": "2026-11-16T16:20:31.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "b95f465e5faac80a4f02",
@@ -2212,7 +2484,7 @@
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Ask_Maps_November_herosocial.max-600x600.format-webp.webp",
       "publishedAt": "2026-11-16T14:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "99f055286645953dbc34",
@@ -2244,7 +2516,7 @@
       "imageUrl": "https://machinelearningmastery.com/wp-content/uploads/2026/11/mlm-serving-scikit-llm-pipelines-as-rest-apis-with-fastapi-feature.webp",
       "publishedAt": "2026-11-16T11:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-11-30T08:21:37.279Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "98e6fa585f3a6a171521",
@@ -2292,7 +2564,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-16T08:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "111ceb30e7d553c93b49",
@@ -2308,7 +2580,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-16T08:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "10a55e254f051381bd40",
@@ -2388,7 +2660,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-16T00:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "f003148b4533482dec37",
@@ -2468,7 +2740,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-15T08:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "ada009b4edd11285b6bd",
@@ -2484,7 +2756,7 @@
       "imageUrl": "https://machinelearningmastery.com/wp-content/uploads/2026/11/connor-wang-r89Sdde8W3o-unsplash-scaled.jpg",
       "publishedAt": "2026-11-14T16:04:34.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-11-23T07:37:46.571Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "f5b9c8b0788e135ec145",
@@ -2500,7 +2772,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-14T08:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "a0d243121ae02fe3afd5",
@@ -2516,7 +2788,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-14T08:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "c023b2bb7d44a5ffd594",
@@ -2644,7 +2916,7 @@
       "imageUrl": "https://machinelearningmastery.com/wp-content/uploads/2026/10/MLM-bala-The-Complete-Guide-to-LLM-Evaluation.png",
       "publishedAt": "2026-11-13T11:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-11-23T07:37:46.571Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "e5eaf41aedd348007c66",
@@ -2692,7 +2964,7 @@
       "imageUrl": "https://1.gravatar.com/avatar/d573920fd3631df49a5af0d3db501e1298cbde95ef2df4ad49f1d25eb7faa997?s=96&d=identicon&r=G",
       "publishedAt": "2026-11-12T19:42:13.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "08c0c902f68e3b8a510d",
@@ -2708,7 +2980,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-12T19:07:35.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "505223392192bc9475c9",
@@ -2724,7 +2996,7 @@
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-4-hydrogen__key-art__lockup__16-9.width-1300.jpg",
       "publishedAt": "2026-11-12T18:00:50.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "338a7fb328d799756a30",
@@ -2740,7 +3012,7 @@
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/HydrogenUI_socialshare.max-600x600.format-webp.webp",
       "publishedAt": "2026-11-12T18:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "434790b30987d52ed727",
@@ -2756,7 +3028,7 @@
       "imageUrl": "https://machinelearningmastery.com/wp-content/uploads/2026/11/chris-boland-1_TNeW5SOhk-unsplash-scaled.jpg",
       "publishedAt": "2026-11-12T17:01:10.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-11-23T07:37:46.571Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "fd51c3e633c2c0e02fa1",
@@ -2772,7 +3044,7 @@
       "imageUrl": "https://pytorch.org/wp-content/uploads/2026/11/page-02-image-01.png",
       "publishedAt": "2026-11-12T16:45:26.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "cd7ac627e2195726d405",
@@ -2820,7 +3092,7 @@
       "imageUrl": "https://pytorch.org/wp-content/uploads/2026/11/normalized_latency.png",
       "publishedAt": "2026-11-12T14:45:25.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "c0657423a429f50ad060",
@@ -2884,7 +3156,7 @@
       "imageUrl": "https://machinelearningmastery.com/wp-content/uploads/2026/11/mlm-getting-reliable-structured-outputs-from-llms-validation-retries-and-constrained-decoding-feature.jpg",
       "publishedAt": "2026-11-12T11:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-11-23T07:37:46.571Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "1e1b47955ecf7775c62e",
@@ -2916,7 +3188,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-12T00:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "c88b24f9a767e6c868a4",
@@ -2996,7 +3268,7 @@
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini__decisions__blog-header_2784x1566.width-1300.png",
       "publishedAt": "2026-11-11T18:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "ac52b921fc554c648ba7",
@@ -3012,7 +3284,7 @@
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/labs_tabletop_blog_image_2784x1.max-600x600.format-webp.webp",
       "publishedAt": "2026-11-11T16:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "038713e8ab8d79e04edb",
@@ -3028,7 +3300,7 @@
       "imageUrl": "https://lh3.googleusercontent.com/VPOhADdGu1T7kK_gWBiGzyVawQbKCjpL3-B0L0wxpYCyr8cHxviYmo9Hghy4f1laeIo2YKwuz8E07TR9HWWk2b0EONi0uvju-8TDLHX6YWHG4dXe3w=w528-h297-n-nu-rw-lo",
       "publishedAt": "2026-11-11T15:00:15.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "cdd49ed0fafb84e5fc88",
@@ -3044,7 +3316,7 @@
       "imageUrl": "https://machinelearningmastery.com/wp-content/uploads/2026/10/mlm-sandboxing-ai-agent-code-execution-in-python-containers-microvms-and-beyond-feature.jpeg",
       "publishedAt": "2026-11-11T11:00:27.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-11-23T07:37:46.571Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "781aa7d56a6a79154c3e",
@@ -3060,7 +3332,7 @@
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/esther_video_still.max-600x600.format-webp.webp",
       "publishedAt": "2026-11-11T09:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "75f3fb9f57e2c0434ae5",
@@ -3108,7 +3380,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-11T05:01:16.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "02ec79871f2b440a677e",
@@ -3140,7 +3412,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-11T00:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "8707037a7c191d57652a",
@@ -3188,7 +3460,7 @@
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Intelligence_Signature27.max-600x600.format-webp.webp",
       "publishedAt": "2026-11-10T19:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "8ccc5c1e8a2bf1512613",
@@ -3236,7 +3508,7 @@
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_4_carbon_key_art_16-9_lockup.width-1300.jpg",
       "publishedAt": "2026-11-10T16:03:47.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "46a75eec38d63f8e9f7a",
@@ -3268,7 +3540,7 @@
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Adobe_snippet_hero.max-600x600.format-webp.webp",
       "publishedAt": "2026-11-10T14:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "dd9c9778c7f1e59d10d0",
@@ -3300,7 +3572,7 @@
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/social_share_NWQpgus.max-600x600.format-webp.webp",
       "publishedAt": "2026-11-10T13:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "af61b22fd8d88a5ddb9c",
@@ -3316,7 +3588,7 @@
       "imageUrl": "https://lh3.googleusercontent.com/hn6AiI6lYFo6chi1mL6uJ9nOW9UXfsAKnSyOApiie2urHNU2tmSPUmGn0hNfWyYLRcsWCGjCIrBZSCt1ihZmvW-LDJPfyolsr5w-yvzlknZVzmaH=w528-h297-n-nu-rw-lo",
       "publishedAt": "2026-11-10T12:02:28.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "5492bb1c7636508b3b12",
@@ -3348,7 +3620,7 @@
       "imageUrl": "https://lh3.googleusercontent.com/ggsqfaBnOayx-i7z9Kj8AeZruz8BSo0N7tsnqwH8Z3REnHcDKBt-QSA3DR4UUM8lcwklWihSARoEN2AyQFhoRFGFlk2-0-xGuKt_rtGoFwpJg8LHVQ=w528-h297-n-nu-rw-lo",
       "publishedAt": "2026-11-10T11:13:04.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "b887d2e88b722039bc29",
@@ -3364,7 +3636,7 @@
       "imageUrl": "https://machinelearningmastery.com/wp-content/uploads/2026/11/mlm-what-are-diffusion-language-models-and-why-are-they-different-from-gpt-feature.jpg",
       "publishedAt": "2026-11-10T11:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-11-23T07:37:46.571Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "f3fa8da8cc2b9a03f43b",
@@ -3412,7 +3684,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-10T08:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "b66dd44231e14e558094",
@@ -3460,7 +3732,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-10T00:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "ff72f9b2833b8a9f2e73",
@@ -3476,7 +3748,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-10T00:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "b835e6e977fac95828ea",
@@ -3508,7 +3780,7 @@
       "imageUrl": "https://lh3.googleusercontent.com/F1CrVEYRb8lJOyyxGgcyow-Td1de-nkp7K8MZrhjrKPANJUc0EYB754Ninn-Yrppjdb54nolOWo6Rk8iDaRNuixWwLaEKc0K9ImGooxen9fj9IOh=w528-h297-n-nu-rw-lo",
       "publishedAt": "2026-11-09T19:51:47.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "8487305d0b445f30b945",
@@ -3604,7 +3876,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-09T12:34:29.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "4a3a05735f08b4131464",
@@ -3620,7 +3892,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-09T09:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "b8033b0797884ccc05bc",
@@ -3748,7 +4020,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-07T08:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "29ce597114355f1028a9",
@@ -3764,7 +4036,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-07T08:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "422d9a0762f580944278",
@@ -3780,7 +4052,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-07T08:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "c56caadcbdc9ac4a7961",
@@ -3812,7 +4084,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-06T16:59:51.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "d636efc449a86c17a78c",
@@ -3908,7 +4180,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-06T00:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "43838ed0c6f13126311f",
@@ -4020,7 +4292,7 @@
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-omni-1.2_FZLql41.width-1300.png",
       "publishedAt": "2026-11-05T17:05:16.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "1b67b47d4f3efda8fd85",
@@ -4036,7 +4308,7 @@
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-omni-1.2_FZLql41.max-600x600.format-webp.webp",
       "publishedAt": "2026-11-05T17:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "06a126dd9b683517f437",
@@ -4148,7 +4420,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-05T08:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "b467c547310cd554412d",
@@ -4164,7 +4436,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-05T08:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "590f421e8c987ecc23d7",
@@ -4244,7 +4516,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-05T00:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "e35fc219fb8b6816a53d",
@@ -4324,7 +4596,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-04T17:50:10.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "58c420165b85486ca124",
@@ -4468,7 +4740,7 @@
       "imageUrl": "https://lh3.googleusercontent.com/UFTBrp1IrRBrc6_f4ibNgtV35iY8F2iTYaqOb1lzR-qZNy-Mb5726xrLKTozohfdZ_3quHe50uyn8z-Wh_Eril_8CVh7py7gH0188sl_EXkoJknlqg=w528-h297-n-nu-rw-lo",
       "publishedAt": "2026-11-03T17:01:49.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "c8a8f9680178ec2ee1a5",
@@ -4484,7 +4756,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-03T16:35:36.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "079035eb8c4f82089c0b",
@@ -4612,7 +4884,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-03T00:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "52f57feb16f1fccb3042",
@@ -4628,7 +4900,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-03T00:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "d960fd3f40e3ddd303e8",
@@ -4740,7 +5012,7 @@
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Oct_AI_Recap_social.max-600x600.format-webp.webp",
       "publishedAt": "2026-11-02T17:45:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "8cbdbe163436e08bac5c",
@@ -4816,11 +5088,11 @@
       "title": "Better Sampling with Replacement",
       "url": "https://timvieira.github.io/blog/better-sampling-with-replacement",
       "author": "Tim Vieira",
-      "summary": "In this article, we look at methods for estimating means in a finite population. Previously, I wrote about the sampling without replacement methods for this problem. Today, I am going to look at sampling with replacement. From means to sparse vectors. As in the previous post, the goal is to estimate a mean $\\mu = \\sum_{i=1}^n p_i f(i)$ when we can only afford $K$ evaluations of $f$. And, as in that post's alternativ…",
-      "imageUrl": "data:image/png;base64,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Ugn67W9/K0nasWOH6urqvDohAACAK+GSXiKfmJgoSXr44Yf10UcfKSQkRL1791afPn10/fXX64c//KE35wgAAOB1l1SCrrvuOh04cEB//vOfJX31sRQ7duzQ9u3btWHDBkoQAABo9C6qBL3zzjv68Y9/rLKyMklffQDq+PHj9cgjjygpKUlJSUmXZZIAAADedlHXBP3sZz9Tz5499d577+njjz/Wk08+qQ0bNqhfv346cODA5ZojAACA111UCdqzZ4/y8/PVr18/devWTePGjdPWrVvVt29fTZ069TJNEQAAwPsuqgT17NlTlZWVbuscDod+9atfqaCgwKsTAwAAuJwuqgSNHz9ev/jFL7R//3639VVVVWrdurVXJwYAAHA5XdSF0Wef8urevbtuu+02JSYmqq6uTi+88ILmzJlzOeYHAABwWVxUCTp06JBKS0v1z3/+U6WlpVq+fLl27dolh8OhOXPm6I033lB8fLzi4+OVlpZ2ueYMAADgsYsqQREREUpNTVVqaqpr3RdffKHt27e7ytFrr72m3/zmNzp+/Li35woAAOA1l/Rmid8UHBysgQMHauDAgd6YDwAAwBXBB6gCAAArUYIAAICVKEEAAMBKlCAAAGAlShAAALASJQgAAFiJEgQAAKxECQIAAFaiBAEAACtRggAAgJUoQQAAwEqUIAAAYCVKEAAAsBIlCAAAWIkSBAAArEQJAgAAVqIEAQAAKwX4egJoOmIfWuuVnH15I7ySAwCAJzgTBAAArEQJAgAAVqIEAQAAK1GCAACAlShBAADASpQgAABgJUoQAACwEiUIAABYiRIEAACsRAkCAABWogQBAAArUYIAAICVKEEAAMBKlCAAAGAlShAAALASJQgAAFiJEgQAAKxECQIAAFaiBAEAACtRggAAgJUoQQAAwEqNogQtXLhQsbGxCg4OVlJSkrZs2XLOsTt27NDtt9+u2NhYORwO5efne5wJAADs4/MStHr1amVlZSknJ0clJSVKSEhQamqqKisr6x1/6tQpdenSRXl5eYqMjPRKJgAAsI/PS9D8+fM1ceJEZWRkqFevXlq8eLGaN2+uZcuW1Tt+4MCBevLJJzVmzBgFBQV5JVOSTp8+rerqarcFAABcvQJ8eee1tbXatm2bpk+f7lrn5+en5ORkFRcXX9HM3NxcPf7445d0n/Bc7ENrvZKzL2+EV3IAAFc/n54JOnLkiOrq6hQREeG2PiIiQuXl5Vc0c/r06aqqqnIt+/fvv6T7BwAATYNPzwQ1JkFBQed8eg0AAFx9fHomKDw8XP7+/qqoqHBbX1FRcc6Lnn2RCQAArj4+LUGBgYHq37+/CgsLXeucTqcKCws1ePDgRpMJAACuPj5/OiwrK0vp6ekaMGCABg0apPz8fNXU1CgjI0OSNG7cOHXo0EG5ubmSvrrw+V//+pfr6wMHDqi0tFQtW7ZUt27dGpQJAADg8xI0evRoHT58WDNnzlR5ebkSExNVUFDgurC5rKxMfn5fn7A6ePCg+vbt6/p+7ty5mjt3roYOHaqioqIGZQIAAPi8BElSZmamMjMz673tbLE5KzY2VsYYjzIBAAB8/maJAAAAvkAJAgAAVqIEAQAAK1GCAACAlShBAADASpQgAABgJUoQAACwEiUIAABYiRIEAACsRAkCAABWogQBAAArUYIAAICVKEEAAMBKlCAAAGAlShAAALASJQgAAFiJEgQAAKxECQIAAFaiBAEAACtRggAAgJUoQQAAwEqUIAAAYCVKEAAAsFKArycAXG6xD631Ss6+vBFeyQEANA6cCQIAAFaiBAEAACtRggAAgJUoQQAAwEqUIAAAYCVKEAAAsBIlCAAAWIkSBAAArEQJAgAAVqIEAQAAK1GCAACAlShBAADASpQgAABgJUoQAACwEiUIAABYiRIEAACsRAkCAABWogQBAAArUYIAAICVKEEAAMBKlCAAAGAlShAAALASJQgAAFgpwNcTAJqq2IfWei1rX94Ir2UBABqGM0EAAMBKlCAAAGAlShAAALASJQgAAFiJEgQAAKzEq8OARshbrzzjVWcAcG6cCQIAAFZqNCVo4cKFio2NVXBwsJKSkrRly5bzjn/55ZcVFxen4OBg9enTR3/961/dbh8/frwcDofbkpaWdjl3AQAANCGNogStXr1aWVlZysnJUUlJiRISEpSamqrKysp6x7/77rsaO3asJkyYoPfff1+jRo3SqFGj9OGHH7qNS0tL06FDh1zLiy++eCV2BwAANAGNogTNnz9fEydOVEZGhnr16qXFixerefPmWrZsWb3jFyxYoLS0NGVnZ6tnz56aNWuW+vXrp2eeecZtXFBQkCIjI11LWFjYldgdAADQBPi8BNXW1mrbtm1KTk52rfPz81NycrKKi4vr3aa4uNhtvCSlpqZ+Z3xRUZHat2+vHj16aNKkSTp69Og553H69GlVV1e7LQAA4Orl8xJ05MgR1dXVKSIiwm19RESEysvL692mvLz8guPT0tK0YsUKFRYWavbs2dq4caOGDx+uurq6ejNzc3MVGhrqWjp27OjhngEAgMbsqn2J/JgxY1xf9+nTR/Hx8eratauKioo0bNiw74yfPn26srKyXN9XV1dThAAAuIr5/ExQeHi4/P39VVFR4ba+oqJCkZGR9W4TGRl5UeMlqUuXLgoPD9fu3bvrvT0oKEitW7d2WwAAwNXL5yUoMDBQ/fv3V2FhoWud0+lUYWGhBg8eXO82gwcPdhsvSevXrz/neEn67LPPdPToUUVFRXln4gAAoEnzeQmSpKysLC1dulTPP/+8du7cqUmTJqmmpkYZGRmSpHHjxmn69Omu8VOmTFFBQYHmzZunjz76SI899pi2bt2qzMxMSdLJkyeVnZ2tTZs2ad++fSosLNTIkSPVrVs3paam+mQfAQBA49IorgkaPXq0Dh8+rJkzZ6q8vFyJiYkqKChwXfxcVlYmP7+v+9oNN9yglStX6tFHH9XDDz+s7t2769VXX9X1118vSfL399cHH3yg559/XsePH1d0dLRSUlI0a9YsBQUF+WQfAQBA49IoSpAkZWZmus7kfFtRUdF31t15552688476x0fEhKidevWeXN6AADgKtMong4DAAC40ihBAADASpQgAABgJUoQAACwEiUIAABYiRIEAACsRAkCAABWogQBAAArUYIAAICVGs07RgO4MmIfWuuVnH15I7ySAwC+wpkgAABgJUoQAACwEiUIAABYiRIEAACsRAkCAABWogQBAAArUYIAAICVKEEAAMBKlCAAAGAlShAAALASJQgAAFiJEgQAAKxECQIAAFaiBAEAACtRggAAgJUCfD0BAFeP2IfWeiVnX94Ir+QAwPlwJggAAFiJEgQAAKxECQIAAFaiBAEAACtRggAAgJUoQQAAwEq8RB5Ak8DL7wF4G2eCAACAlShBAADASpQgAABgJUoQAACwEhdGA7Caty64lrjoGmhqOBMEAACsxJkgALhMeFk/0LhRggCgCaJgAZ7j6TAAAGAlzgQBANxwlgm24EwQAACwEiUIAABYiRIEAACsRAkCAABWogQBAAArUYIAAICVeIk8AOCK4HPa0NhQggAATR7vbYRLwdNhAADASpwJAgDgPDjLdPXiTBAAALASJQgAAFiJEgQAAKzUaErQwoULFRsbq+DgYCUlJWnLli3nHf/yyy8rLi5OwcHB6tOnj/7617+63W6M0cyZMxUVFaWQkBAlJydr165dl3MXAABAE9IoStDq1auVlZWlnJwclZSUKCEhQampqaqsrKx3/LvvvquxY8dqwoQJev/99zVq1CiNGjVKH374oWvMnDlz9NRTT2nx4sXavHmzWrRoodTUVH3xxRdXarcAAEAj1ihK0Pz58zVx4kRlZGSoV69eWrx4sZo3b65ly5bVO37BggVKS0tTdna2evbsqVmzZqlfv3565plnJH11Fig/P1+PPvqoRo4cqfj4eK1YsUIHDx7Uq6++egX3DAAANFY+f4l8bW2ttm3bpunTp7vW+fn5KTk5WcXFxfVuU1xcrKysLLd1qamproKzd+9elZeXKzk52XV7aGiokpKSVFxcrDFjxnwn8/Tp0zp9+rTr+6qqKklSdXX1Je/b+ThPn/JKzrfn563cy5ld32PaFLN5rK+ObP4/8lifL/dyZ1+fs84r2R8+nuqVnKvB2cfZGHPhwcbHDhw4YCSZd9991219dna2GTRoUL3bNGvWzKxcudJt3cKFC0379u2NMca88847RpI5ePCg25g777zT3HXXXfVm5uTkGEksLCwsLCwsV8Gyf//+C3YQn58JaiymT5/udnbJ6XTqP//5j9q2bSuHw3HF51NdXa2OHTtq//79at26daPPJfvKZjfFOTfV7KY4Z7KvXC7ZVy63oYwxOnHihKKjoy841uclKDw8XP7+/qqoqHBbX1FRocjIyHq3iYyMPO/4s/+tqKhQVFSU25jExMR6M4OCghQUFOS27pprrrmYXbksWrdufVl+iC5XLtlXNrspzrmpZjfFOZN95XLJvnK5DREaGtqgcT6/MDowMFD9+/dXYWGha53T6VRhYaEGDx5c7zaDBw92Gy9J69evd43v3LmzIiMj3cZUV1dr8+bN58wEAAB28fmZIEnKyspSenq6BgwYoEGDBik/P181NTXKyMiQJI0bN04dOnRQbm6uJGnKlCkaOnSo5s2bpxEjRmjVqlXaunWrlixZIklyOByaOnWqnnjiCXXv3l2dO3fWjBkzFB0drVGjRvlqNwEAQCPSKErQ6NGjdfjwYc2cOVPl5eVKTExUQUGBIiIiJEllZWXy8/v6pNUNN9yglStX6tFHH9XDDz+s7t2769VXX9X111/vGvPAAw+opqZGP/3pT3X8+HENGTJEBQUFCg4OvuL7dymCgoKUk5PznafoGmsu2Vc2uynOualmN8U5k33lcsm+crmXg8OYhryGDAAA4Ori82uCAAAAfIESBAAArEQJAgAAVqIEAQAAK1GCGqGFCxcqNjZWwcHBSkpK0pYtW7yS+/e//1233HKLoqOj5XA4vPZhsrm5uRo4cKBatWql9u3ba9SoUfr444+9kr1o0SLFx8e73nRr8ODBeuONN7yS/U15eXmut1bw1GOPPSaHw+G2xMXFeT7J/+/AgQP68Y9/rLZt2yokJER9+vTR1q1bPc6NjY39zrwdDocmT57sUW5dXZ1mzJihzp07KyQkRF27dtWsWbMa9rk+DXDixAlNnTpVMTExCgkJ0Q033KD33nvvonMudHwYYzRz5kxFRUUpJCREycnJ2rVrl1eyX3nlFaWkpLjeob60tNQr8z5z5owefPBB9enTRy1atFB0dLTGjRungwcPejznxx57THFxcWrRooXCwsKUnJyszZs3ezznb/v5z38uh8Oh/Px8r2SPHz/+Oz/jaWlpXpv3zp07deuttyo0NFQtWrTQwIEDVVZW5nF2fcemw+HQk08+6VHuyZMnlZmZqWuvvVYhISGuDzFviAtlV1RUaPz48YqOjlbz5s2VlpbW4GPmSqEENTKrV69WVlaWcnJyVFJSooSEBKWmpqqystLj7JqaGiUkJGjhwoVemOnXNm7cqMmTJ2vTpk1av369zpw5o5SUFNXU1Hicfe211yovL0/btm3T1q1bdfPNN2vkyJHasWOHF2b+lffee0+/+93vFB8f77XM3r1769ChQ67l7bff9krusWPHdOONN6pZs2Z644039K9//Uvz5s1TWFiYx9nvvfee25zXr18vSbrzzjs9yp09e7YWLVqkZ555Rjt37tTs2bM1Z84cPf300x7PWZJ+8pOfaP369frDH/6g7du3KyUlRcnJyTpw4MBF5Vzo+JgzZ46eeuopLV68WJs3b1aLFi2UmpqqL774wuPsmpoaDRkyRLNnz76oOV8o+9SpUyopKdGMGTNUUlKiV155RR9//LFuvfVWj+d83XXX6ZlnntH27dv19ttvKzY2VikpKTp8+LDH2WetWbNGmzZtatDHH1xMdlpamtvP+osvvuiV7D179mjIkCGKi4tTUVGRPvjgA82YMaNBb81yoexvzvfQoUNatmyZHA6Hbr/9do9ys7KyVFBQoBdeeEE7d+7U1KlTlZmZqddee82jORtjNGrUKP373//Wn//8Z73//vuKiYlRcnKyV/42eM0FP10MV9SgQYPM5MmTXd/X1dWZ6Ohok5ub69X7kWTWrFnj1cyzKisrjSSzcePGy5IfFhZmfv/733sl68SJE6Z79+5m/fr1ZujQoWbKlCkeZ+bk5JiEhASPc+rz4IMPmiFDhlyW7G+bMmWK6dq1q3E6nR7ljBgxwtx7771u62677TZz9913e5RrjDGnTp0y/v7+5vXXX3db369fP/PII49ccu63jw+n02kiIyPNk08+6Vp3/PhxExQUZF588UWPsr9p7969RpJ5//33L2HWDTuut2zZYiSZTz/91Ku5VVVVRpLZsGFDg3PPl/3ZZ5+ZDh06mA8//NDExMSY3/72txeVe67s9PR0M3LkyIvOakj26NGjzY9//OPLkv1tI0eONDfffLPHub179za/+tWv3NZdyvHz7eyPP/7YSDIffviha11dXZ1p166dWbp06UVlX06cCWpEamtrtW3bNiUnJ7vW+fn5KTk5WcXFxT6c2cWpqqqSJLVp08aruXV1dVq1apVqamq89vEnkydP1ogRI9wec2/YtWuXoqOj1aVLF919990NOh3eEK+99poGDBigO++8U+3bt1ffvn21dOlSr2R/U21trV544QXde++9Hn+A8A033KDCwkJ98sknkqR//vOfevvttzV8+HCP5/nll1+qrq7uO//SDgkJ8drZN0nau3evysvL3X5OQkNDlZSU1KSOTemr49PhcHj1sxFra2u1ZMkShYaGKiEhweM8p9Ope+65R9nZ2erdu7cXZuiuqKhI7du3V48ePTRp0iQdPXrU40yn06m1a9fquuuuU2pqqtq3b6+kpCSvXXbwTRUVFVq7dq0mTJjgcdYNN9yg1157TQcOHJAxRm+99ZY++eQTpaSkeJR7+vRpSXI7Nv38/BQUFOTVY9NTlKBG5MiRI6qrq3O9U/ZZERERKi8v99GsLo7T6dTUqVN14403ur2Dtye2b9+uli1bKigoSD//+c+1Zs0a9erVy+PcVatWqaSkxPVxLN6SlJSk5cuXq6CgQIsWLdLevXt100036cSJEx5n//vf/9aiRYvUvXt3rVu3TpMmTdJ9992n559/3gsz/9qrr76q48ePa/z48R5nPfTQQxozZozi4uLUrFkz9e3bV1OnTtXdd9/tcXarVq00ePBgzZo1SwcPHlRdXZ1eeOEFFRcX69ChQx7nn3X2+GvKx6YkffHFF3rwwQc1duxYr3yw5euvv66WLVsqODhYv/3tb7V+/XqFh4d7nDt79mwFBATovvvu8zjr29LS0rRixQoVFhZq9uzZ2rhxo4YPH666ujqPcisrK3Xy5Enl5eUpLS1Nb775pn70ox/ptttu08aNG700+688//zzatWqlW677TaPs55++mn16tVL1157rQIDA5WWlqaFCxfq+9//vke5cXFx6tSpk6ZPn65jx46ptrZWs2fP1meffebVY9NTjeJjM3D1mDx5sj788EOvNv0ePXqotLRUVVVV+tOf/qT09HRt3LjRoyK0f/9+TZkyRevXr/f6R6l88wxHfHy8kpKSFBMTo5deesnjf7k5nU4NGDBAv/nNbyRJffv21YcffqjFixcrPT3do+xvevbZZzV8+PCLuhbjXF566SX98Y9/1MqVK9W7d2+VlpZq6tSpio6O9sqc//CHP+jee+9Vhw4d5O/vr379+mns2LHatm2bx9lXkzNnzuiuu+6SMUaLFi3ySuYPfvADlZaW6siRI1q6dKnuuusubd68We3bt7/kzG3btmnBggUqKSnx+CxkfcaMGeP6uk+fPoqPj1fXrl1VVFSkYcOGXXKu0+mUJI0cOVL333+/JCkxMVHvvvuuFi9erKFDh3o28W9YtmyZ7r77bq/87nr66ae1adMmvfbaa4qJidHf//53TZ48WdHR0R6dIW/WrJleeeUVTZgwQW3atJG/v7+Sk5M1fPhwr70owhs4E9SIhIeHy9/fXxUVFW7rKyoqFBkZ6aNZNVxmZqZef/11vfXWW7r22mu9lhsYGKhu3bqpf//+ys3NVUJCghYsWOBR5rZt21RZWal+/fopICBAAQEB2rhxo5566ikFBAR4/K/Cb7rmmmt03XXXaffu3R5nRUVFfaf89ezZ02tPt0nSp59+qg0bNugnP/mJV/Kys7NdZ4P69Omje+65R/fff7/XzsB17dpVGzdu1MmTJ7V//35t2bJFZ86cUZcuXbySL8l1/DXVY/NsAfr000+1fv16r5wFkqQWLVqoW7du+t73vqdnn31WAQEBevbZZz3K/Mc//qHKykp16tTJdWx++umn+uUvf6nY2FivzPubunTpovDwcI+Pz/DwcAUEBFz24/Mf//iHPv74Y68cn59//rkefvhhzZ8/X7fccovi4+OVmZmp0aNHa+7cuR7n9+/fX6WlpTp+/LgOHTqkgoICHT161KvHpqcoQY1IYGCg+vfvr8LCQtc6p9OpwsJCr10DczkYY5SZmak1a9bob3/7mzp37nxZ78/pdLqeb75Uw4YN0/bt21VaWupaBgwYoLvvvlulpaXy9/f30my/egnqnj17FBUV5XHWjTfe+J23H/jkk08UExPjcfZZzz33nNq3b68RI0Z4Je/UqVNuH4AsSf7+/q5/OXtLixYtFBUVpWPHjmndunUaOXKk17I7d+6syMhIt2OzurpamzdvbtTHpvR1Adq1a5c2bNigtm3bXrb78saxec899+iDDz5wOzajo6OVnZ2tdevWeWmmX/vss8909OhRj4/PwMBADRw48LIfn88++6z69+/vlWuvzpw5ozNnzlz24zM0NFTt2rXTrl27tHXrVq8em57i6bBGJisrS+np6RowYIAGDRqk/Px81dTUKCMjw+PskydPuv1rZ+/evSotLVWbNm3UqVOnS86dPHmyVq5cqT//+c9q1aqV6xqJ0NBQhYSEeDTn6dOna/jw4erUqZNOnDihlStXqqioyONfhq1atfrONUstWrRQ27ZtPb6Wadq0abrlllsUExOjgwcPKicnR/7+/ho7dqxHuZJ0//3364YbbtBvfvMb3XXXXdqyZYuWLFmiJUuWeJwtffVH7LnnnlN6eroCArzz6+GWW27Rr3/9a3Xq1Em9e/fW+++/r/nz5+vee+/1Sv66detkjFGPHj20e/duZWdnKy4u7qKPmQsdH1OnTtUTTzyh7t27q3PnzpoxY4aio6M1atQoj7P/85//qKyszPX+PWf/kEZGRl7wTNP5sqOionTHHXeopKREr7/+uurq6lzHZ5s2bRQYGHhJuW3bttWvf/1r3XrrrYqKitKRI0e0cOFCHThwoEFvqXChx+PbRa1Zs2aKjIxUjx49PMpu06aNHn/8cd1+++2KjIzUnj179MADD6hbt25KTU31eN7Z2dkaPXq0vv/97+sHP/iBCgoK9Je//EVFRUUeZ0tfFe+XX35Z8+bNu2BeQ3OHDh2q7OxshYSEKCYmRhs3btSKFSs0f/58j7NffvlltWvXTp06ddL27ds1ZcoUjRo1yuOLrr3Kp69NQ72efvpp06lTJxMYGGgGDRpkNm3a5JXct956y0j6zpKenu5Rbn2Zksxzzz3n8ZzvvfdeExMTYwIDA027du3MsGHDzJtvvulxbn289RL50aNHm6ioKBMYGGg6dOhgRo8ebXbv3u35BP+/v/zlL+b66683QUFBJi4uzixZssRr2evWrTOSzMcff+y1zOrqajNlyhTTqVMnExwcbLp06WIeeeQRc/r0aa/kr1692nTp0sUEBgaayMhIM3nyZHP8+PGLzrnQ8eF0Os2MGTNMRESECQoKMsOGDWvw43Sh7Oeee67e23NycjzKPvuS+/qWt95665JzP//8c/OjH/3IREdHm8DAQBMVFWVuvfVWs2XLFq88Ht92MS+RP1/2qVOnTEpKimnXrp1p1qyZiYmJMRMnTjTl5eVem/ezzz5runXrZoKDg01CQoJ59dVXvZb9u9/9zoSEhFzUz/eFcg8dOmTGjx9voqOjTXBwsOnRo4eZN29eg94a40LZCxYsMNdee61p1qyZ6dSpk3n00Ue9dtx7i8OYRnSFEgAAwBXCNUEAAMBKlCAAAGAlShAAALASJQgAAFiJEgQAAKxECQIAAFaiBAEAACtRggAAgJUoQQAAwEqUIAAAYCVKEGCx//qv/9LUqVN9PY2rUkMeWx5/wLf4FHnAYq+88oqaNWsm6as/yImJicrPz/ftpHyIxwCwCyUIsFibNm18PYVGo7a21tdTAHCF8XQYYLGzT8eMHz9eGzdu1IIFC+RwOORwOLRv3z5JktPpVG5urjp37qyQkBAlJCToT3/6k1vGL37xC02dOlVhYWGKiIjQ0qVLVVNTo4yMDLVq1UrdunXTG2+84Xbff/rTn9SnTx+FhISobdu2Sk5OVk1NTYPnfr7tT58+rfvuu0/t27dXcHCwhgwZovfee+87+56ZmampU6cqPDxcqampl/wY1NTUaNy4cWrZsqWioqI0b968Bu/Hl19+qczMTIWGhio8PFwzZsyQMUYrVqxQ27Ztdfr0abfxo0aN0j333HPOvPLycjkcDi1YsEB9+/ZVcHCwevfurbfffrvBcwKsYQBYa+jQoWbKlCnm+PHjZvDgwWbixInm0KFD5tChQ+bLL780xhjzxBNPmLi4OFNQUGD27NljnnvuORMUFGSKiopcGa1atTKzZs0yn3zyiZk1a5bx9/c3w4cPN0uWLDGffPKJmTRpkmnbtq2pqakxxhhz8OBBExAQYObPn2/27t1rPvjgA7Nw4UJz4sSJBs37Qtvfd999Jjo62vz1r381O3bsMOnp6SYsLMwcPXrUbd9btmxpsrOzzUcffWRKS0sv+TGYNGmS6dSpk9mwYYP54IMPzA9/+EPTqlUrM2XKlAs+/i1btjRTpkwxH330kXnhhRdM8+bNzZIlS8ypU6dMaGioeemll1zjKyoqTEBAgPnb3/52zsw33njDSDLx8fGmqKjI7Ny506SlpZlOnTqZurq6Bj2+gC0oQYDFzpagb3991hdffGGaN29u3n33Xbf1EyZMMGPHjnVtN2TIENdtX375pWnRooW55557XOsOHTpkJJni4mJjjDHbtm0zksy+ffsuad7n2/7kyZOmWbNm5o9//KNrXW1trYmOjjZz5sxx2/e+ffu6bXspj8GJEydMYGCgW1k5evSoCQkJaVAJ6tmzp3E6na51Dz74oOnZs6cx5qtyNXz4cNdt8+bNM126dHEb/215eXmmWbNmZu/eva51W7duNZJMWVmZMcaYwsJCM3fu3PPODbAB1wQBOKfdu3fr1KlT+u///m+39bW1terbt6/r+/j4eNfX/v7+atu2rfr06eNaFxERIUmqrKyUJCUkJGjYsGHq06ePUlNTlZKSojvuuENhYWENmtf5tt+zZ4/OnDmjG2+80TW+WbNmGjRokHbu3OmW079/f48fgz179qi2tlZJSUmu29q0aaMePXo0aF++973vyeFwuL4fPHiw5s2bp7q6Ok2cOFEDBw7UgQMH1KFDBy1fvlzjx493G/9tpaWluu222xQbG+ta17p1a7cxN998s26++eYGzQ+4mlGCAJzTyZMnJUlr165Vhw4d3G4LCgpyfX32FWZnORwOt3Vn/2g7nU5JXxWl9evX691339Wbb76pp59+Wo888og2b96szp07X3Be59v+YrRo0eKCYy70GPznP/+5qPu8GH379lVCQoJWrFihlJQU7dixQ2vXrj3vNqWlpUpPT3dbV1xcrPDwcNf8b731Vv361792K6qAjbgwGoAkKTAwUHV1dW7revXqpaCgIJWVlalbt25uS8eOHT26P4fDoRtvvFGPP/643n//fQUGBmrNmjUeb9+1a1cFBgbqnXfecY09c+aM3nvvPfXq1eu8mZfyGHTt2lXNmjVzK2DHjh3TJ5980qD9+HZx27Rpk7p37y5/f39J0k9+8hMtX75czz33nJKTk8/7uH/++efatWuX2z44nU7l5+crPT1dfn5f/cr/6KOPFBcX16D5AVczzgQBkCTFxsZq8+bN2rdvn1q2bKk2bdqoVatWmjZtmu6//345nU4NGTJEVVVVeuedd9S6devvnHFoqM2bN6uwsFApKSlq3769Nm/erMOHD6tnz54eb9+iRQtNmjRJ2dnZatOmjTp16qQ5c+bo1KlTmjBhwmV5DCZMmKDs7Gy1bdtW7du31yOPPOIqHBdSVlamrKws/exnP1NJSYmefvppt1eX/e///q+mTZumpUuXasWKFefN2r59uxwOh1544QXdfPPNuuaaazRz5kwdP35cjz76qCTpxIkTCg4O/s7ZO8BGlCAAkqRp06YpPT1dvXr10ueff669e/cqNjZWs2bNUrt27ZSbm6t///vfuuaaa9SvXz89/PDDl3xfrVu31t///nfl5+erurpaMTExmjdvnoYPHy5JWr58uTIyMmSMuaTt8/Ly5HQ6dc899+jEiRMaMGCA1q1bd8Frji71MXjyySd18uRJ3XLLLWrVqpV++ctfqqqqqkGPxbhx4/T5559r0KBB8vf315QpU/TTn/7UdXtoaKhuv/12rV27VqNGjTpvVmlpqeLi4vTAAw/o9ttvV1VVleul/9dcc40kaceOHerdu3eD5gZc7RzmXL9lAMBHcnJytHHjRhUVFfl6Ko3CsGHD1Lt3bz311FPnHTd58mQdO3ZMK1euPOeYpUuX6vDhwx6VWOBqwTVBABqdN954Q3PmzPH1NHzu2LFjWrNmjYqKijR58uQLji8tLXV7pV59tm/fruuvv95bUwSaNM4EAUAjFRsbq2PHjmnGjBmaNm3aeccaYxQaGqpVq1bpf/7nf67QDIGmjRIEAACsxNNhAADASpQgAABgJUoQAACwEiUIAABYiRIEAACsRAkCAABWogQBAAArUYIAAICVKEEAAMBKlCAAAGCl/wc87ZtJ4S5wywAAAABJRU5ErkJggg==",
+      "summary": "In this article, we look at methods for estimating means in a finite population. Previously, I wrote about the sampling without replacement methods for this problem. Today, I am going to look at sampling with replacement. From means to sparse vectors. As in the previous post, the goal is to estimate a mean $\\mu = \\sum_{i=1}^N p_i f(i)$, where $\\boldsymbol{p}$ is a probability distribution over the $N$ items $\\{ 1, \\…",
+      "imageUrl": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABIMAAANsCAYAAADIvmguAAAAOnRFWHRTb2Z0d2FyZQBNYXRwbG90bGliIHZlcnNpb24zLjExLjIsIGh0dHBzOi8vbWF0cGxvdGxpYi5vcmcvgI3uAAAAAAlwSFlzAAAewgAAHsIBbtB1PgAAklJJREFUeJzs3XeUVdXhNuB3aNIFsaCAghobYu9dY2xoVGyIPWoksSXRJJr8EjVFTaLRqFFjx4a9JLZYopGoREWxIVZEQERA6R3u9weZ+4HMwAwCA5znWeuudWfOPvu+MwxzZt7Z55yKUqlUCgAAAACFUK+uAwAAAACw5CiDAAAAAApEGQQAAABQIMogAAAAgAJRBgEAAAAUiDIIAAAAoECUQQAAAAAFogwCAAAAKBBlEAAAAECBKIMAAAAACkQZBAAAAFAgyiAAAACAAlEGAQAAABSIMggAAACgQJRBAAAAAAWiDAIAAAAokAZ1HYBlz5QpU/LWW28lSVZZZZU0aODLCAAAABa1GTNmZOTIkUmSLl26pHHjxotkXr/FU2tvvfVWttlmm7qOAQAAAIXx8ssvZ+utt14kczlNDAAAAKBArAyi1lZZZZXy85dffjmrr756HaYBAACA5dPw4cPLZ+bM+bv4N6UMotbmvEbQ6quvnvbt29dhGgAAAFj+Lcrr9TpNDAAAAKBAlEEAAAAABaIMAgAAACgQZRAAAABAgSiDAAAAAApEGQQAAABQIMogAAAAgAJRBgEAAAAUiDIIAAAAoECUQQAAAAAFogwCAAAAKBBlEAAAAECBKIMAAAAACkQZBAAAAFAgyiAAAACAAlEGAQAAABSIMggAAACgQJRBAAAAAAWiDAIAAAAoEGUQAAAAQIEogwAAAAAKRBkEAAAAUCDKIAAAAIACUQYBAAAAFIgyCAAAAKBAlEEAAAAABaIMAgAAACgQZRAAAABAgSiDAAAAAApEGQQAAABQIMogAAAAgAJRBgEAAAAUSIO6DgBLWsdzHq3rCHP55OKudR0BAACAArEyCAAAAKBAlEEAAAAABaIMAgAAACgQZRAAAABAgSiDAAAAAApEGQQAAABQIMogAAAAgAJRBgEAAAAUiDIIAAAAoECUQQAAAAAFogwCAAAAKBBlEAAAAECBKIMAAAAACkQZBAAAAFAgyiAAAACAAlEGAQAAABSIMggAAACgQJRBAAAAAAWiDAIAAAAoEGUQAAAAQIEogwAAAAAKRBkEAAAAUCDKIAAAAIACUQYBAAAAFIgyCAAAAKBAlEEAAAAABaIMAgAAACgQZRAAAABAgTSo6wBLs1mzZuWll17K+++/n6lTp2attdbKbrvtliZNmiyy1xg9enTeeuutvPfee2nXrl26dOmStdZaa4H7TZw4MR9++GGNXqN9+/Zp06bNN40KAAAALAeUQdV46KGHcuaZZ+bTTz+d6/0tW7bMz3/+85xzzjmpV2/hF1aNHDkyP/vZz3LLLbfMs2377bfPNddck0033bTa/f/1r3/lu9/9bo1e69prr80pp5yysFEBAACA5YjTxKpwxRVX5OCDDy4XQZ06dcpGG22Uhg0bZty4cfnlL3+ZI488MqVSaaHmHzx4cDbccMNyEdS0adNsvPHGad26dZLkpZdeypZbbpl//OMf850DAAAAoLaUQV/z0ksv5cc//nGSZKONNsrrr7+ejz/+OO+8804+/fTTdOvWLUlyzz335NJLL631/LNmzcqxxx6b0aNHp0WLFrnpppsyfvz4vPXWW/nyyy/z1FNPZe21187MmTNz4okn5vPPP69ynsoyqF27dhk1atR8H8cdd9xCfjYAAACA5Y0y6Gt++tOfZtasWVl55ZXzzDPPZLPNNitva9u2be69997ssssuSZLf//73+eqrr2o1/7PPPpvnn38+SXL55ZfnhBNOmOt0sz333DMPP/xwGjVqlJEjR+bWW2+tcp7KVUsdO3ZMmzZt5vto3LhxrTICAAAAyy9l0BzefffdvPDCC0mSU089NW3btp1nTL169XL++ecnScaMGZP77ruvVq/Rr1+/JEnjxo2rXbGz8cYbZ8stt0ySvPLKK1WOqVwZtOaaa9bq9QEAAIBicwHpOTz00EPl50ceeWS143bdddesscYa+eyzz/Lggw/m5JNPrvFrrLnmmvnRj36UVVddNfXr1692XGURtaDTxDp06FDj166poUOHznf78OHDF/lrAgAAAEuGMmgOr732WpLZ1wpaf/31qx1Xr169HHjggbnmmmvKK31qqnv37unevft8x5RKpbz55ptJkrXXXnue7VOnTs2IESOSzL0yaMiQIZk5c2batWuXhg0b1irXnBZHwQQAAAAsHZwmNocBAwYkSdZaa60Fjq0sYb744ouMGjVqkeZ4+OGH89FHHyWpeoXSkCFDyncymzVrVo4//vi0bNkya665Zjp16pSVVlopJ5xwQkaPHr1IcwEAAADLPiuD5lBZ6qy22moLHDvnmNGjR2fllVdeJBlGjhyZ0047LUmy1VZbZe+9955nzJy3lT/jjDPm2T5hwoTccssteeKJJ3LHHXdkjz32qFWGIUOGzHf78OHDs80229RqTgAAAGDpoAyaw/jx45Mkq6666gLHzlkGjRs3bpG8/rRp03L44Ydn2LBhadasWW6//fZUVFTMM27s2LFp2bJlxo0bl06dOuXMM8/M1ltvnXbt2uXdd9/NnXfemdtuuy2ff/55Dj/88AwcOLBWZVX79u0XyccDAAAALH2UQXOoLF5mzpy5wLFzjpnz1vALq1Qq5dhjj81zzz2XJLnmmmuqvW5Rt27d0q1bt4wZMybNmzdPgwb//59xrbXWyj777JNdd901J510UkaPHp2zzjorvXr1+sYZAQAAgGWfawbNoUWLFklmXwdoQSov4Dznft/EGWeckbvvvjtJ8rvf/S7HHHPMAvdp1arVXEXQnE488cR07do1SXLPPffUqOACAAAAln/KoDlUnh42Z9FTnTnHrLLKKt/odS+44IJcddVVSZJTTjklv/zlL7/RfJUOPfTQJMmUKVPy/vvvL5I5AQAAgGWbMmgOnTt3TpJ88MEHCxz74YcfJknWWGONtG7deqFf869//WvOP//8JMlhhx2Wq6++eqHn+roNNtig/HzgwIGLbF4AAABg2aUMmsPWW2+dJBk0aFD69etX7bhp06bl4YcfTjL7jl8L66677irfDWyfffbJ7bffXqPrD02cODFjx47NhAkT5jtu6NCh5efNmzdf6JwAAADA8kMZNIeDDz64/PyOO+6odtxjjz2Wr776KklyyCGHLNRrPfHEEzn22GMza9as7LTTTrn//vvTqFGjGu179tlnp1WrVunYseN8rwX09NNPJ5l9gevNNttsoXICAAAAyxdl0Bw6deqUfffdN8ns07eeeeaZecYMHTo0Z555ZpLZ1xjq1q3bPGP+9a9/5eabb86kSZOqfJ2+ffvmkEMOyfTp07P55pvnkUceSdOmTWucc4899kiSjB49utrTyvr27ZsbbrghSXLggQd+4+saAQAAAMsHt5b/mj/+8Y959tlnM2XKlBx88MH529/+loMOOigNGzbMSy+9lFNOOSWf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X345jRs3zvvvv19u6GrqgAMOyCOPPJJmzZrlxRdfnOeUs5deeim77bZbpk2blh49euSOO+6YZ4477rgjRx99dJLktNNOyxVXXJGKiory9gEDBmTXXXfNqFGjstFGG+XNN99M/fr1a5VzfqwMWrSsDAIAAKAqi+v3bxeQnsPFF1+c6dOnp2HDhundu/dcRVCStGrVKr179079+vUzZcqU/OlPf6rV/NOmTcuTTz6ZJPnpT39a5bWHtt9++5x22mlJUh77dZUrlzbccMNcdtllcxVByezTzC6//PIks4uh+++/v1Y5AQAAgOWXMuh/pk+fngceeCBJss8++1Tbtq299trZfffdkyT33ntvldcVqs7bb7+dadOmJUl22WWXasdtv/32SZJRo0Zl6NChc23r379/3n///STJ8ccfnwYNqj7T79BDD82KK66YJLn77rtrnDGZ3TzO7zF8+PBazQcAAAAsPVwz6H/69euXMWPGJEl69Ogx37E9evTI008/nc8//zzvvPNOunTpUqPX6Ny5cz7//PMkycorr1ztuLFjx5afN2/efK5tTz/9dJKkoqIi3bt3r3aOFVZYIYccckhuuumm8j41VdtT3wAAAIBlh5VB/1N5e/ckC7zgcuXKnSR56623avwaK6ywQlZbbbWsttpq872Gzz/+8Y8kyTrrrJNWrVpVmbN9+/ZZc801a5Rz3Lhx+fTTT2ucEwAAAFh+WRn0P4MGDSo/r+oOXnNabbXVys8//vjjRZqjT58++fvf/54kOf300+fZXplzzgzV+XrOBZVHlYYMGTLf7cOHD5/vbe8BAACApZcy6H/GjRuXJGnZsmUaN24837GtW7dOo0aNMm3atIwfP36RZfjiiy9y5JFHplQqZZNNNknPnj2rzbmgwiqZuwyqTc5l7e5gAAAAQM05Tex/Jk+enCTznJZVncqLM0+cOHGRvP7EiRNzwAEHZNiwYWnSpEl69+6dFVZY4RvlnHPMosoJAAAALNuUQf/TpEmTJMlXX321wLGlUql8selmzZp949eeMWNGDjvssLz88supV69ebrvttmy00UbfOOeXX35Zfr4ocgIAAADLPmXQ/7Rs2TLJ7NOpKlffVOfLL7/M9OnTkyQtWrT4Rq9bKpVy/PHH5/HHH0+SXH755TnkkEMWmHPEiBELnHvOMd80JwAAALB8UAb9z9prr11+Xnn79+rMWbKss8463+h1f/SjH+WOO+5IkpxzzjlVXjR6TpU5F5QxWbQ5AQAAgOWDMuh/unTpUn7+/PPPz3fsv//97/LzjTfeeKFf87e//W2uuOKKJMkpp5ySiy66aIH7VOb87LPP8uGHH9Yo54orrpgOHTosdE4AAABg+aEM+p8tttgiK620UpLkzjvvnO/Yyu2rr756OnfuvFCvd8011+TXv/51kqR79+65+uqra7Tfd77znfLz3r17Vztu4sSJefjhh+fZBwAAACg2ZdD/NGjQoHytnmeeeSZvvvlmleNeeeWVvPDCC0mSww8/PPXq1f5TePfdd+e0005LknTt2jW33nprjefp0qVLNtxwwyTJTTfdlLFjx1Y57vrrry/fQeyII46odUYAAABg+aQMmsMvfvGLNGrUKDNnzsy+++6bTz75ZK7tH3zwQbp27ZpSqZSmTZvmZz/72Txz/PKXv8zaa6+dH/7whymVSvNsf/LJJ3Psscdm1qxZ2XXXXXPvvfemYcOGtcp5wQUXJEk++eSTfPe7382UKVPm2v7www/n7LPPTjK7POrWrVut5gcAAACWXxWlqhqLArvyyitzxhlnJElat26dHj16pGPHjvn4449z5513llfiXHfddTn55JPn2rd///7ZfPPNy28//vjj2Weffcpvv/XWW9l+++3LK3Z23HHHtG7der55jjjiiBx99NHzvL979+65++67kyTrrrtuDjvssLRq1Sr9+vXLAw88kBkzZqRp06b597//na222mohPhPVGzp0aPkaREOGDEn79u0X6fyLW8dzHq3rCHP55OKudR0BAACApdDi+v27wSKZZTly+umnZ9q0afnFL36Rr776Kn/961/n2t64ceNccskl8xRBSdK8efPUq1cvs2bNSpK0atVqru1vvvlmuQhKUj7dbH4222yzKt9/yy23pHHjxunVq1c+/PDDeS4+vfrqq+eOO+5Y5EUQAAAAsGxTBlXhrLPOykEHHZRbbrklL7/8ckaNGpVVVlkl2267bU444YR07Nixyv3WXXfd3H777bnnnnuyzz77ZLvttptr+wYbbJAf/ehHtcqy/fbbV/n+xo0b55Zbbskpp5yS22+/PQMGDMiECROyxhprZK+99spRRx01TxkFAAAA4DQxas1pYouW08QAAACoyuL6/dsFpAEAAAAKRBkEAAAAUCDKIAAAAIACUQYBAAAAFIgyCAAAAKBAlEEAAAAABaIMAgAAACgQZRAAAABAgSiDAAAAAApEGQQAAABQIMogAAAAgAJRBgEAAAAUiDIIAAAAoECUQQAAAAAFogwCAAAAKBBlEAAAAECBKIMAAAAACkQZBAAAAFAgyiAAAACAAlEGAQAAABSIMggAAACgQJRBAAAAAAWiDAIAAAAoEGUQAAAAQIEogwAAAAAKRBkEAAAAUCDKIAAAAIACUQYBAAAAFIgyCAAAAKBAlEEAAAAABaIMAgAAACgQZRAAAABAgSiDAAAAAApEGQQAAABQIMogAAAAgAJRBgEAAAAUiDIIAAAAoECUQQAAAAAFogwCAAAAKBBlEAAAAECBKIMAAAAACkQZBAAAAFAgyiAAAACAAlEGAQAAABSIMggAAACgQJRBAAAAAAWiDAIAAAAoEGUQAAAAQIEogwAAAAAKRBkEAAAAUCDKIAAAAIACUQYBAAAAFIgyCAAAAKBAlEEAAAAABaIMAgAAACgQZRAAAABAgSiDAAAAAApEGQQAAABQIMogAAAAgAJRBgEAAAAUiDIIAAAAoECUQQAAAAAFogwCAAAAKBBlEAAAAECBKIMAAAAACkQZBAAAAFAgyiAAAACAAlEGAQAAABSIMggAAACgQJRBAAAAAAWiDAIAAAAoEGUQAAAAQIEogwAAAAAKRBkEAAAAUCDKIAAAAIACUQYBAAAAFIgyCAAAAKBAlEEAAAAABaIMAgAAACgQZRAAAABAgSiDAAAAAApEGQQAAABQIMogAAAAgAJRBgEAAAAUiDIIAAAAoECUQQAAAAAFogwCAAAAKJAGdR0AWLCO5zxa1xHm8cnFXes6AgAAAAvByiAAAACAAlEGAQAAABSIMggAAACgQJRBAAAAAAWiDAIAAAAoEGUQAAAAQIEogwAAAAAKRBkEAAAAUCDKIAAAAIACUQYBAAAAFIgyCAAAAKBAlEEAAAAABaIMAgAAACgQZRAAAABAgSiDAAAAAApEGQQAAABQIMogAAAAgAJRBgEAAAAUiDIIAAAAoECUQQAAAAAFogwCAAAAKBBlEAAAAECBKIMAAAAACqRBXQdY1g0cODADBw7M5MmTs+aaa2bbbbdNgwbf7NP61VdfZdy4cUmSpk2bZpVVVplnzNSpU/P555/XaL42bdqkefPm3ygTAAAAsHxQBi2kF198Maeddlpef/31ud6/yiqr5JxzzsmPf/zjVFRU1Hre2267LT/84Q8zYcKEJMlBBx2UBx98cJ5xTz/9dPbff/8azXnttdfmlFNOqXUWAAAAYPnjNLGFcM8992SXXXYpF0Errrhi2rVrl4qKiowcOTJnnXVWjjrqqJRKpRrPOXHixJxwwgk59thjy0XQ/AwePHih8wMAAADFZWVQLb377rs57rjjMnPmzLRr1y433XRT9tprryTJJ598kjPOOCP/+Mc/0rt372y++eb56U9/usA533jjjRxxxBF57733kiQ9evRInz59MmTIkGr3qSyD2rZtm//85z/znb+q08wAAACAYlIG1dK5556bKVOmpFmzZvnXv/6V9dZbr7ytY8eOeeihh7LHHnvk3//+d373u9/le9/7Xtq0aTPfObt165aPP/44TZs2zRVXXJETTzwxG2644Xz3+fTTT5MknTp1yjrrrPPNPzAAAACgEJwmVgvDhw/PP/7xjyTJiSeeOFcRVKlevXr5/e9/nyQZN25cevfuvcB5Z82alY022igvv/xyTjzxxBplqVwZtOaaa9Y0PgAAAICVQbXx0EMPZdasWUmSI488stpxO+ywQ9Zaa60MHjw4DzzwQE477bT5znvCCSfk7LPPTtOmTWucZXGWQUOHDp3v9uHDhy/y1wQAAACWDGVQLbz66qtJknbt2mW77bardlxFRUW6deuWyy67rLzP/Pz617+uVY5p06aVbyvfoUOH8vvHjRuXWbNmpVWrVrWa7+vmnBMAAABYvjhNrBbeeeedJLOv07MglWPGjx9fvr7PojJ06NDyCqXGjRvnRz/6UTp06JAVV1wxrVu3Ttu2bfPjH/+4RnclAwAAAIrFyqBaGDVqVJJk1VVXXeDY1VZbba79FuXpXHPeVv6UU06Z5xb2I0aMyOWXX56///3vufPOO7PtttvWav753cUsmX2a2DbbbFOrOQEAAIClgzKoFsaPH59k7qKnOnOOGTdu3CLN8cUXX6R+/fqZOXNmVllllfzwhz/M1ltvnXbt2uXdd9/NnXfemX/84x/5+OOPc9BBB+Xdd9+t1alj7du3X6R5AQAAgKWH08Rq4esrcBbV2No64ogjMmXKlAwaNCiffPJJzjvvvOy3337ZdNNN07179/z973/PpZdemiT5/PPPc8455yy2LAAAAMCyRRlUCy1atEgy+zSsBZlzTOV+i1KDBg3SsWPHNGnSpMrtP/nJT/Ltb387SXLbbbeVrzEEAAAAFJsyqBZWXnnlJLUvgyr3W9J69OiRJJk0aVI+/PDDOskAAAAALF2UQbXQuXPnJMmgQYMWOLZyTPPmzRfpxaNrY8MNNyw/HzBgQJ1kAAAAAJYuyqBa2GqrrZIkn332WV566aVqx5VKpdx///1Jki222CIVFRVLJN/Xff755+XnTZs2rZMMAAAAwNJFGVQLBx54YLnYueOOO6od16dPn/Lt2bt167bIc5x88smpqKhI27Zt53stoOeeey5JUlFRkS5duizyHAAAAMCyRxlUC+3atUvXrl2TJDfccEOeffbZecaMGTMmp512WpLZp4gdeeSR84x54403cv/992fKlCkLlWOPPfZIMvu6RL169apyzFtvvZVrrrkmSbL33ntn9dVXX6jXAgAAAJYvyqBa+sMf/pAVVlghU6dOzUEHHZSHHnqovDpn4MCB6dq1a956660kybnnnptVV111rv2feOKJbLHFFjn00EPLxVJt7b///ll//fWTJD179sxvfvObfPHFF0mSUaNG5YYbbshOO+2U6dOnp3nz5uVSCAAAAEAZVEsbbbRRbrnlltSvXz/jxo3LwQcfnKZNm6Z169bZcMMN8+KLLyZJDj/88Jx77rnz7P/MM8+Uy6PnnnsuM2bMqHWGFi1a5MEHH0yrVq0ybdq0nHfeeVlttdXSokWLrLLKKjn55JMzbty4NG/ePDfeeGM6duz4jT5mAAAAYPmhDFoI3bt3T58+fbL11lsnSaZOnZoxY8YkSdq2bZs///nPueuuu6q8cHS3bt3SpEmTJMkRRxyRBg0aLFSGDTfcMO+9915OOeWU8hwTJkxIMvsaQfvuu2/efvvtHH744Qs1PwAAALB8Wrgmgmy//fZ5+eWX89FHH+X999/P5MmT0759+2y55ZapX7/+fPf7+OOPM2zYsGyxxRbVjuvTp09mzpyZFVZYodoxq666aq699tr85S9/yfvvv58PPvggzZo1y6abbpq2bdt+o48PAAAAWD4pg76hddZZJ+uss06t9mnbtu0Cy5qVV165xvOtsMIK6dKlizuGAQAAAAvkNDEAAACAAlEGAQAAABSIMggAAACgQJRBAAAAAAWyVJVBkyZNSr9+/TJt2rS6jgIAAACwXFqqyqAvvvgiW221VZo3b56vvvoqSXLllVemT58+GT9+fB2nAwAAAFj2LVW3lm/Tpk3OOuus9OvXr/y+H//4x5k5c2YqKiryrW99K1tsscVcj9atW9dhYgAAAIBly1JVBrVo0SKXXHLJXO+7//778+qrr+a1117La6+9lrvuuit33XVXeXvHjh2zxRZb5Mgjj8yhhx66pCMDAAAALFOWqjKoKgceeGAOPPDA8tuff/55+vXrVy6HXnvttTzwwANp0qSJMggAAABgAZb6Mujr2rZtm65du6Zr167l940ePTqjR4+uw1QAAAAAy4ZlrgyqSps2bdKmTZu6jgEAAACw1FsqyqBhw4blrrvuyuuvv54vv/wyLVq0yGqrrZatt946e++9d1ZdddW6jggAAACwXKjzMuiyyy7LOeeck2nTplW5vaKiIgceeGDOP//8bLrppks4HQAAAMDypV5dvvidd96Zn/zkJ3MVQW3atMmaa66Zxo0bJ0lKpVIeeuihbL755jn33HMzc+bMuooLAAAAsMyr0zLowgsvTJI0atQov/nNb/Lll19m1KhRGTx4cCZMmJCXX34555xzTtq2bZtSqZSLL744++23X6ZOnVqXsQEAAACWWXVWBk2ePDnvvPNOkuSSSy7Jr371q7Ru3bq8vX79+tl6661z0UUX5aOPPsq5556bioqKPPnkkzn11FPrKjYAAADAMq3OyqDp06eXn/fo0WO+Y5s2bZoLL7wwf/vb35IkN910U1599dXFmg8AAABgeVRnZVDLli3TokWLJEmTJk1qtM/JJ5+cPffcM6VSKb169Vqc8QAAAACWS3V6zaC99torSfLaa6/VeJ+jjjoqSdKvX7/FkgkAAABgeVanZdCPfvSjVFRU5OKLL67xPmuuuWaSZPz48YsrFgAAAMByq07LoJ122innnntuHn300fzyl7+s0T6DBw9OkrRv335xRgMAAABYLtVpGXT66adnyJAhWWuttXLhhRdmv/32y3vvvVft+IkTJ+bPf/5zkqRbt25LKiYAAADAcqNBXb74Bx98kH/+85/ltx9//PE88cQT2XXXXbP33ntn8803zyqrrJKxY8fmzTffzJ///Od8+umn2WOPPXL88cfXXXAAAACAZVSdlkHbb799PvjggwwaNCilUilJUiqV8txzz+W5556rcp/dd989N998cxo2bLgEkwIAAAAsH+q0DDrvvPNy3nnnZezYsXnttdfy+uuv57XXXstrr72W9957L7NmzZpnn2effTZrrbVW1lhjjWy++eZzPTp16lQHHwUAAADAsqNOy6BKK664Ynbffffsvvvu5fdNmjQp/fv3n6sgeueddzJ9+vQkyWeffZbPPvssjz76aHmfVq1a5amnnspWW221xD8GAAAAgGXBUlEGVaVp06bZYYcdssMOO5TfN23atLz11ltzFURvvvlmJk+enCQZM2ZMJkyYUFeRAQAAAJZ6S20ZVJVGjRplyy23zJZbbll+38yZMzNw4MByObTKKqvUYUIAAACApdsyVQZVpX79+uncuXM6d+6cY445pq7jAAAAACzV6tV1AAAAAACWHGUQAAAAQIEogwAAAAAKRBkEAAAAUCDKIAAAAIACUQYBAAAAFIgyCAAAAKBAlEEAAAAABaIMAgAAACgQZRAAAABAgSiDAAAAAApEGQQAAABQIMogAAAAgAJRBgEAAAAUiDIIAAAAoECUQQAAAAAFogwCAAAAKBBlEAAAAECBKIMAAAAACkQZBAAAAFAgyiAAAACAAlEGAQAAABSIMggAAACgQJRBAAAAAAWiDAIAAAAoEGUQAAAAQIEogwAAAAAKRBkEAAAAUCDKIAAAAIACUQYBAAAAFIgyCAAAAKBAlEEAAAAABaIMAgAAACgQZRAAAABAgSiDAAAAAApEGQQAAABQIMogAAAAgAJRBgEAAAAUiDIIAAAAoEAa1HUAYPnV8ZxH6zrCXD65uGtdRwAAAKhzVgYBAAAAFIgyCAAAAKBAlEEAAAAABaIMAgAAACgQZRAAAABAgSiDAAAAAApEGQQAAABQIMogAAAAgAJRBgEAAAAUiDIIAAAAoECUQQAAAAAFogwCAAAAKBBlEAAAAECBKIMAAAAACkQZBAAAAFAgyiAAAACAAlEGAQAAABSIMggAAACgQJRBAAAAAAWiDAIAAAAoEGUQAAAAQIEogwAAAAAKRBkEAAAAUCDKIAAAAIACUQYBAAAAFIgyCAAAAKBAlEEAAAAABaIMAgAAACgQZRAAAABAgSiDAAAAAApEGQQAAABQIMogAAAAgAJRBgEAAAAUiDIIAAAAoECUQQAAAAAFogwCAAAAKBBlEAAAAECBKIMAAAAACkQZBAAAAFAgyiAAAACAAlEGAQAAABSIMggAAACgQBrUdYBl1aBBg3LjjTfmpZdeyogRI7LKKqtkm222yYknnpj11ltvoef9+9//nscff7z89uWXX54VVlih2vF9+vTJrbfemgEDBmT8+PFp37599tlnnxxzzDFp3br1QucAAAAAlk/KoIVw7bXX5sc//nGmTJky1/ufe+65XHbZZbnoooty1lln1WrOadOm5Wc/+1n+8pe/zPX+Sy65pMoyaOrUqTnllFPSq1evud7/1ltv5fHHH88f/vCH3Hnnndl1111rlQMAAABYvimDaumWW27JD37wgyRJmzZtctxxx2XdddfN4MGD06tXr3z++ec5++yz06hRo5x++uk1mvODDz5I9+7d89prryVJWrZsmXHjxs13n+OPPz533XVXkqRz587p3r17Vlpppbzyyivp3bt3Pvvss+y///55/vnns/nmm3+DjxgAAABYniiDamHEiBHlgqdz58556qmnsvrqq5e3//SnP82+++6bV155JT/96U/z3e9+N2uttdZ853zyySdz6KGHZvz48WnYsGEuvvjiTJo0Kb/61a+q3ef+++8vF0HHHntsbrzxxjRo8P//KX/4wx/mO9/5TsaOHZsTTzwx/fr1S0VFxTf50AEAAIDlhAtI18Ill1ySCRMmpKKiInfddddcRVAye6XQPffckwYNGmTq1Km56KKLFjhnnz59Mn78+HTq1CkvvPBCfvKTnyywuDn//POTJOuuu26uu+66uYqgJNl6661z6aWXJklef/31PPzww7X4KAEAAIDlmTKohkqlUu6+++4kyY477piNN964ynEdO3bMXnvtlSS57777MmPGjAXOfeihh+b111/P1ltvvcCx77zzTt5+++0ks08Vq+7i0j169Ejz5s2TpLyKqKaGDh0638fw4cNrNR8AAACw9HCaWA0NHDgwQ4YMSZIceeSR8x3bo0ePPPbYYxk9enT69euXbbfdttqxJ598ctZcc80a53jyySfLz7t3717tuCZNmuSggw7K7bffPtc+NdGhQ4dajQcAAACWHVYG1VDlapwk2WWXXeY7ds7tc+5XldoUQXPO165du6yzzjo1yvHVV19l2LBhtXodAAAAYPlkZVANffTRR+Xnq6222nzHrrrqqlXutyhzLCjD18d89NFHadeuXY1eo3IFVHWGDx+ebbbZpkZzwbKm4zmP1nWEeXxycde6jgAAACxHlEE1VHmr9/r166dNmzbzHbvCCitkxRVXzNixYxd4i/iFzVGTMmjOUqo2Odq3b1/7YAAAAMAywWliNTRp0qQkyYorrph69Rb8aVtppZWSJBMmTFgsOVq3bl3jDIsjBwAAALBsUgbVUJMmTZLMXmFTKpUWOH7MmDFJkqZNmy6WHJXz1yTD4sgBAAAALJuUQTXUokWLJMmMGTMyevTo+Y6dNm1avvrqq7n2W9Q5RowYscCxc45Z1DkAAACAZZMyqIY6duxYfr6gIuaLL74oP+/UqdNiyVHbMmhR5wAAAACWTcqgGurSpUv5+YsvvjjfsS+88EL5+cYbb7xYcgwbNiyDBw+uUY7mzZtnrbXWWqQ5AAAAgGWTMqiGOnfuXL6D1x133DHfsZXbW7Zsma233nqR5vj2t7+dJCmVSundu3e146ZMmZIHHnigvE9FRcUizQEAAAAsm5RBNVSvXr0ceuihSZLnn38+b775ZpXjPvroozzxxBNJkgMPPDArrLDCIs2xxRZbZJ111kmS3HzzzeW7i33drbfeWr6d/OGHH75IMwAAAADLLmVQLfzsZz9L48aNUyqVst9++81zmtbnn3+evfbaK9OnT0/9+vXzi1/8Yp45rrzyymyxxRb5yU9+UqO7klXl17/+dZLk/fffz6GHHprp06fPtf2ZZ57J6aefniRZf/31lUEAAABAWYO6DrAsWXPNNfOHP/whZ555ZoYNG5Ztttkm3/ve97LOOutk8ODBufnmmzNs2LAkswubDTbYYK79Bw0alDPPPDOlUimvv/56dt111xx44IG1znH00UfnnnvuyaOPPprHH38822yzTY488si0atUq/fr1y2233ZZp06alUaNGuf7669OggX9mAAAAYDYtQS2dccYZmTRpUn71q1/liy++yMUXXzzX9nr16uWcc84pr96ZU/369VNRUVFeEdSwYcOFylCvXr3cddddOfroo/Pwww+nf//+6d+//1xjWrdunV69emXnnXdeqNcAAAAAlk/KoIVwzjnn5Lvf/W6uv/769O3bN1988UVWXnnlbLXVVjnppJOy+eabV7nfmmuumZtuuim33HJLdtttt+y3335Vjttkk01y/PHHJ0m1q3qaN2+ehx56KI8//nhuv/32DBgwIBMmTMgaa6yRvfbaKyeeeGLatm27SD5eAAAAYPmhDFpIG220US677LJa73fcccfluOOOm++YAw44IAcccECN5tt3332z77771joHAAAAUEwuIA0AAABQIMogAAAAgAJRBgEAAAAUiDIIAAAAoECUQQAAAAAFogwCAAAAKBBlEAAAAECBKIMAAAAACkQZBAAAAFAgyiAAAACAAlEGAQAAABSIMggAAACgQJRBAAAAAAWiDAIAAAAoEGUQAAAAQIEogwAAAAAKRBkEAAAAUCDKIAAAAIACUQYBAAAAFIgyCAAAAKBAlEEAAAAABaIMAgAAACgQZRAAAABAgSiDAAAAAApEGQQAAABQIMogAAAAgAJRBgEAAAAUiDIIAAAAoECUQQAAAAAFogwCAAAAKBBlEAAAAECBKIMAAAAACkQZBAAAAFAgyiAAAACAAlEGAQAAABSIMggAAACgQJRBAAAAAAWiDAIAAAAoEGUQAAAAQIEogwAAAAAKRBkEAAAAUCDKIAAAAIACUQYBAAAAFIgyCAAAAKBAlEEAAAAABaIMAgAAACgQZRAAAABAgSiDAAAAAAqkQV0HAOCb63jOo3UdYS6fXNy1riMAAADVsDIIAAAAoECUQQAAAAAFogwCAAAAKBBlEAAAAECBKIMAAAAACkQZBAAAAFAgyiAAAACAAlEGAQAAABSIMggAAACgQJRBAAAAAAWiDAIAAAAoEGUQAAAAQIEogwAAAAAKRBkEAAAAUCDKIAAAAIACUQYBAAAAFIgyCAAAAKBAlEEAAAAABaIMAgAAACgQZRAAAABAgSiDAAAAAApEGQQAAABQIMogAAAAgAJRBgEAAAAUiDIIAAAAoECUQQAAAAAFogwCAAAAKBBlEAAAAECBKIMAAAAACkQZBAAAAFAgyiAAAACAAlEGAQAAABSIMggAAACgQJRBAAAAAAWiDAIAAAAoEGUQAAAAQIEogwAAAAAKRBkEAAAAUCDKIAAAAIACUQYBAAAAFIgyCAAAAKBAlEEAAAAABaIMAgAAACgQZRAAAABAgSiDAAAAAApEGQQAAABQIA3qOgAAxdTxnEfrOsI8Prm4a11HAACAxc7KIAAAAIACUQYBAAAAFIgyCAAAAKBAlEEAAAAABaIMAgAAACgQZRAAAABAgSiDAAAAAApEGQQAAABQIMogAAAAgAJRBgEAAAAUiDIIAAAAoEAa1HUAAFiWdDzn0bqOMJdPLu5a1xEAAFjGWBkEAAAAUCDKIAAAAIACUQYBAAAAFIhrBi3AiBEj8t5772XChAnp0KFDOnfunHr1Fl2H9tVXX+Xdd9/NV199ldVXXz1dunRJw4YNF7jfzJkzM2HChBq9RpMmTdKoUaNvGhUAAABYDlgZVI33338/++67b9ZYY43suuuu6dq1azbZZJN07NgxV111VUql0jeaf/jw4enevXvatm2bHXfcMfvvv3+23HLLrLHGGrngggsyY8aM+e7/5JNPplWrVjV63Hzzzd8oKwAAALD8UAZVoU+fPtl8883zxBNPZNasWalfv36aN2+eJBkyZEhOP/30HHXUUQtdCA0cODCbbrpp7r777kybNi0VFRVp2bJlkmTUqFE5//zzs+eee2bq1KnVzjF48OCFem0AAACg2JRBX/P555/noIMOyqRJk9KyZcvccsstmTRpUsaPH5933303++23X5Kkd+/eufDCC2s9/+TJk7P//vtn5MiRadSoUf785z9n/PjxGTt2bD799NMcd9xxSZJ///vfOe2006qdp7IMWnXVVfPqq6/O99GtW7eF+EwAAAAAyyPXDPqa888/P19++WXq16+fxx9/PDvssEN52wYbbJB//OMf2WuvvfLMM8/koosuyoknnpi2bdvWeP6//OUv+eijj5Ikt956a4444ojytg4dOuSWW25JRUVFbrnlltx00005/fTTs8kmm8wzz6effpok6dSpU7bccsuF/XABAACAgrEyaA4TJ07MrbfemiQ59NBD5yqCKtWrVy+XXHJJeXyvXr1q9RrXXHNNkmTbbbedqwia0x//+Mc0aNAgs2bNKo//usqVQWuuuWatXh8AAAAoNmXQHB577LFMnjw5SXLUUUdVO26zzTbLBhtskCS5//77azz/K6+8Ul7RM7/5V1llley5555JkgceeKDKaxMtzjJo6NCh830MHz58kb8mAAAAsGQ4TWwOr7zySpKkefPm2Xvvvec79rDDDstvf/vb9O/fP9OnT6/R7eAr509mrzxa0PxPPPFEvvjiiwwePDgdO3Ysb5s+fXo+++yzJLNPLas0Y8aMVFRUpH79+gvMMj9zzgkAAAAsX6wMmsM777yTZPZqm0aNGs137DrrrJNkdjHz3nvv1Wr+pk2bZvXVV6/R/Eny9ttvz7Vt2LBhmTVrVpKkVatWOf/889OlS5c0a9YsjRo1yvrrr58LLrhgvncjAwAAAIrJyqA5fPHFF0mS1VZbbYFj5xwzcuTIJTr/nLeVP/nkkzN9+vS5tr///vs5//zzc9999+XOO+9Mly5dapSv0pAhQ+a7ffjw4dlmm21qNScAAACwdFAGzWH8+PFJZt+ufUHmLGvGjRu3ROcfOnRo+XmTJk1y6qmnZuutt067du3y7rvvpnfv3nn++efz9ttvZ//998+AAQPSrFmzGmVMkvbt29d4LAAAALBscZrYHCpPvarJNXfmHFO535Ka/6ijjsqXX36Z119/PYMHD85ll12WHj16ZNddd03Pnj3z3HPP5de//nWS2beg/9WvflWjfAAAAMDyTxk0hxYtWiRJRowYscCxc46p3G9Jzt+6detsttlmadWq1TzbKioqcv7552fHHXdMklx//fVV3pEMAAAAKB5l0BxWWmmlJP//2j7zM2dZ06ZNm6Vi/jlVVFTkuOOOS5JMmDAhH3/8ca3nAAAAAJY/yqA5bLTRRklmX0B55syZ8x1beRHnevXqZf3116/V/OPHj8+XX35Zo/nn3K+2OnfuXH7+9TuSAQAAAMWkDJrDFltskSQZM2ZMnn322fmOvf/++5Mk66+/fpo2bVqr+ZPkgQceqNH8LVq0yLrrrluj+b9uzruQNW7ceKHmAAAAAJYvyqA57L///mnQYPYN1u68885qxw0cODCvv/56kuTggw+u8fw77bRTVl555QXOP3bs2Dz22GNJkgMOOGCeC06ffvrpad26dTbYYIP5XgvohRdeKD+fc5UQAAAAUFzKoDm0adMmBx10UJLkjjvuyL/+9a95xkydOjWnnnpqkqRBgwY5/vjj5xnz6aef5umnn860adPmen/9+vXL45977rncfvvt8+xbKpVy2mmnZerUqUmSk046aZ4x22yzTcaMGZP33nsv9957b5UfywcffJArr7wySbLrrru6XTwAAACQRBk0jwsvvDCNGzfOtGnTctBBB+Xxxx8vbxsxYkS6d+9eLolOOeWUfOtb35pr/379+mX99dfPd77znXznO9+ZZ/5f/OIXWXnllVMqlXLCCSfk1ltvLd86fuzYsfnhD39YLom6du2a3XfffZ45DjjggKy11lpJkhNOOCFXXHFFJk+enCSZMmVK7rvvvuy0006ZMmVKGjdunL/97W+L4DMDAAAALA+UQV/zrW99K7169Uq9evUyfvz47Lfffll55ZWz9tprp3379nnooYeSzD7l69JLL51n/yeeeCJTpkxJkjz//PPzXCi6devWefDBB9O4cePMmDEjxx13XFq3bp111103q666aq699toks69FdOutt1aZsVWrVnnggQfStGnTTJo0KWeeeWaaN2+eDh06pEWLFjnssMPyxRdfZIUVVshf//rXGl/gGgAAAFj+KYOqcPjhh+e5557LxhtvnCQZPXp0Bg0alBkzZqRp06Y566yz8tRTT2WFFVaYZ9999tmn/P6dd965fDv5Oe2000555ZVXsuOOOyZJxo0bl48++ijTpk1Lw4YNc/zxx6dv375V7ltpiy22yDvvvJMjjjgiSTJr1qwMHTo0M2bMSJJsv/32ee211/K9733vm30yAAAAgOVKg7oOsLTaeeed89Zbb+WNN97Iu+++m4kTJ6Zdu3bZaaed0rx582r323LLLfPee+/l/fffzy677FLtuI033jj/+c9/8v777+fNN9/MmDFj0rZt22y//fZp06ZNjTJ27Ngxd911V/76179mwIAB+eCDD9KsWbNsttlmVgMBAAAAVVIGLcCmm26aTTfdtFb7rLXWWuVr+izIeuutl/XWW29hopW1adMmO++8c3beeedvNA8AAACw/HOaGAAAAECBKIMAAAAACkQZBAAAAFAgyiAAAACAAlEGAQAAABSIMggAAACgQJRBAAAAAAWiDAIAAAAoEGUQAAAAQIEogwAAAAAKRBkEAAAAUCDKIAAAAIACUQYBAAAAFIgyCAAAAKBAlEEAAAAABaIMAgAAACgQZRAAAABAgTSo6wAAwOLV8ZxH6zrCPD65uGtdRwAAKCwrgwAAAAAKRBkEAAAAUCDKIAAAAIACUQYBAAAAFIgyCAAAAKBAlEEAAAAABaIMAgAAACgQZRAAAABAgSiDAAAAAApEGQQAAABQIMogAAAAgAJRBgEAAAAUiDIIAAAAoECUQQAAAAAFogwCAAAAKBBlEAAAAECBKIMAAAAACkQZBAAAAFAgyiAAAACAAlEGAQAAABSIMggAAACgQJRBAAAAAAWiDAIAAAAoEGUQAAAAQIEogwAAAAAKRBkEAAAAUCDKIAAAAIACUQYBAAAAFIgyCAAAAKBAlEEAAAAABaIMAgAAACiQBnUdAACgKh3PebSuI8zlk4u71nUEAIBFwsogAAAAgAJRBgEAAAAUiDIIAAAAoECUQQAAAAAFogwCAAAAKBBlEAAAAECBKIMAAAAACkQZBAAAAFAgyiAAAACAAlEGAQAAABSIMggAAACgQJRBAAAAAAWiDAIAAAAoEGUQAAAAQIE0qOsAAADLi47nPFrXEebxycVd6zoCALCUsTIIAAAAoECUQQAAAAAFogwCAAAAKBBlEAAAAECBKIMAAAAACkQZBAAAAFAgyiAAAACAAlEGAQAAABRIg7oOAABA3ep4zqN1HWEun1zcta4jAMByzcogAAAAgAJRBgEAAAAUiDIIAAAAoECUQQAAAAAF4gLSAAAsk1z4GgAWjjIIAACWkKWtwEqUWABF5DQxAAAAgAJRBgEAAAAUiNPEAACA+VraTm9zahvAN2NlEAAAAECBKIMAAAAACkQZBAAAAFAgyiAAAACAAlEGAQAAABSIMggAAACgQJRBAAAAAAWiDAIAAAAoEGUQAAAAQIEogwAAAAAKRBkEAAAAUCDKIAAAAIACUQYBAAAAFIgyCAAAAKBAGtR1AAAAgEWt4zmP1nWEeXxycde6jgCQxMogAAAAgEKxMggAAGApsbStaLKaCZZPVgYBAAAAFIgyCAAAAKBAlEEAAAAABeKaQQAAACy0pe06R4lrHcGCWBkEAAAAUCDKIAAAAIACUQYBAAAAFIgyCAAAAKBAlEEAAAAABaIMAgAAACgQZRAAAABAgTSo6wBLq5EjR+a2225Lnz59Mnz48LRp0yZbbrlljjvuuKyzzjrfeP5x48blrrvuypNPPplhw4ZlxRVXTJcuXXLMMcdkk002qfE8r732Wm677bYMGDAg48ePT/v27bPPPvvkiCOOSLNmzb5xTgAAAGD5ogyqwgMPPJCTTjopX3311Vzvf+yxx/KHP/whv//973P22Wcv9Px9+vRJjx49MnTo0Lne/89//jOXXnppfvKTn+SPf/xj6tWrfuHW9OnT8+Mf/zh//etf59l277335ne/+13uuuuubLPNNgudEwAAAFj+KIO+5vHHH8/hhx+emTNnpmnTpjniiCOy4YYbZtiwYbnzzjszcuTI/PSnP01FRUXOOuusWs//+uuvZ999983EiRPTsGHDdOvWLVtssUVGjx6du+++O4MHD86ll16aqVOn5sorr6x2np49e+amm25KknTq1CmHH354Vlpppbzyyit56KGHMmjQoOy111558cUXs9FGGy305wMAAABYviiD5jBhwoSccMIJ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eb9evXrl2GOPnWf/2267LT179sykSZOqnH+//fbL3XffnebNm1ebccyYMTnssMPy9NNPV7m9RYsWuf7663PEEUdUOwcAAABQPMqgarz55pv529/+lj59+mTEiBFZaaWVsvnmm+fEE0/Mt7/97Wr3u/XWW3PVVVdlm222yeWXXz5PYVRp0KBBufbaa/PUU0/ls88+S8uWLbPRRhvl2GOPTbdu3WqUsVQq5b777svtt9+eAQMGZMKECVljjTWy1157pWfPnnPdzh4AAAAgUQYBAAAAFIq7iQEAAAAUiDIIAAAAoECUQQAAAAAFogwCAAAAKBBlEAAAAECBKIMAAAAACkQZBAAAAFAgyiAAAACAAlEGAQAAABSIMggAAACgQJRBAAAAAAXSoK4DwLLiiy++yI033pjHH388Q4cOTfPmzdO5c+ccc8wx2W+//eo63gKNGDEiF1xwQcaPH58k2X///XPEEUfUcaqqjRs3LldffXX69euXt99+Oy1btkyXLl2y11575fDDD6/reNXq06dPevfunYEDB2bw4MFZe+2106VLlxx99NHZYost6jpejV144YV59913kyR77LFHTjjhhDpO9P+9+uqr+ctf/lKjsaeeemq22267xZyodt5+++1cf/31+e9//5svvvginTp1ysYbb5yePXtmww03rOt4ZaecckomTZpUq30uu+yyrLzyyospUe3MnDkzvXr1yr///e+88847mThxYjbaaKNsueWWOfXUU7PiiivWdcQq9e3bNzfeeGNeeeWVjBkzJuutt14233zzdOvWLdtuu22dZps0aVIuuOCCfPbZZ0mSLbfcMj/60Y+qHT9+/Pjccsstefjhh/PJJ59khRVWyLe+9a107949hx9+eOrVW/J/j3znnXfypz/9KTNnzkwy/+8R48ePz/nnn58vvvgiSbLDDjvkBz/4wRLLet999+Xhhx8uv33NNdekefPmVY6dOnVqrrvuuvTt2zdvvfVW6tevny5dumTnnXfO9773vdSvX3+JZP7ss8/ym9/8JhMnTkySdOvWLQcffHC14/v375+bb745AwcOzEcffZT27dunS5cuOeSQQ7LbbrstkcwTJkzI+eefnxEjRiRJtttuu5x66qm1muOaa67Jiy++mCTZbLPNctZZZy3ynF83derU/Pa3v83gwYOTJJ07d84555wzz7iPP/445513Xo3mPPLIIxf7z7MPP/xw7rvvvvLbV1xxRVq3bl3t+I8//jjXX399nn/++QwfPjwdOnRI586dc/zxx2ebbbZZrFnn9OGHH+aiiy7KtGnTkiQnnHBC9thjj/L2c889N0OHDq3VnL/61a+y3nrrLdKcc+rTp0+uu+668tvnn39+1llnnWrH33vvvXniiScyYMCAjB49OhtuuGE22WSTnHbaaVlttdUWW845TZ06Nb///e8zaNCgJMmGG26YX/ziF9WOf+edd3LttdfmxRdfzOjRo9OxY8dsvvnm2X///fPtb397iWRe5pWABXriiSdKK6+8cilJlY9u3bqVJk6cWNcxq/XUU0+V2rZtO1fmc845p65jVemBBx4orb766tV+rnfffffSoEGD6jrmXIYPH17q2rVrtZnr169fOvPMM0vTp0+v66gL9OSTT86VvWfPnnUdaS5XXXVVtZ/nrz/uuuuuuo47lwsuuKBUv379KrM2aNCgdNZZZ5VmzZpV1zFLpVKp1KpVqxp/nisfn3zySV3HLpVKpVK/fv1KG2+8cbU5V1lllaXua2Py5Mmls88+u1SvXr1qc5900kmladOm1Um+N998s7ThhhvOleeggw6qdvyrr75a6tixY7Ufyy677FIaMWLEEvwISqXrr7++1KRJkxp9j3j11VdL66yzzlxjjz766CWSc/LkyaUf/OAH83zORo0aVeX4559/vrTeeutV+7nebLPNSv3791/suR977LHSKqusMtdrn3/++VWOHTduXOnII48sVVRUVJv72GOPLY0fP36xZn7ttddK3/rWt+Z63e7du9dqjjfffLPUsGHD8v7777//Ykr7/w0cOLC06aabzpV7zz33rHLsQw89VOPv4Zdccsliyzx16tTSGWecMc9rDh06tNp9rrnmmlLjxo2rzFpRUVE67rjjSlOnTl1smSvdeeedpRYtWsz1+tdee+1cY+Z3zKnu8Z///Gex5J05c2bpt7/97Tw/b/Tt27fK8R988EFphx12qDZny5YtS1deeeViyTqn999/v7T55pvP9dq77bZblWNnzJhRuuiii0qNGjWqNveBBx642L+HLA+sDIIFePnll3PwwQdn8uTJadq0aU444YRsvfXWGTNmTHr37p3//ve/eeCBBzJjxow89NBDqaioqOvIZTNnzsx5552Xiy66KLNmzUqbNm0yevTouo5VrX79+uWII47I9OnT06JFi3zve9/LJptskjFjxuTpp5/O448/nmeffTaHHHJIXnrppTRq1KiuI2fKlCk58MAD8/LLLyeZ/dfjAw44IGussUYGDRqU2267LR999FH+8pe/ZMUVV8wFF1xQx4mrN3ny5PTs2bOuY8xX5V9BW7ZsmW7dus13bKdOnZZEpBr57W9/W/7rbKdOndKjR4+0a9cugwYNyu23357hw4fn0ksvTYsWLWr8V9zFqUePHjVaGfTCCy/kgw8+SJIltvpgfkaNGpXvfve7GTZsWCoqKtK9e/fstNNOadasWfr3758bbrghI0eOzNFHH50OHTpkhx12qOvISZKjjjoqDzzwQJJkjTXWyMEHH5zOnTvnvffeyz/+8Y98/PHHueGGGzJp0qTccccdSzTb3/72t/zoRz/KlClT0qRJkySzv1dU5+OPP84+++yTUaNGpUGDBunRo0d23XXXTJ06NQ899FCefPLJPP/88znggAPy3HPPledcXMaNG5fvf//7ufvuu5NkgcfBv/zlL/nZz36WadOmpXnz5pk+fXqmTp26WDNWGjhwYA4//PC89dZbNcr66aef5oADDsjYsWPTqFGjHH/88dlyyy0zbdq0/Oc//8k999yT/v3754ADDsgbb7wx3xUYC2v69On55S9/mUsuuSSlUmmBmWfNmpUePXrkkUceSZJ06dIlhx9+eNZcc80MHTo099xzT954443ceuutadCgQW688cZFnjlJrrrqqpx99tmZOnVqmjVrlpkzZ2bKlCm1mmPWrFn5/ve/n+nTpy+WjFW59dZb88Mf/jATJ07MCiuskIYNG2bChAnVjq88ZtavXz/HHHPMfOfu3LnzIs1a6YMPPkj37t3z2muvJVnw13WS3HzzzeWVeKuvvnp69OiRddZZJ0OGDMm9996bDz/8ML169UrDhg1z/fXXL5bckyZNyhlnnFH+Gpxf7gMPPDBbbbXVAufs379/+vfvn2TxHDOHDx+eo48+Ov/617+SLPhzPXny5Bx88MF5++23kyQHHHBA9txzz7Ru3ToDBgzI9ddfn9GjR+f000/PGmusscCfuxbWHXfckZ49e2bChAlp1KhRVlhhhfKZDFX5yU9+kiuuuCJJ0rp16xx66KHZdNNNM3jw4Dz22GN555138vDDD+e73/1unn766TpZibrMqOs2CpZmM2fOLHXp0qWUpNS6devSG2+8Mdf2WbNmlU499dRyC33HHXfUUdJ5zZgxo7TjjjvO1a5/9tln5beXtpVBM2fOLG2wwQalJKUOHTqUhgwZMs+YXr16lfP/7ne/q4OU8/q///u/cqZrrrlmnu1Tpkwp7bXXXqVk9gqh999/vw5S1szPf/7zUpJSq1atSi1btiwlS9/KoCOOOKKUpLTDDjvUdZQae/3118t/Ad99991LEyZMmGv7+PHjS7vttlv5r51L4q/4i8LkyZPLq/h23XXXuo5TKpVKpZNOOqn8eXzsscfm2T548ODSqquuWkpSWm+99eog4bweeOCB8veQ/fbbrzR69Oi5tk+YMKF01FFHlcfcf//9Syzb8ccfX37djTbaqPT222+Xv09XtzJov/32KyUpNWrUqPT000/Ps/0Pf/hDec7f//73izX/sGHDSmuvvXb59U444YTSCy+8UO3KoEMPPXSuFTXvv/9+qX379ktkZdA///nPUrNmzUpJSiussELpyiuvLP3pT3+a78qgymNLixYtSm+99dY825955plSgwYNSsnslWWL2tSpU0vbbrttOeN3vvOd0uDBg+e7Mujaa68tb//1r389z2rIGTNmlI455pjymH//+9+LPHf37t3L82+yySalgQMHlley1WZl0JVXXln+Wq9cfb04Vwaddtpp5dzrrrtu6bXXXitttdVW810ZdNZZZ5WSlNZcc83Flmt+nn322fKqmoYNG5YuvfTS8uct1awMGjp0aHkV36abblr64osv5to+derU0uGHH16eo6rv9d/Ul19+Wdpoo43Kr3HYYYeV3njjjWpXBtXErFmzSptsskn5+DNjxoxFmvnNN98sH98qKipK5557bunee++d78qg888/v7z9hhtumGf76NGjyysPW7VqtVhWp/7oRz8qZ1hnnXVKr7zySmm77bardmXQSy+9VF5Fu912283z+8K0adNKP/7xj8tz/uUvf1nkmZcnyiCYjzm/id58881Vjpk+fXqpc+fOpSSl9ddff8kGnI8pU6aUkpTq1atXOv/880szZ84slUqlpbYMGjhwYDlb7969qx237777lpKUdt555yWYrnpbbrll+Ze46gwYMKD8sd14441LMF3NvfHGG+VfGq6//vrSuuuuu1SWQZU/INR2KX9dqjyFcOONNy5Nnjy5yjHDhw8vL3c+99xzl3DChXPZZZeVv66fe+65uo5TKpVK5VM+unXrVu2YOX8R+eyzz5ZguqpV/nKw+uqrl7766qsqx0ydOrX8i8l22223xLJV/oL8ve99r3wq9PzKoFdeeaX8uT3vvPOqnbeyxFhxxRWr/T+xKPTt27eUpNS8efPSbbfdViqVSqX+/ftXWwZVng5+6qmnlqZMmVIqlUpLrAz63e9+V0pS+ta3vlV67bXXSqVSqXTJJZdUWwZNnDixfBrIRRddVO28laecdejQYZFnHjNmTCmZfZrrhRdeWJo1a1b5Z4/qyqADDzywXMJU56uvvir/snfBBRcs8tyVxU3Pnj3LX3+1LYOGDh1a/qPJeeedVy70F2cZVHkq0pFHHlkaN25cqVQqLbAMqiw4d9ppp8WWa34qv4Y7depUevnll0ul0tyne1dVBp1yyimlJKW2bduWvvzyyyrnnThxYqlNmzalJKVjjjlmkeeu/Jm0cePG5T/0ffLJJ9+oDJrzd4rbb799UUcu3XXXXaUkpVVXXbX0z3/+s1QqzX2aYFVl0O67715KUtpmm22qnffBBx8sz/HKK68s8tybbbZZKUnp8MMPL40dO7ZUKpXmWwZV/sGhefPmpcGDB1c7b+X/ybXWWmuRF2/LE2umYD4ql5W3aNGi2ostN2jQIMcff3yS5L333isv/1warLHGGnnmmWdy3nnnLfVLJCuXDyfJrrvuWu24ytM65hxfV0qlUo466qhccskl+b//+79qx22wwQZZYYUVkiQDBgxYUvFqrHKp+4wZM7LzzjvnxBNPrOtI1apc8r7mmmvWcZKaGTVqVJ544okkyemnn57GjRtXOa5t27bp1atXLrnkknTp0mVJRlwokydPzh/+8Ickye677z7f/7NLyvTp08unrG222WbVjpvzYu7vvPPO4o41X1OnTi1/Tzj55JPTqlWrKsc1atQoP/nJT5LMvsj0p59+ukTyNW/ePHfccUduvPHGNG3adIHjK4+ZFRUV8/0+cvLJJydJxo4dW/7/sbhsttlm6devX44++ugFjm3VqlXuv//+XHXVVeXv2UtSjx490q9fv2y++eYLHPvGG2+UL4Rdk2PmkCFDMmrUqEUTdA4dOnTIc889l3PPPbdGp8l37do1l1xySf70pz9VO6ZVq1bp2LFjksVzzFxxxRVzzz335Jprrqn2e/KCnHbaaRk3blzWX3/9nHvuuYs4YdWaNGmS66+/PnfeeWdatGhRo32WhmPmoYcemtdffz1bb731AsdOnz69/H3k5JNPrvbUxqZNm+aWW27JJZdckp133nmR5q20wQYb5L///e8iOX2+VCqVLxOw/vrr58gjj/zGc1Zljz32yBtvvJG99tqrRuMrj4E1PWZWnk62KDVu3DjXXntt7r777rRs2XKB4yt//q88vbQ6lRdUHzx4cP773/8umrDLIdcMgvl4+umnkyQHH3zwfK9r0L179/zsZz9LqVTKU089Nd9vqktKw4YN079//6yyyip1HaVGDjjggPKdGFZfffVqx40bNy5J0qxZsyWSa34qKiry4x//eIHjRowYUb7mRLt27RZ3rFr761//mv/+979p1KhRrrvuuqXquldzmjZtWj7//PMky04Z9Oijj2bmzJlp3rx5evToMd+x3bt3X0Kpvrlrrrmm/G9x/vnn122Y/2nYsGFWWWWVjBw5MsOGDat23JAhQ8rPO3TosCSiVWvAgAGZMWNGkmTTTTed79g5fyB/6aWXlsj/gaeeeipt27at8fjKY+bOO+8838/t/vvvnxYtWmT8+PF56qmnctBBB33TqFVaf/3107dv3xoXO3369KnVx7sonXjiibV67c0226x8zJzffpXHzCQ1KvRqo2nTpunfv39WWmmlGu9TWQTOz4wZM8p3rVscx8znnnvuG/07P/jgg+VrRF533XVLrDj8+9//XuvcdV0GHXXUUbW6u9rzzz+fMWPGpKKiYoFfK/vvv3/233//bxqxSu3atcurr766yH7WvPfee8tFyq9//evF8gfaPfbYI4cddlit5m7Xrl2++OKLOj1mPvjggzX+uh45cmT5Z4/aHjOXlmsELm2UQVCNYcOGZcyYMUmywG8g7du3z5prrpnBgwcvltZ8YdSrV2+ZKYKS2X+Bru62uZVKpVIee+yxJLNva7ysuPzyy5PM/jfZe++96zbM1wwdOjS//OUvkyS//OUvs8EGG9RxouoNGTIkpVIpyewfbD/++OP885//zIABA1JRUZENN9wwBx98cJ39MleV119/PcnsvzBWfn2//vrreeSRRzJ06NB06tQpW221VXbaaaeF/gv1kjZp0qT88Y9/TDL7h89ddtmljhP9fwcffHCuu+663HfffTnvvPPmKZZnzZqVq6++Okmy0UYbLdbb+tbEnL9oLOiC3V9++WX5+ZJa0VSb/0szZ87Mu+++m2TBx8zGjRtniy22yL///e/FesysbqVVderye0dtX7tJkyY1KkoqL9S84YYbLvIyqGHDhrUqgmrq2muvLV/Med99913k83+Tf+dx48bl9NNPT5KcdNJJS/T7X21zT5kyJV988UWS2cfM4cOH55FHHsk777yT6dOnZ7311suBBx5YXoW1ONQ2c+Uxc7XVVisXD++9914efPDBfPLJJ2nXrl223HLL7LzzzjVeHbUwFvTzaG3MmjWrvCpogw02WGx/+FmYn/kPPvjgvP7663nmmWcyYMCAbLTRRvOMufLKK5Mkq666arbffvtvnPPravM10qRJk1RUVKRUKi2Vx8xlkTIIqvHxxx+Xn6+22moLHL/aaqtl8ODBc+3HonXLLbeUv6FX/jC2NBsyZEj+9Kc/5aqrrkoyO3NVB9q6dNppp2X8+PHZcMMNy0tql1aVf+FMkquvvjrPPPPMPHdx+fnPf57LLrtsqTnVrfLrtV27dhk1alROPPHE/P3vf59n3HrrrZdbb70122677ZKOWGtXX311RowYkSRL3d3xfvWrX+XRRx/NsGHD8u1vfzuXX355dtlllzRs2DADBgzIueeem+effz4NGzbM5ZdfXuer4NZdd900a9YsEydOTN++fed7KtOzzz5bfv7VV18tiXi18tlnn5VXQNb0mJnEMXMxevbZZ/P4448nWTaOmSNGjMjVV1+diy++OEnSrVu37LnnnnWcam6/+MUvMmzYsKy22mrlU2WXVnOeTnr//ffn7LPPnucX6J/97Gf57W9/m7PPPnupuJzAnMfMiRMn5vTTT8/NN988z7h27drlxhtvXOr+wFaVe+65p3y649J22YYzzjgjd911VwYMGJB99903f/7zn7P33nunWbNm+fDDD/Pb3/42d999dyoqKnLJJZcs8kK5tpo3b5511103H3zwQfr27TvfsUv7MXNpsfR8NcJSZs6l1bX5wXbO/Vh0BgwYUP5hdv/9918sfy1cFH73u9+lQ4cOadGiRdZcc81ceeWVadOmTS6++OJcdtlldR1vLg888EAefvjh8lL3Ro0a1XWk+ZqzDHriiSfSrFmz7LTTTjnkkEOywQYbpKKiIuPHj89JJ52UM844ow6T/n+Vf5Vt1apV9t577/z9739P48aNs/322+eQQw7J2muvnSR5//33s+OOO+Yf//hHXcZdoIkTJ5ZXBe25557Zaaed6jjR3Nq3b5/nn38+hx56aN57773yD7XNmjXLJptskkcffTRbbbVVHn/88XznO9+p67ipV69e+S+tN9xwQ95///0qx33wwQf585//XH67ctXq0sQxc+ny+eefl09N3XzzzZeagvzrbrzxxnTo0CGtWrVK27Zt85vf/CYrrLBCfv7zn5evHbO06Nu3b6655pokyV/+8pdqr2eztJjzmPnMM8+kXr162XbbbXPooYemS5cuqV+/fqZNm5af//znOfTQQ+sw6f9XecxcbbXVcsghh+Tmm29Ow4YNs+WWW+awww4rH+uHDRuWffbZJ9ddd10dJ56/WbNm5Te/+U2S2atRDz/88DpONLcVV1wx//rXv3LCCSfk888/z6GHHpqWLVumadOmWW+99XLbbbdlgw02yL333ptjjjmmruMmSXbccccks0+b/M9//lPlmFGjRuVXv/pV+e2l8Zi5tFAGQTUmT55cfl6TpeaVPxRMnDhxcUUqrOHDh2e//fbLxIkT07Zt29x00011HalaY8eOzdChQzNhwoTy+zbddNOstdZa5Yt9Lg3mXOp+8sknL3W/1Fdl8803z/nnn58TTjghf/vb3zJixIj06dMn9913X95999385z//yTrrrJMkueqqq6r9IWFJGj9+fJLktttuy2uvvZZ99tkngwYNyosvvpj77rsvH330Ue666660atUqM2fOTM+ePTN27Ng6Tl29q666KiNHjkyy9Fwr6OtGjRqVevXqlf/6OmvWrPKKlWT2Rf8rP4alwaWXXpqGDRtm6tSp+c53vpPnn39+ru3//Oc/s+uuu2by5Mnla5PUxcWNF8Qxc+kxYcKE7L///vn888/TtGnT9O7de6kt+ydMmJChQ4fO9X1vww03zPrrrz/Pys+6NH369Hz/+9/PrFmzsu+++1Z7U5GlSadOnfK73/0uJ510Uv70pz9l+PDh6du3b+699968+eabeeONN8oXK3/wwQdzzz331HHi/3/MfOKJJ/LPf/4z2267bd599928+uqrueeee/Luu+/mySefzBprrJEkOfvss5fYBfUXRu/evcunzy5tq4IqVZ5OVZmtVCqVT9NMZp8OOmrUqPJp+nXtd7/7XVq2bJlSqZSDDz44Dz/88FzbX3755eywww4ZNWrUUn3MXFo4TQyqMecFo2uyvLDym+nScGHj5cnYsWOz7777ZvDgwWnatGkeeuihpfpaSEcddVS22mqrjB07Nh999FEee+yxPPPMM3nmmWdy/fXX57777lsq/pp47rnn5rPPPkvbtm2X+qXulTbbbLP5Xpx9hx12yBNPPJEuXbpkypQpOfvssxe4jHhxq/xlZtasWdlyyy3zyCOPpH79+nONOeKII9KwYcMccsgh+eyzz3LxxRfnoosuqou48zVhwoRccsklSZK99tqr/Ne5pcmDDz6YI488MlOnTk2rVq3Ss2fPbL755mnatGkGDBiQ66+/Pn379k3fvn3Tr1+/+d7RaEnZZJNN8pvf/CbnnntuPv300+y6665Zc801s+6662bAgAHli2X+7Gc/yyOPPJIBAwbU6I4rS5pj5tJh+vTpOeSQQ9KvX7/Uq1cvd955Z9Zff/26jlWtfffdN23bts2ECRPy8ccf51//+lf69u2bl19+OVdddVUefvjhtG/fvq5j5pJLLslbb72VZs2alVcHLe3WXXfd8jUBq9K5c+c89dRT2WCDDTJq1KicddZZdb5yZc5j5lprrZWnn356nuv37Lnnnrn//vuz4447Zvz48fnlL3+Z2267rS7iztfMmTPz29/+Nkmy8cYb57DDDqvjRPPq06dP9t9//4wbNy5NmjTJmWeema233jorrbRSBg4cmFtvvTX9+/dPz54906dPn/Tq1Wuen2GWtHbt2uWKK67I9773vYwaNSoHHXRQVltttXTu3DkffvhhuRzs0aNHRo4cmaeeemqpPGYuNerspvawlHv++edLSUpJSg888MACx2+99dalJKUdd9xxCaRbeJUf0znnnFPXURZo8uTJpV122aWUpFS/fv3S3//+97qOVGszZ84sXXHFFeXP+8knn1zXkUovvvhiqV69eqUkpXvuuafKMeuuu24pSalnz55LON03d+aZZ5aSlBo2bFiaNm1anWbZeOONy//2zz777HzHbrXVVqUkpc6dOy+ZcLV04YUXlj+WF198sa7jzGPkyJGlli1blpKUNt9889LIkSPnGTN16tTSMcccU/44Hn/88TpIWrVHHnmk1LZt23K2ykfTpk1Ll156aWnWrFmlFVdcsZSkdNFFF9VZzg022KCUpHTQQQfN9f5PP/20nPnPf/7zAuc57LDDSklK7dq1W1xRq9S/f/9yzrvuumuB49u3b19KUjr66KOXQLq5XXLJJeWso0aNWuD4mTNnlo444ojyPldfffUSSDm3KVOmlF///PPPX6g57rnnnlL9+vVLSUr77rvvIk5YtY4dO5aSlLp37z7Ptg8++KDUuHHj+X5t77bbbqUkpf33339xR51L5XFjzz33XOg5/vSnP5X/zYYOHboI01Xtqquuqvb19tlnn/K22267bb7zHHTQQaUkpVatWi3OuGWffPJJOdu11167wPG33nprefy99967BBLO66GHHipn6Nu371zbJk+eXOrQoUMpSWmttdYqDR48eJ79Z86cWfrpT39anuP6669fIrm32267UpLSbrvtVu2Y//znP6V11llnnmNmw4YNS+eee25p+vTppc6dO5eSlE499dQlkntZtPStVYOlRKdOncrPKy+WOj+VYyqvAcI3M2PGjBx++OHlUyauvfbaHHDAAXWcqvbq1auX008/Pccee2yS5KabbprrDgdL2pxL3bt27bpU/qXqm9pmm22SzP5YK5dn15XKVWANGjRY4MWht9566yRL5wV1x48fn0svvTRJss8++yyWO4p8U9dcc035+jN33313Vl555XnGNGrUKH/729/Kt1m+8MILl2jG+enatWs++uij/Pvf/86f//zn/N///V969eqVzz77LD/5yU8yadKk8qk0G2+8cR2nndcaa6xRXorvmFk3Tj/99PJ1dv7v//4vP/jBD+o40cI57LDD8vOf/zxJ8vjjj9f5nYB69uyZKVOmZMstt1xqrke3KFUeM5PkjTfeqMMkmWvl9IJOX688Zo4ZM2apu0DwnKuCunTpkkMOOaSOE82rd+/e5dvG33LLLeXj4pzq1auXiy++OFtttVWSpeuYueOOO+add97JSy+9lCuvvDK/+MUvcv3112fo0KG58MIL06BBgwwbNizJ0nnMXFo4TQyq0b59+7Ru3TpfffVVnn/++fTs2bPasYMGDSovS/QN55srlUo56aSTyhfT/eMf/5iTTjqpjlN9M127ds2tt95avv1yXZ1ic99995Vv5TxgwIDyD1NfV/kDwv33359XX301SfKHP/whe+yxx5IJ+g3MebvZ0aNH12GS2d8P+vTpk/r166dhw4bzHdugwexD8tJ4i/krrrii/LlcWq8VVHlL4m9961v51re+Ve24Jk2aZPfdd0+vXr3y+uuvp1Qq1fldxSo1bdo0u+yyS5W3q57zlMfK63wsTerXr58NN9ww/fv3n+e6R183ceLE9OvXL4lj5qJy3nnn5eqrr06SnHrqqeVfRJdVXbt2Lf/i+fbbb6dz5851kqNPnz555plnksy+KPd2221X5bj33nuvPL7yuPqTn/wkRx555JIJ+g0sbcfMSgs6FlYeMysqKhZ4fF3Sbr/99nzwwQdJZh8zl5ZjzJwqj5nNmjXLzjvvXO24evXqZe+9986rr76aQYMG5auvvloqLneQzL4W0HbbbVfl/8v33nuvfOHoLbbYYgknW3Yog2A+9txzz9x77715+OGHM3HixGqvbdC7d+/y87322mtJxVtunX322enVq1eS5Je//GV++tOf1nGiqr3yyivl24T37Nkz7dq1q3bsnD+ozHlx6SVtztvKDho0KIMGDZrv+JEjR5YvtlvXf3m75ZZb8tFHH6V9+/Y55ZRTqh1XWXYlSYcOHZZEtGrtsMMOueaaazJ16tQMGDAgm2yySbVjX3vttSSzLzi+NBk3blz5Tlb77rvvAlc41ZVRo0YlqVmZVnl9mwkTJmTy5Ml1drvcGTNm5Oc//3lmzZqVXXfdNQcddFC1Y//2t78lmf3X8Pl9r6lL3/nOd9K/f/+89NJLGTRo0FwrbOdUeUxNHDMXhSuvvLJ8x6Kjjz46V155ZR0nqtr7779fvrZLjx49suGGG1Y7dmk8Zg4bNqy80qA6Y8eOLf8BpfLOWHXlgQceyOuvv56WLVvO9+eope2YWem1117LfvvtV+3YymPmOuusM891herSjBkzymXsJptskoMPPriOE1Wt8pi5wgorLPA6QHNeE27UqFF1Wgb96le/yoQJE7LZZpvluOOOq3Zc5TFzjTXWqPYPn/y/9u48qqpy/x/4m0FBBgFlFlRGwREiBxQcQHIuMdRMMdQ0NFNMb2nfrpVXu2qlea3Um5qZQyooTpiSijml1wFFURAcEJRBEZFROTy/P1hn/ziegcHhUOf9Wou16DzD/py9tx348OzPw2QQkUYjR47Etm3bUFJSgh9//BFRUVFKfR49eiTtbuXp6amxwC3V7N///rf0i+eUKVMwf/58LUeknr6+vhRfTT9syZNGenp6WvsLJ1D1i+TChQtr7Ldo0SI8ePAAXbt2lX6Q0fZf8K9cuYLFixfD2NgYI0eOVLljkfzfKgC0bt0a7u7uLzlKRUOGDIGZmRmKioowf/58tbu1HD58GMePHwcA+Pn5vcwQa7Rs2TLp0caGuioIqFoRdPToUSQnJ+POnTvSbjNPq6ioQEJCAoCqFaDaSgQBVX/ZPnXqFI4fP464uDgMHjxY+mt3dVevXkVsbCwASI+cNkQjR46UinIvW7YM3377rVKfiooKaQWLhYUF+vXr9zJD/NvZtGkTpk+fDgB4/fXX8dNPPzXIVQhA1eek/DOzsLAQy5YtU9tX/pkJVD1moy2enp61+sxcsWIFbt26BS8vL0RERACA1ovsZ2VlSec7NDRU5edhZWWllDw0MzPT+iPAgYGBcHZ2xu3bt7FgwQIMGDBA5f2cnJyMHTt2AGh4n5m//PIL0tPTATTcVUEApBW0+fn5OHfunMbVM/Hx8QCqkkLaThheu3YNW7ZsQbNmzfDmm2+qTARmZ2dj3bp1AIDw8PAGew0aBG0XLSJqyGQymejYsaNUwHjnzp0K7WVlZSIoKEgqWrZx40YtRVp78lgbYgHp//73v1J8Y8aMEZWVldoOSSOZTCYcHR0FANGkSRMRFxen1KeiokIsWbJEel+hoaFaiLTu5MU0G1IB6SNHjkjnMSQkRDx8+FCh/eHDh2LEiBFSH3XFsV+2WbNmSTF99tlnoqKiQqH9zz//lIo4WllZiezsbC1FqqygoEBYWloKAGLQoEHaDkejY8eOSYXR/f39VZ7H0tJSMXHiROl6zJs3TwuRKvr++++leCZPniyePHmi0H7p0iWpsHSrVq1EWVmZliKtoq6AtNzgwYOl9/Pdd98ptFVWVioU8F6wYMHLCFnB36mAdFxcnGjUqJEAIIKCgrR+bwhRcwFpPz8/6Weqn3/+WeUcGzZskApId+nS5UWHLITQXEC6NgICAhpcAemUlBTpPPr6+oqcnByF9rKyMvH+++/XqfD786CpgLQQQnz77bdSe2RkpNJ9feXKFakwcOPGjUVycvJLibs2BaSfPHkiXF1dBQDh4+Oj9Z9jNRWQTklJkQqjt2nTRty4cUNp/JMnT8Q///lPaY5Jkya9lLg1FZDeuXOnFM+wYcNESUmJQntGRobw8PAQAISFhUWtiu/rMq4MItJAX18fa9euRc+ePVFSUoKwsDCEhYVJW4dv3boVV69eBQAMHTr0L/FseEO1b98+hbpM+fn5GDZsmMYxUVFR6NWr14sOTS19fX3ExMSgT58+KC0txcCBA9G9e3cEBATA2toat27dwu+//y7VEnBzc5NWkVHd9ezZEzNmzMDSpUsRHx8PV1dXDB8+HC4uLkhLS8O+ffuQmZkJAHjzzTcbTHHsefPmYf/+/UhKSsIXX3yBmJgYBAcHo3nz5jhz5gzi4uJQUVEBAPjmm29gZ2en5Yj/v6VLl0rP3DfkVUFA1V/h582bh08//RQnT56U7o82bdrA2NgY6enpiI2NlR7zCAkJwSeffKLlqKseMd27dy/i4uKwYsUKHDlyBAMHDoStrS2Sk5Oxbds2FBcXw8jICJs2bZKKNDdUy5cvx+nTp5Gbm4sPPvgA+/fvR2BgIMrLy7Fz507pEZquXbviww8/1HK0f13nz59HWFiYwlbcb731lsYxb7/9ttb/v7hp0yb4+/sjPz8f77zzDpYsWYLg4GA4ODggKysLR44ckWqZ2NjYIDo6Wqvx/pV5enpi8eLFmDlzJs6fPw83NzeMGDECnp6eyMjIwIEDB5CWlgYA8Pf3l1aYadsHH3yAXbt24dChQ1i5ciXi4+Px2muvwcnJCYmJidizZw9KS0sBVD0ypOlxw5dt3bp10iYQDXlVEFB1f6xcuRIRERFISUmBp6cnhg0bhnbt2sHCwgI3btzAnj17pHvEx8cHS5cu1XLUVSsg3333XaxevRrbt2+Ht7c3QkND0aJFC6Snp2Pr1q3Iz8+Hvr4+1q1bh+bNm2s75IZN29koor+CgwcPqtzyV/41atQopcx0QyWPuaGtDPr000/Vnl91Xxs2bNB22EIIIQ4cOCDatm2rMdahQ4eK69evazvUWmuIK4OEqPor1cyZM0Xjxo1VnmdDQ0Pxf//3fw3iL+TV5eXlSVsPq/qys7MTsbGx2g5TwYMHD6StzIcMGaLtcGqlsrJSfPXVV8LKykrtuTY0NBSTJk0S+fn52g5XUlBQoLCqTdX9ceDAAW2HKYSoeWWQEFWrbzw9PdW+n759+4q8vLyXGLVibPI4/sorg1avXl3nz8z58+e/8Jhrs7X86dOnRZcuXTTG2qdPH3Hx4sUXHq/c33FlkNyXX34pTE1NVZ5nPT09ERkZKQoLC19azDWtDBJCiKKiIjFs2DC190fTpk3F2rVrX1rMQtS8Mujx48fSffTKK6+81NjU0bQySG7NmjXCwcFB7bnW09MTI0eOVHutXoSatpYvLy8X7733nrQaWNX9UZv/vxNXBhHVSlBQEK5cuYJffvkF+/fvR1ZWFkxNTeHt7Y0xY8ZodXVKXU2dOhUAtP5c+NO6du0qxVZbnp6eLyiaugkJCUFSUhKio6Nx/PhxXLt2DdnZ2XBxcYG3tzcGDBig9doBdTV27Fjk5+fXuLXry2ZoaIivv/4akZGRWL9+PZKTk5Geno6mTZvCz88PERERGos0a4u1tTUOHz6MuLg4REdH4/LlyygvL4eDgwN69+6Nd999t8H99ery5csIDw8HAI0FuxsSPT09zJo1C++++y7WrVuH5ORkpKamorS0FB4eHvD09MSoUaM07jamDRYWFtiyZQs++OADbN++HcnJycjNzYWjoyP69euHMWPGNJjdW0aPHo2cnByN/846deqExMRE/Prrr9i1axcyMjLQuHFjuLu7Y8SIERg8eLDW/mJubW0tfdbU5j6IiIhAQUGBVgqQ+vj4SLE+XRi9bdu2df7MlG8P/SIZGBhIcVXfsry6zp0749SpU4iLi8PBgwdx7do1ZGZmwtnZGV5eXggKCnrptaTkn3n13XVo2LBh8PHxeek1AUeMGIFu3bqhTZs2avvMmTMHERERWLNmDS5fvozU1FQ0adIEHTt2xJgxYxSKNr8MHTp0kO4RdRuzmJqaIiYmBn/88Qc2b96MxMRElJSUwNbWFgEBAZgwYQKcnJxeZtgwNzeX4lZ1nVNTUzF48GAAVfXTGgIXFxcpZnWrjsePH49Ro0Zh/fr1uHDhAlJTU1FQUAB3d3d4enoiNDT0pe9gKX8KQ93/oxs3boyVK1di8uTJ2LhxI65cuYLMzEzY29ujV69eiIiIgL29/UuN+a9KTwghtB0EERERERERERG9HPraDoCIiIiIiIiIiF4eJoOIiIiIiIiIiHQIk0FERERERERERDqEySAiIiIiIiIiIh3CZBARERERERERkQ5hMoiIiIiIiIiISIcwGUREREREREREpEOYDCIiIiIiIiIi0iFMBhERERERERER6RAmg4iIiIiIiIiIdAiTQUREREREREREOoTJICIiIiIiIiIiHcJkEBERERERERGRDmEyiIiIiIiIiIhIhzAZRERERERERESkQ5gMIiIiIiIiIiLSIUwGERERERERERHpECaDiIiIiIiIiIh0CJNBREREREREREQ6hMkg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lStXAADt27dH7969YWhY+012nZ2dkZmZidGjR2PDhg21Hve0Fi1a4M6dO4iMjMSKFSsAVBUOT0hIQF5eHmxtbdG7d2/4+flpnMfHxwe3bt1SesSMiIhIHSaDiIiIiOogKCgIhw8fxqxZs/DVV19pOxx6yU6cOIEePXoAqCqCHhQUVK95cnNzYWdnBwBYtWoVJk2aVK95ysvLYW5ujoCAABw6dKhecxARke5hAWkiIiKiOpCvSHrttde0HAlpg3x3M3d3d6Xi4nVRvXi0r69vvedJSkrCkydPWDyaiIjqpPbrYYmIiIh0XGFhIe7evQtjY2MEBgZqOxx6SXbs2IEmTZpg69at2Lt3LwBg7ty5Cru91ZU8GWRoaIgOHTo88zxMBhERUV0wGURERERUS/JVQT179lRbU4j+Xu7du4ewsDBUVlZKr40aNQqjR49+pnnlSRxvb+9nupe6deuGzZs3IyQk5JniISIi3cJkEBEREVEt+fn5oaioqE7FhumvLSUlBS1btkRRURFcXFwwbtw4TJw4UWUR7bpITU2Fqakpunbt+kzzdOzYER07dnymOYiISPewgDQRERERERERkQ5hAWkiIiIiIiIiIh3CZBARERERERERkQ5hMoiIiIiIiIiISIcwGUREREREREREpEOYDCIiIiIiIiIi0iFMBhERERERERER6RAmg4iIiIiIiIiIdAiTQUREREREREREOoTJICIiIiIiIiIiHcJkEBERERERERGRDmEyiIiIiIiIiIhIhzAZRERERERERESkQ5gMIiIiIiIiIiLSIUwGERERERERERHpECaDiIiIiIiIiIh0CJNBREREREREREQ6hMkgIiIiIiIiIiIdwmQQEREREREREZEOYTKIiIiIiIiIiEiHMBlERERERERERKRD/h9yqr7HhMhoKwAAAABJRU5ErkJggg==",
       "publishedAt": "2026-11-02T00:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "5ab6bf0c0644d418b431",
@@ -4868,7 +5140,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-01T07:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "dd1de1a77ea559c649b7",
@@ -4884,7 +5156,7 @@
       "imageUrl": null,
       "publishedAt": "2026-11-01T00:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "2695c9f49c450e78cc13",
@@ -4900,7 +5172,7 @@
       "imageUrl": null,
       "publishedAt": "2026-10-31T07:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "accdd7b4a9c604797a39",
@@ -4916,7 +5188,7 @@
       "imageUrl": null,
       "publishedAt": "2026-10-31T07:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "2236f64ff598339f93fe",
@@ -4964,7 +5236,7 @@
       "imageUrl": "https://lh3.googleusercontent.com/AnSfPLyNIwSu1XsT_WUP3aYfQrc9jo8lwlotms7NmryT7RhWXnwdF4_zzYBMlJOcNT1U_ZbDMCM7AzpnFDPeYKJDardybJGlm447xeEXo1eQqgjCEg=w528-h297-n-nu-rw-lo",
       "publishedAt": "2026-10-30T14:18:30.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "09c3e99a752508d20949",
@@ -5076,7 +5348,7 @@
       "imageUrl": null,
       "publishedAt": "2026-10-29T13:37:07.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "072d942f46765430c7bc",
@@ -5124,7 +5396,7 @@
       "imageUrl": null,
       "publishedAt": "2026-10-29T07:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "1c51b67ebe47102fe4a3",
@@ -5156,7 +5428,7 @@
       "imageUrl": null,
       "publishedAt": "2026-10-29T00:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "c0983606c3333738d6b6",
@@ -5172,7 +5444,7 @@
       "imageUrl": null,
       "publishedAt": "2026-10-29T00:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "8c5d56dea0e23acf09fd",
@@ -5332,7 +5604,7 @@
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_carbon_102726_social_share.width-1300.png",
       "publishedAt": "2026-10-28T17:00:58.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "6e3a6a1d33e37b0a093a",
@@ -5444,7 +5716,7 @@
       "imageUrl": null,
       "publishedAt": "2026-10-28T00:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "f79b6207a17558312100",
@@ -5524,7 +5796,7 @@
       "imageUrl": "https://lh3.googleusercontent.com/i7iotPkcMbMubxRzAdriO5wsIsowROonBvjLNnmPbOaRgEb1k4LKTBqay5VrcPpZi0R4il_bYCCsPYQ0Gy_-XbAw66azAGEfE-E6_9Izz5apP0BMJVE=w528-h297-n-nu-rw-lo",
       "publishedAt": "2026-10-27T16:01:38.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "c738bab04e6b7ed9372f",
@@ -5588,7 +5860,7 @@
       "imageUrl": null,
       "publishedAt": "2026-10-27T07:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "a739304d2f38d5b00ef0",
@@ -5732,7 +6004,7 @@
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/social_sharing_updated.max-600x600.format-webp.webp",
       "publishedAt": "2026-10-26T16:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "d8cc2154f4c1697940b4",
@@ -5812,7 +6084,7 @@
       "imageUrl": null,
       "publishedAt": "2026-10-26T07:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "3ba73a20616fcfe42082",
@@ -5860,7 +6132,7 @@
       "imageUrl": null,
       "publishedAt": "2026-10-25T07:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "4f5bee26a58d6442b9fb",
@@ -5876,7 +6148,7 @@
       "imageUrl": null,
       "publishedAt": "2026-10-24T07:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "953e652f56ea65252c63",
@@ -5892,7 +6164,7 @@
       "imageUrl": null,
       "publishedAt": "2026-10-24T07:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "de8cc25089d3e9828d61",
@@ -6004,7 +6276,7 @@
       "imageUrl": null,
       "publishedAt": "2026-10-23T07:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "e1dd29ccabf44ccb1208",
@@ -6244,7 +6516,7 @@
       "imageUrl": "https://lh3.googleusercontent.com/Et3g0tNB_bC00f6cP94Y40QbqshCvf7_fg_gRVfZQoeVSc3Hn9g6jIenf1udZdACY4x-wpY_5tyy_LznFSlu0yhGCqfxKos6QFRRj4lad_hQHOBV8Q=w528-h297-n-nu-rw-lo",
       "publishedAt": "2026-10-22T14:30:24.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "dc623610028f7a1f6fd8",
@@ -6916,7 +7188,7 @@
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/e-Conomy_SEA_hero.max-600x600.format-webp.webp",
       "publishedAt": "2026-10-21T04:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "9cc234dc38c7f5286c3c",
@@ -7220,7 +7492,7 @@
       "imageUrl": null,
       "publishedAt": "2026-10-20T07:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "74e9c2ae0bd4c56be2a9",
@@ -7460,7 +7732,7 @@
       "imageUrl": null,
       "publishedAt": "2026-10-19T07:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "1ddd7de15ccd363604a5",
@@ -7492,7 +7764,7 @@
       "imageUrl": null,
       "publishedAt": "2026-10-18T07:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "4cc00c0073b7518963c4",
@@ -7524,7 +7796,7 @@
       "imageUrl": null,
       "publishedAt": "2026-10-17T07:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "e05c2aaceee332bd27d0",
@@ -7828,7 +8100,7 @@
       "imageUrl": "https://lh3.googleusercontent.com/Xgnc_DxAUS2Fs9H2rokxsYwPnnM_KOkPyPtKm7V2C_sjZ7YS4N1-D6lD8wjYIRQoKaiSwHUXB7qmw77m6FCfHLZenWdNymO7B_JLChlB6ied6emR=w528-h297-n-nu-rw-lo",
       "publishedAt": "2026-10-15T16:08:03.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "1d0a7ea1f2b2c03ba1e7",
@@ -8196,7 +8468,7 @@
       "imageUrl": "https://lh3.googleusercontent.com/5PC4h7MzjC0ojOxiK-nPcRz0b6kUybKnCBjLL3nsb9T9qt7-2ciORJPnrObeFaYbAMqPxIhH4Wq9HD-U73lCivpFBcK8gABvhXXDo2lzUUSk9olsZQ=w528-h297-n-nu-rw-lo",
       "publishedAt": "2026-10-14T02:00:14.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "23d43dc2918052bc3338",
@@ -8260,7 +8532,7 @@
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-4-argon_key-art_4_lockup_light_16-9.width-1300.png",
       "publishedAt": "2026-10-13T19:43:07.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "8e826b5d6f7a20a3e44a",
@@ -8308,7 +8580,7 @@
       "imageUrl": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/argon__robotics__hero.2e16d0ba.fill-1200x600.png",
       "publishedAt": "2026-10-13T16:01:58.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "2709ab324fbc36152fd4",
@@ -8324,7 +8596,7 @@
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-4-argon__blog-header__2784x1566.width-1300.png",
       "publishedAt": "2026-10-13T16:01:52.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "6ab00ffbef1ef26a3415",
@@ -8420,7 +8692,7 @@
       "imageUrl": null,
       "publishedAt": "2026-10-13T07:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "ce588998662f09c40e86",
@@ -8436,7 +8708,7 @@
       "imageUrl": null,
       "publishedAt": "2026-10-13T07:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "4f1ac7fc2188cd591544",
@@ -8564,7 +8836,7 @@
       "imageUrl": null,
       "publishedAt": "2026-10-12T07:00:00.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "4c90f1cf93c664360f42",
@@ -9300,7 +9572,7 @@
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/embeddinggemma2-banner_169.width-1300.png",
       "publishedAt": "2026-10-06T19:57:04.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "5e3fbd0da9ee11fcdf88",
@@ -10116,7 +10388,7 @@
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/g4_30-09-26_key-art_blog.width-1300.png",
       "publishedAt": "2026-09-30T20:01:45.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "7c6efed5dcda30f530c7",
@@ -10164,7 +10436,7 @@
       "imageUrl": "https://lh3.googleusercontent.com/wNhpZFcXYLXFb6alIt0H5NRvEoso2ONZDhPKz6MYEcGltHPbDeHddzkvv5GXl3abW1PZ5ci1Y9lKoYOIjMuHLxATXfWp88-Al6eEmDENrpejIFeimw=w528-h297-n-nu-rw-lo",
       "publishedAt": "2026-09-30T15:03:07.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "8636742ea62166e8c507",
@@ -10820,7 +11092,7 @@
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Slide_16_9_-_37.width-1300.png",
       "publishedAt": "2026-09-24T16:20:39.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "00f15f335c8f540860d8",
@@ -11028,7 +11300,7 @@
       "imageUrl": "https://lh3.googleusercontent.com/CsJavGl89SJwjdXVDdaKtAEpLbqHa_nzOW89VTThwA8rgYr9Gf3CSiUWk18i5thA57k8zhwdwmvf3F2yagtJ-P1ag-9ppxsPXcUe99DRY9asIRP2yA=w528-h297-n-nu-rw-lo",
       "publishedAt": "2026-09-23T16:00:57.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "0c3963a5d7cd0f7c4f98",
@@ -11060,7 +11332,7 @@
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-audio__keyword__metacard__light.width-1300.png",
       "publishedAt": "2026-09-23T15:25:14.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "c0105d51588cec792143",
@@ -11572,7 +11844,7 @@
       "imageUrl": null,
       "publishedAt": "2026-09-21T15:12:34.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "461bb7dbd3e9828495cf",
@@ -12404,7 +12676,7 @@
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_3-8_live___keyword__blog-social.width-1300.png",
       "publishedAt": "2026-09-15T17:05:57.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "2ceb6463263e55ae7645",
@@ -12916,7 +13188,7 @@
       "imageUrl": "https://1.gravatar.com/avatar/d573920fd3631df49a5af0d3db501e1298cbde95ef2df4ad49f1d25eb7faa997?s=96&d=identicon&r=G",
       "publishedAt": "2026-09-10T22:20:28.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "c8e666df65123a5c5801",
@@ -13556,7 +13828,7 @@
       "imageUrl": "https://lh3.googleusercontent.com/vOjFcTcdX2GCEB9yk-tJ7GAfyhTAMo-zW7scq3TrT9qk1mYw5qE0BdUqI8XQclMuUchZr7pYUFdVt3ZzrXc1NGFFJOqi7kIUX_QuAXZR7lkVzxjk=w528-h297-n-nu-rw-lo",
       "publishedAt": "2026-09-08T14:00:15.000Z",
       "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "3ded22e501044e409fb8",
@@ -13959,358 +14231,6 @@
       "fetchedAt": "2026-09-09T04:42:06.154Z"
     },
     {
-      "id": "49c8f033f4d47170f3b0",
-      "sourceId": "microsoft-ai",
-      "sourceName": "微软AI",
-      "category": "公司研究",
-      "sourceColor": "#0A84FF",
-      "sourceColorAlt": "#5AC8FA",
-      "title": "Meet MAI-Transcribe-2: A faster and more accurate speech recognition model",
-      "url": "https://microsoft.ai/news/mai-transcribe-2-is-the-fastest-most-accurate-and-cheapest-speech-recognition-model-in-the-world",
-      "author": "sbaynes",
-      "summary": "The post Meet MAI-Transcribe-2: A faster and more accurate speech recognition model appeared first on Source.",
-      "imageUrl": "https://microsoft.ai/wp-content/uploads/2026/09/Transcribe-2_Header_v3.webp",
-      "publishedAt": "2026-09-03T17:00:21.000Z",
-      "dateUnknown": false,
-      "fetchedAt": "2026-09-09T04:42:06.154Z"
-    },
-    {
-      "id": "caf9a519c7c09274e68d",
-      "sourceId": "nvidia",
-      "sourceName": "NVIDIA Blog",
-      "category": "公司研究",
-      "sourceColor": "#76B900",
-      "sourceColorAlt": "#B7E34A",
-      "title": "Sparks Fly: NVIDIA Accelerates Local AI at IFA 2026",
-      "url": "https://blogs.nvidia.com/blog/local-ai-ifa-next-gen-agents-nv-pair-rtx-spark",
-      "author": "Gerardo Delgado",
-      "summary": "Frontier intelligence is going local. At IFA 2026, NVIDIA, Microsoft and its partners are teaming up to provide faster inference and new tools that make agents easier to set up and run locally on NVIDIA hardware. New compact NVIDIA RTX Spark Windows PCs are also coming in October to give AI enthusiasts, developers and creators […]",
-      "imageUrl": "https://blogs.nvidia.com/wp-content/uploads/2026/09/nv-blog-1280x680-1.jpg",
-      "publishedAt": "2026-09-03T16:00:59.000Z",
-      "dateUnknown": false,
-      "fetchedAt": "2026-09-21T04:55:52.249Z"
-    },
-    {
-      "id": "0748d9d2f9466eb48972",
-      "sourceId": "deepmind",
-      "sourceName": "DeepMind Blog",
-      "category": "公司研究",
-      "sourceColor": "#6C5CE7",
-      "sourceColorAlt": "#00C2FF",
-      "title": "Introducing WeatherNext 3, our most advanced and accurate global weather AI model",
-      "url": "https://deepmind.google/blog/introducing-weathernext-3-our-most-advanced-and-accurate-global-weather-ai-model",
-      "author": "",
-      "summary": "暂无摘要，点击查看原文。",
-      "imageUrl": "https://lh3.googleusercontent.com/I3SASQw4etgOOVbcWS0lr7J14HFqWcee_ln6M0TBOWlvVg2XYCi3kpz4eAi81cAkyq47YvgU1FLzAlaiCNMLcsx9sFA3ufURiSg76Yz8hVm1-u_fYEY=w528-h297-n-nu-rw-lo",
-      "publishedAt": "2026-09-03T15:02:08.000Z",
-      "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
-    },
-    {
-      "id": "6cb02ad1ce6e8d8663f5",
-      "sourceId": "openai",
-      "sourceName": "OpenAI Blog",
-      "category": "公司研究",
-      "sourceColor": "#10A37F",
-      "sourceColorAlt": "#6EE7C4",
-      "title": "Daybreak for Frontline Defenders: $1B to protect essential services",
-      "url": "https://openai.com/index/daybreak-for-frontline-defenders",
-      "author": "",
-      "summary": "OpenAI introduces Daybreak for Frontline Defenders. A $1 billion commitment expands access to frontier cyber AI, training, and support for essential services.",
-      "imageUrl": null,
-      "publishedAt": "2026-09-03T13:15:00.000Z",
-      "dateUnknown": false,
-      "fetchedAt": "2026-09-21T04:55:52.249Z"
-    },
-    {
-      "id": "dcd1d4eac899c1af4eaa",
-      "sourceId": "huggingface",
-      "sourceName": "Hugging Face",
-      "category": "框架与工具",
-      "sourceColor": "#FFBD2E",
-      "sourceColorAlt": "#FF8A00",
-      "title": "NeoMME: an efficient Multimodal-native and Multilingual Encoder",
-      "url": "https://huggingface.co/blog/Hcompany/neomme",
-      "author": "",
-      "summary": "暂无摘要，点击查看原文。",
-      "imageUrl": null,
-      "publishedAt": "2026-09-03T13:13:48.000Z",
-      "dateUnknown": false,
-      "fetchedAt": "2026-10-29T05:47:53.640Z"
-    },
-    {
-      "id": "5f75cc48d84da0898c54",
-      "sourceId": "nvidia",
-      "sourceName": "NVIDIA Blog",
-      "category": "公司研究",
-      "sourceColor": "#76B900",
-      "sourceColorAlt": "#B7E34A",
-      "title": "‘NBA 2K27’ With NVIDIA DLSS 5 Leads 28 New Games Coming to GeForce NOW",
-      "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-september-2026-games-list",
-      "author": "GeForce NOW Community",
-      "summary": "September is here with 28 more games streaming on GeForce NOW this month, led by a slam dunk: NBA 2K27 with the NVIDIA DLSS 5 3D-Guided Neural Rendering feature. Through NVIDIA’s close collaboration with Visual Concepts and 2K, DLSS 5 brings a new level of lifelike lighting and material detail to the court — tuned […]",
-      "imageUrl": "https://blogs.nvidia.com/wp-content/uploads/2026/09/gfn-thursday-9-3-blog-1920x1080-logo.jpg",
-      "publishedAt": "2026-09-03T13:00:35.000Z",
-      "dateUnknown": false,
-      "fetchedAt": "2026-09-21T04:55:52.249Z"
-    },
-    {
-      "id": "0b4d466acbc3ccb27a09",
-      "sourceId": "mlmastery",
-      "sourceName": "Jason Brownlee",
-      "category": "个人博客",
-      "sourceColor": "#2563EB",
-      "sourceColorAlt": "#93C5FD",
-      "title": "Single-Agent vs. Multi-Agent Systems: When the Complexity Is Worth It",
-      "url": "https://machinelearningmastery.com/single-agent-vs-multi-agent-systems-when-the-complexity-is-worth-it",
-      "author": "Vinod Chugani",
-      "summary": "In this article, you will learn the key differences between single-agent and multi-agent AI systems, and how to decide which architecture fits your problem. Topics...",
-      "imageUrl": "https://machinelearningmastery.com/wp-content/uploads/2026/08/mlm-single-agent-vs-multi-agent-systems-when-the-complexity-is-worth-it-feature.png",
-      "publishedAt": "2026-09-03T12:00:46.000Z",
-      "dateUnknown": false,
-      "fetchedAt": "2026-10-07T05:59:28.085Z"
-    },
-    {
-      "id": "71cb8b614fabb49828fd",
-      "sourceId": "openai",
-      "sourceName": "OpenAI Blog",
-      "category": "公司研究",
-      "sourceColor": "#10A37F",
-      "sourceColorAlt": "#6EE7C4",
-      "title": "Legora reviewed 41 documents in minutes with GPT-6 Astra",
-      "url": "https://openai.com/index/legora-financial-statement-review-with-astra",
-      "author": "",
-      "summary": "Legora used GPT-6 Astra to review 41 documents in minutes, find all four planted errors, and improve performance by nearly 40% in this financial-review workflow.",
-      "imageUrl": null,
-      "publishedAt": "2026-09-03T12:00:00.000Z",
-      "dateUnknown": false,
-      "fetchedAt": "2026-09-21T04:55:52.249Z"
-    },
-    {
-      "id": "2348bddb01a6b1ddd650",
-      "sourceId": "openai",
-      "sourceName": "OpenAI Blog",
-      "category": "公司研究",
-      "sourceColor": "#10A37F",
-      "sourceColorAlt": "#6EE7C4",
-      "title": "Playco cut manual fixes 50% prototyping games with GPT-6 Astra",
-      "url": "https://openai.com/index/playco-game-prototyping-with-astra",
-      "author": "",
-      "summary": "Using GPT-6 Astra, Playco built three themed game prototypes from one grey box foundation and reported 50% fewer manual fixes than with the previous model.",
-      "imageUrl": null,
-      "publishedAt": "2026-09-03T12:00:00.000Z",
-      "dateUnknown": false,
-      "fetchedAt": "2026-09-21T04:55:52.249Z"
-    },
-    {
-      "id": "7dac762e0e5ef7ca651a",
-      "sourceId": "nvidia",
-      "sourceName": "NVIDIA Blog",
-      "category": "公司研究",
-      "sourceColor": "#76B900",
-      "sourceColorAlt": "#B7E34A",
-      "title": "NVIDIA to Acquire Hugging Face",
-      "url": "https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face",
-      "author": "Jensen Huang",
-      "summary": "I’m excited to announce that NVIDIA has agreed to acquire Hugging Face for $12,930,300,000. Together, we will scale Hugging Face’s platform, strengthen its infrastructure and expand access to AI for developers and institutions worldwide. Over the past decade, Clem, Julien, Thomas and the team at Hugging Face have built something remarkable: a vibrant home for […]",
-      "imageUrl": "https://blogs.nvidia.com/wp-content/uploads/2026/09/hf-nvidia-partner_hf-nvidia-partner-press-1920x1080-2.png",
-      "publishedAt": "2026-09-03T11:56:49.000Z",
-      "dateUnknown": false,
-      "fetchedAt": "2026-09-21T04:55:52.249Z"
-    },
-    {
-      "id": "ad83db76079fbeb8f756",
-      "sourceId": "openai",
-      "sourceName": "OpenAI Blog",
-      "category": "公司研究",
-      "sourceColor": "#10A37F",
-      "sourceColorAlt": "#6EE7C4",
-      "title": "GPT-6 Astra: A new generation of intelligence",
-      "url": "https://openai.com/index/gpt-6-astra",
-      "author": "",
-      "summary": "Introducing GPT-6 Astra, our most intelligent and aligned model yet, with state-of-the-art capabilities across computer use, coding, cybersecurity, and science.",
-      "imageUrl": null,
-      "publishedAt": "2026-09-03T11:00:00.000Z",
-      "dateUnknown": false,
-      "fetchedAt": "2026-09-19T04:37:33.442Z"
-    },
-    {
-      "id": "52d5b027fc5aa6d2d4f1",
-      "sourceId": "huggingface",
-      "sourceName": "Hugging Face",
-      "category": "框架与工具",
-      "sourceColor": "#FFBD2E",
-      "sourceColorAlt": "#FF8A00",
-      "title": "Fine-tuning a 350M Model for Better Structured Outputs in 100 GRPO Steps",
-      "url": "https://huggingface.co/blog/grpo-with-trl-ifstruct",
-      "author": "",
-      "summary": "暂无摘要，点击查看原文。",
-      "imageUrl": null,
-      "publishedAt": "2026-09-03T00:00:00.000Z",
-      "dateUnknown": false,
-      "fetchedAt": "2026-10-29T05:47:53.640Z"
-    },
-    {
-      "id": "76ddda7ca1594e0bc871",
-      "sourceId": "huggingface",
-      "sourceName": "Hugging Face",
-      "category": "框架与工具",
-      "sourceColor": "#FFBD2E",
-      "sourceColorAlt": "#FF8A00",
-      "title": "Give Your Coding Agents a Memory You Own",
-      "url": "https://huggingface.co/blog/funes",
-      "author": "",
-      "summary": "暂无摘要，点击查看原文。",
-      "imageUrl": null,
-      "publishedAt": "2026-09-03T00:00:00.000Z",
-      "dateUnknown": false,
-      "fetchedAt": "2026-10-27T05:04:16.834Z"
-    },
-    {
-      "id": "e662cdbd3b1aa643700e",
-      "sourceId": "huggingface",
-      "sourceName": "Hugging Face",
-      "category": "框架与工具",
-      "sourceColor": "#FFBD2E",
-      "sourceColorAlt": "#FF8A00",
-      "title": "Training a coding model to paint watercolours with TRL and OpenEnv",
-      "url": "https://huggingface.co/blog/train-to-paint-with-code",
-      "author": "",
-      "summary": "暂无摘要，点击查看原文。",
-      "imageUrl": null,
-      "publishedAt": "2026-09-03T00:00:00.000Z",
-      "dateUnknown": false,
-      "fetchedAt": "2026-10-23T04:49:03.772Z"
-    },
-    {
-      "id": "2d117ad42eedb0be33f2",
-      "sourceId": "openai",
-      "sourceName": "OpenAI Blog",
-      "category": "公司研究",
-      "sourceColor": "#10A37F",
-      "sourceColorAlt": "#6EE7C4",
-      "title": "Safety overview: GPT-6 Astra",
-      "url": "https://openai.com/index/safety-overview-gpt-6-astra",
-      "author": "",
-      "summary": "GPT-6 Astra is our most capable broadly deployed model and our first to reach the Critical level of cybersecurity capability under our Preparedness Framework.",
-      "imageUrl": null,
-      "publishedAt": "2026-09-03T00:00:00.000Z",
-      "dateUnknown": false,
-      "fetchedAt": "2026-09-18T04:43:28.374Z"
-    },
-    {
-      "id": "9dd333c289abff7b9b91",
-      "sourceId": "microsoft-ai",
-      "sourceName": "微软AI",
-      "category": "公司研究",
-      "sourceColor": "#0A84FF",
-      "sourceColorAlt": "#5AC8FA",
-      "title": "The yield imperative: Rethinking success in AI infrastructure",
-      "url": "https://news.microsoft.com/source/asia/2026/09/02/the-new-imperative-for-ai-infrastructure-useful-yield",
-      "author": "sbaynes",
-      "summary": "The post The yield imperative: Rethinking success in AI infrastructure appeared first on Source.",
-      "imageUrl": "https://news.microsoft.com/source/asia/wp-content/uploads/2026/09/SEMICONTAIWAN2026_01-1024x683.jpg",
-      "publishedAt": "2026-09-02T23:28:00.000Z",
-      "dateUnknown": false,
-      "fetchedAt": "2026-09-09T04:42:06.154Z"
-    },
-    {
-      "id": "9dd2d6fa95aea56c0f27",
-      "sourceId": "microsoft-ai",
-      "sourceName": "微软AI",
-      "category": "公司研究",
-      "sourceColor": "#0A84FF",
-      "sourceColorAlt": "#5AC8FA",
-      "title": "Explore the Designed for Xbox Cozy Collection",
-      "url": "https://news.xbox.com/en-us/2026/09/01/designed-for-xbox-cozy-collection",
-      "author": "sbaynes",
-      "summary": "The post Explore the Designed for Xbox Cozy Collection appeared first on Source.",
-      "imageUrl": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/09/DFE-Cozy-Collection-hero-c2760f2ab03deb2afe5f.jpg",
-      "publishedAt": "2026-09-02T19:41:08.000Z",
-      "dateUnknown": false,
-      "fetchedAt": "2026-09-08T04:36:05.335Z"
-    },
-    {
-      "id": "3565dc3cabe3da78a407",
-      "sourceId": "pytorch",
-      "sourceName": "PyTorch Blog",
-      "category": "框架与工具",
-      "sourceColor": "#EE4C2C",
-      "sourceColorAlt": "#FF8A65",
-      "title": "PyTorch 2.14 Release Blog",
-      "url": "https://pytorch.org/blog/pytorch-2-14-release-blog",
-      "author": "PyTorch Foundation",
-      "summary": "We are excited to announce the release of PyTorch® 2.14 (release notes)! The PyTorch 2.14 release features the following changes: NVGEMM brings CuTeDSL-generated CUTLASS kernels to Inductor, with epilogue fusion,...",
-      "imageUrl": "https://pytorch.org/wp-content/uploads/2026/09/PyTorch-Release-Highlights-Graphic-3.png",
-      "publishedAt": "2026-09-02T18:41:48.000Z",
-      "dateUnknown": false,
-      "fetchedAt": "2026-09-21T04:55:52.249Z"
-    },
-    {
-      "id": "843937e0ad3f292e0d22",
-      "sourceId": "pytorch",
-      "sourceName": "PyTorch Blog",
-      "category": "框架与工具",
-      "sourceColor": "#EE4C2C",
-      "sourceColorAlt": "#FF8A65",
-      "title": "Agentic AI and Next-Gen Intelligence Sessions at PyTorch Conference North America 2026",
-      "url": "https://pytorch.org/blog/agentic-ai-and-next-gen-intelligence-sessions-at-pytorch-conference-north-america-2026",
-      "author": "PyTorch Foundation",
-      "summary": "TL;DR PyTorch Conference North America 2026 features Agentic AI and Next-Gen Intelligence across sessions on training agents, serving agents in production, agents that build PyTorch, and PyTorch in the physical...",
-      "imageUrl": null,
-      "publishedAt": "2026-09-02T16:50:44.000Z",
-      "dateUnknown": false,
-      "fetchedAt": "2026-09-17T04:52:51.703Z"
-    },
-    {
-      "id": "638650dc12e94ccaac78",
-      "sourceId": "microsoft-ai",
-      "sourceName": "微软AI",
-      "category": "公司研究",
-      "sourceColor": "#0A84FF",
-      "sourceColorAlt": "#5AC8FA",
-      "title": "How Kier Group’s Louisa Finlay is using Copilot to drive safety and productivity in the construction industry",
-      "url": "https://news.microsoft.com/source/emea/features/how-kier-groups-louisa-finlay-is-using-copilot-to-drive-safety-and-productivity-in-the-construction-industry",
-      "author": "sbaynes",
-      "summary": "The post How Kier Group’s Louisa Finlay is using Copilot to drive safety and productivity in the construction industry appeared first on Source.",
-      "imageUrl": "https://news.microsoft.com/source/emea/wp-content/uploads/2026/09/Louisa-Finlay.jpg",
-      "publishedAt": "2026-09-02T16:28:46.000Z",
-      "dateUnknown": false,
-      "fetchedAt": "2026-09-08T04:36:05.335Z"
-    },
-    {
-      "id": "1c16a1997e2c4e65bf17",
-      "sourceId": "deepmind",
-      "sourceName": "DeepMind Blog",
-      "category": "公司研究",
-      "sourceColor": "#6C5CE7",
-      "sourceColorAlt": "#00C2FF",
-      "title": "Proactive cyber defense for governments and enterprises",
-      "url": "https://deepmind.google/blog/proactive-cyber-defense-for-governments-and-enterprises",
-      "author": "",
-      "summary": "暂无摘要，点击查看原文。",
-      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-3-8__fairwind-program__blog__header__1.width-1300.png",
-      "publishedAt": "2026-09-02T16:24:24.000Z",
-      "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
-    },
-    {
-      "id": "1554159ced846ee879c1",
-      "sourceId": "deepmind",
-      "sourceName": "DeepMind Blog",
-      "category": "公司研究",
-      "sourceColor": "#6C5CE7",
-      "sourceColorAlt": "#00C2FF",
-      "title": "Introducing Gemini 3.8 Flash and 3.8 Flash Cyber",
-      "url": "https://deepmind.google/blog/introducing-gemini-3-8-flash-and-38-flash-cyber",
-      "author": "",
-      "summary": "暂无摘要，点击查看原文。",
-      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-3-8_flash__blog__header__16-9__light.width-1300.png",
-      "publishedAt": "2026-09-02T16:18:31.000Z",
-      "dateUnknown": false,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
-    },
-    {
       "id": "4beb0103c059cf4d5d1b",
       "sourceId": "meituan-tech",
       "sourceName": "美团技术团队",
@@ -14324,7 +14244,7 @@
       "imageUrl": "https://p0.meituan.net/meituantechblog/714ba0bf48f2186bd418d3778da7e214293923.png",
       "publishedAt": null,
       "dateUnknown": true,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "8495e9c6b58b46fe59c7",
@@ -14340,7 +14260,7 @@
       "imageUrl": "https://p0.meituan.net/meituantechblog/1c1d9dd8cb5e604097bc6140e1cd8f95265956.png",
       "publishedAt": null,
       "dateUnknown": true,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "f36a6c138e98b54bd6fc",
@@ -14452,7 +14372,7 @@
       "imageUrl": "https://p0.meituan.net/meituantechblog/c0ec15057c776f6f955e4d520f721c681096178.png",
       "publishedAt": null,
       "dateUnknown": true,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "94c8b4241e476b5071ee",
@@ -14548,7 +14468,7 @@
       "imageUrl": "https://p0.meituan.net/meituantechblog/5dcc2af83b5b9da04717c9fcff76b69a1943722.png",
       "publishedAt": null,
       "dateUnknown": true,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "252d8125c9a5644316ab",
@@ -14628,7 +14548,7 @@
       "imageUrl": "https://p0.meituan.net/meituantechblog/449102302ea0d472417c6fff369dd63882001.png",
       "publishedAt": null,
       "dateUnknown": true,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "acb0d066e05918ca87af",
@@ -14708,7 +14628,7 @@
       "imageUrl": "https://p0.meituan.net/meituantechblog/f96887d93b880574e0fb9ebad114faba529816.png",
       "publishedAt": null,
       "dateUnknown": true,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "e702c2fd370700a9e617",
@@ -14740,7 +14660,7 @@
       "imageUrl": "https://p1.meituan.net/meituantechblog/f6cd62343c02b9934fb70d74a45c5278396906.png",
       "publishedAt": null,
       "dateUnknown": true,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "4d02c51401761d2899d4",
@@ -14756,7 +14676,7 @@
       "imageUrl": null,
       "publishedAt": null,
       "dateUnknown": true,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "d051ed42a7928825b76d",
@@ -14820,7 +14740,7 @@
       "imageUrl": "https://p0.meituan.net/meituantechblog/8a3b4550cd7f5892dee9ff468bc6adfe159324.png",
       "publishedAt": null,
       "dateUnknown": true,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "04da721291419ea0aa9c",
@@ -14900,7 +14820,7 @@
       "imageUrl": "https://s3.meituan.net/static-prod01/com.sankuai.friday.longcat.next2p/assets/chat-image-D95MTdam.png",
       "publishedAt": null,
       "dateUnknown": true,
-      "fetchedAt": "2026-12-01T16:04:10.178Z"
+      "fetchedAt": "2026-12-02T21:37:05.820Z"
     },
     {
       "id": "420e4ecb26e1294101e8",
