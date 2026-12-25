@@ -10,9 +10,9 @@
     "colorAlt": "#5AC8FA",
     "status": "ok",
     "itemCount": 10,
-    "lastSuccessAt": "2026-12-24T06:03:25.447Z",
-    "checkedAt": "2026-12-24T06:03:25.447Z",
-    "durationMs": 729,
+    "lastSuccessAt": "2026-12-25T05:59:12.238Z",
+    "checkedAt": "2026-12-25T05:59:12.238Z",
+    "durationMs": 1134,
     "error": null
   },
   {
@@ -27,8 +27,8 @@
     "status": "error",
     "itemCount": 0,
     "lastSuccessAt": null,
-    "checkedAt": "2026-12-24T06:03:25.447Z",
-    "durationMs": 149777,
+    "checkedAt": "2026-12-25T05:59:12.238Z",
+    "durationMs": 149676,
     "error": "fetch failed"
   },
   {
@@ -42,9 +42,9 @@
     "colorAlt": "#FF8A65",
     "status": "ok",
     "itemCount": 10,
-    "lastSuccessAt": "2026-12-24T06:03:25.447Z",
-    "checkedAt": "2026-12-24T06:03:25.447Z",
-    "durationMs": 3744,
+    "lastSuccessAt": "2026-12-25T05:59:12.238Z",
+    "checkedAt": "2026-12-25T05:59:12.238Z",
+    "durationMs": 3699,
     "error": null
   },
   {
@@ -59,8 +59,8 @@
     "status": "error",
     "itemCount": 0,
     "lastSuccessAt": null,
-    "checkedAt": "2026-12-24T06:03:25.447Z",
-    "durationMs": 16009,
+    "checkedAt": "2026-12-25T05:59:12.238Z",
+    "durationMs": 18851,
     "error": "未发现可解析的 RSS/Atom（尝试 9 个地址）"
   },
   {
@@ -74,9 +74,9 @@
     "colorAlt": "#34A853",
     "status": "ok",
     "itemCount": 20,
-    "lastSuccessAt": "2026-12-24T06:03:25.447Z",
-    "checkedAt": "2026-12-24T06:03:25.447Z",
-    "durationMs": 355,
+    "lastSuccessAt": "2026-12-25T05:59:12.238Z",
+    "checkedAt": "2026-12-25T05:59:12.238Z",
+    "durationMs": 377,
     "error": null
   },
   {
@@ -90,9 +90,9 @@
     "colorAlt": "#6EE7C4",
     "status": "ok",
     "itemCount": 35,
-    "lastSuccessAt": "2026-12-24T06:03:25.447Z",
-    "checkedAt": "2026-12-24T06:03:25.447Z",
-    "durationMs": 164,
+    "lastSuccessAt": "2026-12-25T05:59:12.238Z",
+    "checkedAt": "2026-12-25T05:59:12.238Z",
+    "durationMs": 265,
     "error": null
   },
   {
@@ -106,9 +106,9 @@
     "colorAlt": "#00C2FF",
     "status": "ok",
     "itemCount": 35,
-    "lastSuccessAt": "2026-12-24T06:03:25.447Z",
-    "checkedAt": "2026-12-24T06:03:25.447Z",
-    "durationMs": 120,
+    "lastSuccessAt": "2026-12-25T05:59:12.238Z",
+    "checkedAt": "2026-12-25T05:59:12.238Z",
+    "durationMs": 224,
     "error": null
   },
   {
@@ -122,9 +122,9 @@
     "colorAlt": "#FF8A00",
     "status": "ok",
     "itemCount": 10,
-    "lastSuccessAt": "2026-12-24T06:03:25.447Z",
-    "checkedAt": "2026-12-24T06:03:25.447Z",
-    "durationMs": 2073,
+    "lastSuccessAt": "2026-12-25T05:59:12.238Z",
+    "checkedAt": "2026-12-25T05:59:12.238Z",
+    "durationMs": 5617,
     "error": null
   },
   {
@@ -139,8 +139,8 @@
     "status": "error",
     "itemCount": 0,
     "lastSuccessAt": null,
-    "checkedAt": "2026-12-24T06:03:25.447Z",
-    "durationMs": 3586,
+    "checkedAt": "2026-12-25T05:59:12.238Z",
+    "durationMs": 7651,
     "error": "HTTP 403"
   },
   {
@@ -154,9 +154,9 @@
     "colorAlt": "#61DDAA",
     "status": "ok",
     "itemCount": 10,
-    "lastSuccessAt": "2026-12-24T06:03:25.447Z",
-    "checkedAt": "2026-12-24T06:03:25.447Z",
-    "durationMs": 1445,
+    "lastSuccessAt": "2026-12-25T05:59:12.238Z",
+    "checkedAt": "2026-12-25T05:59:12.238Z",
+    "durationMs": 1313,
     "error": null
   },
   {
@@ -170,9 +170,9 @@
     "colorAlt": "#C084FC",
     "status": "ok",
     "itemCount": 10,
-    "lastSuccessAt": "2026-12-24T06:03:25.447Z",
-    "checkedAt": "2026-12-24T06:03:25.447Z",
-    "durationMs": 168,
+    "lastSuccessAt": "2026-12-25T05:59:12.238Z",
+    "checkedAt": "2026-12-25T05:59:12.238Z",
+    "durationMs": 241,
     "error": null
   },
   {
@@ -186,9 +186,9 @@
     "colorAlt": "#FACC15",
     "status": "ok",
     "itemCount": 10,
-    "lastSuccessAt": "2026-12-24T06:03:25.447Z",
-    "checkedAt": "2026-12-24T06:03:25.447Z",
-    "durationMs": 130,
+    "lastSuccessAt": "2026-12-25T05:59:12.238Z",
+    "checkedAt": "2026-12-25T05:59:12.238Z",
+    "durationMs": 175,
     "error": null
   },
   {
@@ -202,9 +202,9 @@
     "colorAlt": "#FB7185",
     "status": "ok",
     "itemCount": 18,
-    "lastSuccessAt": "2026-12-24T06:03:25.447Z",
-    "checkedAt": "2026-12-24T06:03:25.447Z",
-    "durationMs": 10420,
+    "lastSuccessAt": "2026-12-25T05:59:12.238Z",
+    "checkedAt": "2026-12-25T05:59:12.238Z",
+    "durationMs": 9445,
     "error": null
   },
   {
@@ -218,9 +218,9 @@
     "colorAlt": "#6B7280",
     "status": "ok",
     "itemCount": 10,
-    "lastSuccessAt": "2026-12-24T06:03:25.447Z",
-    "checkedAt": "2026-12-24T06:03:25.447Z",
-    "durationMs": 148,
+    "lastSuccessAt": "2026-12-25T05:59:12.238Z",
+    "checkedAt": "2026-12-25T05:59:12.238Z",
+    "durationMs": 233,
     "error": null
   },
   {
@@ -234,9 +234,9 @@
     "colorAlt": "#67E8F9",
     "status": "ok",
     "itemCount": 15,
-    "lastSuccessAt": "2026-12-24T06:03:25.447Z",
-    "checkedAt": "2026-12-24T06:03:25.447Z",
-    "durationMs": 1072,
+    "lastSuccessAt": "2026-12-25T05:59:12.238Z",
+    "checkedAt": "2026-12-25T05:59:12.238Z",
+    "durationMs": 932,
     "error": null
   },
   {
@@ -250,9 +250,9 @@
     "colorAlt": "#93C5FD",
     "status": "ok",
     "itemCount": 10,
-    "lastSuccessAt": "2026-12-24T06:03:25.447Z",
-    "checkedAt": "2026-12-24T06:03:25.447Z",
-    "durationMs": 78,
+    "lastSuccessAt": "2026-12-25T05:59:12.238Z",
+    "checkedAt": "2026-12-25T05:59:12.238Z",
+    "durationMs": 117,
     "error": null
   },
   {
@@ -266,9 +266,9 @@
     "colorAlt": "#FBBF24",
     "status": "ok",
     "itemCount": 35,
-    "lastSuccessAt": "2026-12-24T06:03:25.447Z",
-    "checkedAt": "2026-12-24T06:03:25.447Z",
-    "durationMs": 140,
+    "lastSuccessAt": "2026-12-25T05:59:12.238Z",
+    "checkedAt": "2026-12-25T05:59:12.238Z",
+    "durationMs": 329,
     "error": null
   },
   {
@@ -282,9 +282,9 @@
     "colorAlt": "#FDB515",
     "status": "ok",
     "itemCount": 10,
-    "lastSuccessAt": "2026-12-24T06:03:25.447Z",
-    "checkedAt": "2026-12-24T06:03:25.447Z",
-    "durationMs": 419,
+    "lastSuccessAt": "2026-12-25T05:59:12.238Z",
+    "checkedAt": "2026-12-25T05:59:12.238Z",
+    "durationMs": 448,
     "error": null
   },
   {
@@ -299,8 +299,8 @@
     "status": "stale",
     "itemCount": 0,
     "lastSuccessAt": "2026-11-12T07:09:35.725Z",
-    "checkedAt": "2026-12-24T06:03:25.447Z",
-    "durationMs": 3418,
+    "checkedAt": "2026-12-25T05:59:12.238Z",
+    "durationMs": 3297,
     "error": "未发现可解析的 RSS/Atom（尝试 6 个地址）"
   },
   {
@@ -314,9 +314,9 @@
     "colorAlt": "#FCA5A5",
     "status": "ok",
     "itemCount": 15,
-    "lastSuccessAt": "2026-12-24T06:03:25.447Z",
-    "checkedAt": "2026-12-24T06:03:25.447Z",
-    "durationMs": 143,
+    "lastSuccessAt": "2026-12-25T05:59:12.238Z",
+    "checkedAt": "2026-12-25T05:59:12.238Z",
+    "durationMs": 426,
     "error": null
   },
   {
@@ -330,9 +330,9 @@
     "colorAlt": "#BEF264",
     "status": "ok",
     "itemCount": 10,
-    "lastSuccessAt": "2026-12-24T06:03:25.447Z",
-    "checkedAt": "2026-12-24T06:03:25.447Z",
-    "durationMs": 171,
+    "lastSuccessAt": "2026-12-25T05:59:12.238Z",
+    "checkedAt": "2026-12-25T05:59:12.238Z",
+    "durationMs": 210,
     "error": null
   },
   {
@@ -346,9 +346,9 @@
     "colorAlt": "#5EEAD4",
     "status": "ok",
     "itemCount": 15,
-    "lastSuccessAt": "2026-12-24T06:03:25.447Z",
-    "checkedAt": "2026-12-24T06:03:25.447Z",
-    "durationMs": 1088,
+    "lastSuccessAt": "2026-12-25T05:59:12.238Z",
+    "checkedAt": "2026-12-25T05:59:12.238Z",
+    "durationMs": 857,
     "error": null
   },
   {
@@ -362,9 +362,9 @@
     "colorAlt": "#D8B4FE",
     "status": "ok",
     "itemCount": 20,
-    "lastSuccessAt": "2026-12-24T06:03:25.447Z",
-    "checkedAt": "2026-12-24T06:03:25.447Z",
-    "durationMs": 371,
+    "lastSuccessAt": "2026-12-25T05:59:12.238Z",
+    "checkedAt": "2026-12-25T05:59:12.238Z",
+    "durationMs": 502,
     "error": null
   },
   {
@@ -378,9 +378,9 @@
     "colorAlt": "#F9A8D4",
     "status": "ok",
     "itemCount": 35,
-    "lastSuccessAt": "2026-12-24T06:03:25.447Z",
-    "checkedAt": "2026-12-24T06:03:25.447Z",
-    "durationMs": 64,
+    "lastSuccessAt": "2026-12-25T05:59:12.238Z",
+    "checkedAt": "2026-12-25T05:59:12.238Z",
+    "durationMs": 95,
     "error": null
   },
   {
@@ -394,9 +394,9 @@
     "colorAlt": "#B7E34A",
     "status": "ok",
     "itemCount": 18,
-    "lastSuccessAt": "2026-12-24T06:03:25.447Z",
-    "checkedAt": "2026-12-24T06:03:25.447Z",
-    "durationMs": 534,
+    "lastSuccessAt": "2026-12-25T05:59:12.238Z",
+    "checkedAt": "2026-12-25T05:59:12.238Z",
+    "durationMs": 361,
     "error": null
   },
   {
@@ -410,9 +410,9 @@
     "colorAlt": "#99F6E4",
     "status": "ok",
     "itemCount": 25,
-    "lastSuccessAt": "2026-12-24T06:03:25.447Z",
-    "checkedAt": "2026-12-24T06:03:25.447Z",
-    "durationMs": 246,
+    "lastSuccessAt": "2026-12-25T05:59:12.238Z",
+    "checkedAt": "2026-12-25T05:59:12.238Z",
+    "durationMs": 335,
     "error": null
   },
   {
@@ -427,8 +427,8 @@
     "status": "error",
     "itemCount": 0,
     "lastSuccessAt": null,
-    "checkedAt": "2026-12-24T06:03:25.447Z",
-    "durationMs": 1150,
+    "checkedAt": "2026-12-25T05:59:12.238Z",
+    "durationMs": 3552,
     "error": "fetch failed"
   },
   {
@@ -442,9 +442,9 @@
     "colorAlt": "#A5B4FC",
     "status": "ok",
     "itemCount": 6,
-    "lastSuccessAt": "2026-12-24T06:03:25.447Z",
-    "checkedAt": "2026-12-24T06:03:25.447Z",
-    "durationMs": 264,
+    "lastSuccessAt": "2026-12-25T05:59:12.238Z",
+    "checkedAt": "2026-12-25T05:59:12.238Z",
+    "durationMs": 280,
     "error": null
   },
   {
@@ -458,9 +458,9 @@
     "colorAlt": "#7DD3FC",
     "status": "ok",
     "itemCount": 35,
-    "lastSuccessAt": "2026-12-24T06:03:25.447Z",
-    "checkedAt": "2026-12-24T06:03:25.447Z",
-    "durationMs": 731,
+    "lastSuccessAt": "2026-12-25T05:59:12.238Z",
+    "checkedAt": "2026-12-25T05:59:12.238Z",
+    "durationMs": 753,
     "error": null
   },
   {
@@ -474,9 +474,9 @@
     "colorAlt": "#FDBA74",
     "status": "ok",
     "itemCount": 20,
-    "lastSuccessAt": "2026-12-24T06:03:25.447Z",
-    "checkedAt": "2026-12-24T06:03:25.447Z",
-    "durationMs": 176,
+    "lastSuccessAt": "2026-12-25T05:59:12.238Z",
+    "checkedAt": "2026-12-25T05:59:12.238Z",
+    "durationMs": 275,
     "error": null
   },
   {
@@ -490,9 +490,9 @@
     "colorAlt": "#C7D2FE",
     "status": "ok",
     "itemCount": 10,
-    "lastSuccessAt": "2026-12-24T06:03:25.447Z",
-    "checkedAt": "2026-12-24T06:03:25.447Z",
-    "durationMs": 177,
+    "lastSuccessAt": "2026-12-25T05:59:12.238Z",
+    "checkedAt": "2026-12-25T05:59:12.238Z",
+    "durationMs": 315,
     "error": null
   },
   {
@@ -506,9 +506,9 @@
     "colorAlt": "#E879F9",
     "status": "ok",
     "itemCount": 10,
-    "lastSuccessAt": "2026-12-24T06:03:25.447Z",
-    "checkedAt": "2026-12-24T06:03:25.447Z",
-    "durationMs": 305,
+    "lastSuccessAt": "2026-12-25T05:59:12.238Z",
+    "checkedAt": "2026-12-25T05:59:12.238Z",
+    "durationMs": 475,
     "error": null
   },
   {
@@ -522,9 +522,9 @@
     "colorAlt": "#F87171",
     "status": "ok",
     "itemCount": 10,
-    "lastSuccessAt": "2026-12-24T06:03:25.447Z",
-    "checkedAt": "2026-12-24T06:03:25.447Z",
-    "durationMs": 532,
+    "lastSuccessAt": "2026-12-25T05:59:12.238Z",
+    "checkedAt": "2026-12-25T05:59:12.238Z",
+    "durationMs": 724,
     "error": null
   },
   {
@@ -539,8 +539,8 @@
     "status": "stale",
     "itemCount": 0,
     "lastSuccessAt": "2026-12-21T05:39:56.673Z",
-    "checkedAt": "2026-12-24T06:03:25.447Z",
-    "durationMs": 5362,
+    "checkedAt": "2026-12-25T05:59:12.238Z",
+    "durationMs": 4500,
     "error": "未发现可解析的 RSS/Atom（尝试 10 个地址）"
   },
   {
@@ -554,9 +554,9 @@
     "colorAlt": "#5EEAD4",
     "status": "ok",
     "itemCount": 10,
-    "lastSuccessAt": "2026-12-24T06:03:25.447Z",
-    "checkedAt": "2026-12-24T06:03:25.447Z",
-    "durationMs": 216,
+    "lastSuccessAt": "2026-12-25T05:59:12.238Z",
+    "checkedAt": "2026-12-25T05:59:12.238Z",
+    "durationMs": 389,
     "error": null
   },
   {
@@ -570,9 +570,9 @@
     "colorAlt": "#FFD343",
     "status": "ok",
     "itemCount": 10,
-    "lastSuccessAt": "2026-12-24T06:03:25.447Z",
-    "checkedAt": "2026-12-24T06:03:25.447Z",
-    "durationMs": 293,
+    "lastSuccessAt": "2026-12-25T05:59:12.238Z",
+    "checkedAt": "2026-12-25T05:59:12.238Z",
+    "durationMs": 219,
     "error": null
   },
   {
@@ -586,9 +586,9 @@
     "colorAlt": "#FF8A00",
     "status": "ok",
     "itemCount": 35,
-    "lastSuccessAt": "2026-12-24T06:03:25.447Z",
-    "checkedAt": "2026-12-24T06:03:25.447Z",
-    "durationMs": 100,
+    "lastSuccessAt": "2026-12-25T05:59:12.238Z",
+    "checkedAt": "2026-12-25T05:59:12.238Z",
+    "durationMs": 122,
     "error": null
   },
   {
@@ -603,8 +603,8 @@
     "status": "stale",
     "itemCount": 0,
     "lastSuccessAt": "2026-09-29T05:43:54.546Z",
-    "checkedAt": "2026-12-24T06:03:25.447Z",
-    "durationMs": 639,
+    "checkedAt": "2026-12-25T05:59:12.238Z",
+    "durationMs": 593,
     "error": "未发现可解析的 RSS/Atom（尝试 5 个地址）"
   },
   {
@@ -619,8 +619,8 @@
     "status": "error",
     "itemCount": 0,
     "lastSuccessAt": null,
-    "checkedAt": "2026-12-24T06:03:25.447Z",
-    "durationMs": 6715,
+    "checkedAt": "2026-12-25T05:59:12.238Z",
+    "durationMs": 6720,
     "error": "HTTP 404"
   }
 ]
